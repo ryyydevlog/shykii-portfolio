@@ -2710,3 +2710,339 @@ body.menu-open {
     }
 
 }
+
+/* ========================================
+   16. SYSTEM INITIALIZATION
+======================================== */
+
+body.startup-active {
+    overflow: hidden;
+}
+
+
+/* ----------------------------------------
+   Startup Screen
+---------------------------------------- */
+
+.startup-screen {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100dvh;
+
+    max-width: none;
+    max-height: none;
+
+    margin: 0;
+    padding: 30px;
+
+    border: none;
+
+    background: #101010;
+    color: var(--ivory);
+
+    overflow: hidden;
+
+    transition:
+        opacity 0.4s ease,
+        visibility 0.4s ease;
+}
+
+.startup-screen[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.startup-screen::backdrop {
+    background: #101010;
+}
+
+.startup-screen.startup-finished {
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+/* ----------------------------------------
+   Startup Branding
+---------------------------------------- */
+
+.startup-brand {
+    position: absolute;
+
+    top: 35px;
+    left: 5%;
+
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.startup-brand span {
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Main Content
+---------------------------------------- */
+
+.startup-content {
+    width: 100%;
+    max-width: 420px;
+
+    text-align: center;
+}
+
+.startup-japanese {
+    margin-bottom: 12px;
+
+    color: var(--red);
+
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.startup-content h1 {
+    margin-bottom: 20px;
+
+    font-size: clamp(19px, 4vw, 28px);
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.startup-message {
+    min-height: 24px;
+
+    margin-bottom: 30px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------
+   Rotating Loader
+---------------------------------------- */
+
+.startup-loader {
+    position: relative;
+
+    display: grid;
+    place-items: center;
+
+    width: 140px;
+    height: 140px;
+
+    margin: 0 auto 40px;
+}
+
+.loader-ring {
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid #303030;
+    border-top: 2px solid var(--red);
+    border-bottom: 2px solid var(--red);
+
+    border-radius: 50%;
+
+    animation: startupRotate 2s linear infinite;
+}
+
+.loader-ring.inner {
+    inset: 12px;
+
+    border: 1px dashed rgba(239, 102, 105, 0.5);
+    border-left: 2px solid var(--red);
+
+    animation:
+        startupRotate 3s linear infinite reverse;
+}
+
+.loader-symbol {
+    color: var(--red);
+
+    font-size: 55px;
+    font-weight: 700;
+
+    text-shadow:
+        0 0 30px rgba(239, 102, 105, 0.4);
+
+    animation: startupPulse 2s ease infinite;
+}
+
+
+/* ----------------------------------------
+   Progress Bar
+---------------------------------------- */
+
+.startup-progress {
+    width: 100%;
+    height: 3px;
+
+    background: #292929;
+    overflow: hidden;
+}
+
+.startup-progress-bar {
+    width: 0;
+    height: 100%;
+
+    background: var(--red);
+
+    box-shadow:
+        0 0 15px rgba(239, 102, 105, 0.8);
+
+    transition: width 0.08s linear;
+}
+
+.startup-information {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 12px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.startup-percentage {
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Startup Footer
+---------------------------------------- */
+
+.startup-footer {
+    position: absolute;
+
+    bottom: 30px;
+    left: 5%;
+    right: 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.startup-skip {
+    min-height: 44px;
+
+    padding: 10px 15px;
+
+    background: transparent;
+    border: 1px solid #353535;
+
+    font-family: inherit;
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    color: var(--muted);
+
+    transition: 0.3s ease;
+}
+
+.startup-skip:hover,
+.startup-skip:focus-visible {
+    color: var(--red);
+    border-color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Startup Animations
+---------------------------------------- */
+
+@keyframes startupRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes startupPulse {
+
+    0%, 100% {
+        opacity: 0.6;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Mobile Optimization
+---------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .startup-screen {
+        padding: 25px;
+    }
+
+    .startup-brand {
+        top: 25px;
+        font-size: 22px;
+    }
+
+    .startup-loader {
+        width: 110px;
+        height: 110px;
+
+        margin-bottom: 30px;
+    }
+
+    .loader-symbol {
+        font-size: 42px;
+    }
+
+    .startup-content h1 {
+        letter-spacing: 2px;
+    }
+
+    .startup-footer {
+        bottom: 20px;
+
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Reduced Motion
+---------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .startup-screen,
+    .startup-loader *,
+    .startup-progress-bar {
+        animation: none;
+        transition: none;
+    }
+
+}
