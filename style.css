@@ -2382,3 +2382,331 @@ body.page-leaving::after {
     }
 
 }
+
+/* ========================================
+   15. SYSTEM MENU
+======================================== */
+
+/* Hide old navigation when menu is enabled */
+
+.system-enabled .navigation {
+    display: none;
+}
+
+
+/* ----------------------------------------
+   Menu Button
+---------------------------------------- */
+
+.system-menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 44px;
+    padding: 12px 20px;
+
+    background: transparent;
+    border: 1px solid #353535;
+
+    color: var(--ivory);
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    margin-left: auto;
+
+    transition: 0.3s ease;
+}
+
+.system-menu-button:hover {
+    border-color: var(--red);
+    color: var(--red);
+    background: rgba(239, 102, 105, 0.08);
+}
+
+.menu-symbol {
+    font-size: 18px;
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Menu Container
+---------------------------------------- */
+
+.system-menu {
+    position: fixed;
+    inset: 0;
+
+    width: min(440px, calc(100% - 32px));
+    max-width: none;
+    max-height: 90dvh;
+
+    margin: auto;
+    padding: 0;
+
+    background: #151515;
+    color: var(--ivory);
+
+    border: 1px solid #393939;
+
+    box-shadow: 0 20px 100px rgba(0, 0, 0, 0.7);
+
+    overflow-y: auto;
+}
+
+.system-menu[open] {
+    animation: systemAppear 0.35s ease forwards;
+}
+
+.system-menu::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+.system-panel {
+    padding: 28px;
+}
+
+
+/* ----------------------------------------
+   Menu Heading
+---------------------------------------- */
+
+.system-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+
+    border-bottom: 1px solid #303030;
+}
+
+.system-japanese {
+    color: var(--red);
+
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.system-heading h2 {
+    margin: 8px 0 0;
+
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.system-close {
+    width: 44px;
+    height: 44px;
+
+    background: transparent;
+    border: 1px solid #353535;
+
+    color: var(--muted);
+    font-size: 26px;
+
+    transition: 0.3s ease;
+}
+
+.system-close:hover {
+    border-color: var(--red);
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Navigation Links
+---------------------------------------- */
+
+.system-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.system-links a {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 15px 18px;
+
+    background: #1b1b1b;
+    border: 1px solid #2c2c2c;
+    border-left: 3px solid transparent;
+
+    color: var(--ivory);
+    text-decoration: none;
+
+    transition: 0.25s ease;
+}
+
+.system-links a:hover,
+.system-links a.active {
+    background: rgba(239, 102, 105, 0.09);
+
+    border-color: rgba(239, 102, 105, 0.4);
+    border-left-color: var(--red);
+}
+
+.system-links a i {
+    width: 25px;
+
+    color: var(--red);
+    font-size: 18px;
+    text-align: center;
+}
+
+.system-links a div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.system-links strong {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.system-links small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.menu-arrow {
+    margin-left: auto;
+
+    color: var(--muted);
+    font-size: 24px;
+
+    transition: 0.25s ease;
+}
+
+.system-links a:hover .menu-arrow {
+    color: var(--red);
+    transform: translateX(3px);
+}
+
+
+/* ----------------------------------------
+   Menu Footer
+---------------------------------------- */
+
+.system-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 24px;
+    padding-top: 18px;
+
+    border-top: 1px solid #303030;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.system-status {
+    display: inline-block;
+
+    width: 7px;
+    height: 7px;
+
+    margin-right: 6px;
+
+    background: var(--red);
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px var(--red);
+}
+
+
+/* ----------------------------------------
+   Keyboard Focus
+---------------------------------------- */
+
+.system-menu-button:focus-visible,
+.system-close:focus-visible,
+.system-links a:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+
+
+/* ----------------------------------------
+   Menu Animation
+---------------------------------------- */
+
+@keyframes systemAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* ----------------------------------------
+   Mobile Optimization
+---------------------------------------- */
+
+@media (max-width: 768px) {
+
+    .system-menu-button {
+        padding: 10px 14px;
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .system-panel {
+        padding: 20px;
+    }
+
+    .system-heading h2 {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .system-links a {
+        padding: 12px 14px;
+    }
+
+    .system-footer {
+        font-size: 9px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .system-menu[open] {
+        animation: none;
+    }
+
+    .system-menu-button,
+    .system-close,
+    .system-links a,
+    .menu-arrow {
+        transition: none;
+    }
+
+}
