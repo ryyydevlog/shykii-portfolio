@@ -1205,3 +1205,411 @@ body.page-leaving::after {
     }
 
 }
+/* ================================== */
+/*            SKILLS PAGE             */
+/* ================================== */
+
+.skills-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #101010;
+}
+
+.skills-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* Page heading */
+
+.skills-heading {
+    margin-bottom: 45px;
+    animation: appear 0.8s ease both;
+}
+
+.skills-heading h1 {
+    font-size: clamp(45px, 7vw, 100px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1;
+    margin: 15px 0 20px;
+}
+
+.skills-heading h1 span {
+    color: var(--red);
+}
+
+.skills-heading > p:last-child {
+    font-size: 16px;
+    color: #aaa;
+    line-height: 1.7;
+}
+
+/* Main layout */
+
+.skills-layout {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+/* Panel headings */
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: var(--red);
+    background: #1b1516;
+    border-bottom: 1px solid #ef666935;
+}
+
+/* Player profile */
+
+.player-panel {
+    background: #151515;
+    border: 1px solid #353535;
+    overflow: hidden;
+    text-align: center;
+    animation: appear 0.8s ease both;
+}
+
+.player-avatar {
+    position: relative;
+    width: 100%;
+    height: 270px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #ef666915,
+        transparent 70%
+    );
+
+    overflow: hidden;
+}
+
+.player-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center top;
+
+    mask-image: linear-gradient(
+        to bottom,
+        black 65%,
+        transparent 100%
+    );
+}
+
+.player-panel h2 {
+    font-size: 30px;
+    margin: -10px 0 8px;
+}
+
+.player-panel h2 span {
+    color: var(--red);
+}
+
+.player-class {
+    font-size: 13px;
+    color: #999;
+    margin: 0 0 25px;
+}
+
+.player-details {
+    padding: 0 20px;
+    text-align: left;
+}
+
+.player-details > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px 0;
+    border-top: 1px solid #2d2d2d;
+
+    font-size: 13px;
+}
+
+.player-details span {
+    color: #999;
+}
+
+.player-details strong {
+    font-weight: 500;
+}
+
+.training-status {
+    color: var(--red);
+}
+
+.player-quote {
+    color: #b7b0b0;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin: 20px;
+    padding: 18px;
+
+    background: #1c1718;
+    border-left: 2px solid var(--red);
+}
+
+/* Skill menu */
+
+.skill-menu {
+    min-width: 0;
+    border: 1px solid #353535;
+    background: #151515;
+    animation: appear 1s ease both;
+}
+
+.skill-list {
+    padding: 20px;
+    display: grid;
+    gap: 12px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    background: #1a1a1a;
+    border: 1px solid #2d2d2d;
+
+    padding: 18px;
+
+    transition: 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: translateX(4px);
+    border-color: var(--red);
+    background: #201819;
+}
+
+/* Skill icons */
+
+.skill-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+    border: 1px solid #393939;
+    background: #121212;
+}
+
+.html-skill .skill-icon {
+    color: #e34f26;
+}
+
+.css-skill .skill-icon {
+    color: #2965f1;
+}
+
+.js-skill .skill-icon {
+    color: #f7df1e;
+}
+
+.java-skill .skill-icon {
+    color: #ed8b00;
+}
+
+/* Skill information */
+
+.skill-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.skill-info h3 {
+    font-size: 18px;
+    margin: 0 0 7px;
+}
+
+.skill-info p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Skill status */
+
+.skill-rank {
+    padding: 8px 12px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--red);
+    background: #ef66690d;
+    border: 1px solid #ef666930;
+}
+
+/* Development tools */
+
+.equipment-heading {
+    border-top: 1px solid #353535;
+}
+
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 20px;
+}
+
+.equipment-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 22px 10px;
+
+    background: #1a1a1a;
+    border: 1px solid #303030;
+
+    transition: 0.3s ease;
+}
+
+.equipment-item i {
+    font-size: 25px;
+    color: var(--red);
+}
+
+.equipment-item span {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.equipment-item:hover {
+    border-color: var(--red);
+    background: #201819;
+}
+
+/* Current objective */
+
+.current-objective {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin: 0 20px 20px;
+    padding: 20px;
+
+    border-left: 3px solid var(--red);
+    background: #201719;
+}
+
+.current-objective > i {
+    font-size: 25px;
+    color: var(--red);
+}
+
+.current-objective h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.current-objective p {
+    font-size: 14px;
+    color: #aaa;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* ================================== */
+/*          MOBILE OPTIMIZATION       */
+/* ================================== */
+
+@media screen and (max-width: 900px) {
+
+    .skills-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .skills-container {
+        width: 90%;
+        padding: 40px 0;
+    }
+
+    .skills-heading h1 {
+        font-size: clamp(40px, 10vw, 70px);
+        letter-spacing: -2px;
+    }
+
+    .skills-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .player-avatar {
+        height: 280px;
+    }
+
+    .skill-item {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .skill-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 22px;
+    }
+
+    .skill-info h3 {
+        font-size: 16px;
+    }
+
+    .skill-info p {
+        font-size: 13px;
+    }
+
+    .skill-rank {
+        font-size: 10px;
+    }
+
+    .equipment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (hover: none) {
+
+    .skill-item:hover {
+        transform: none;
+    }
+
+}
