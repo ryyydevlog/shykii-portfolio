@@ -1,31 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>shykii 冬 — About Me</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="theme.js?v=2"></script>
+
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body class="about-page">
 
+    <!-- Header -->
+
     <header class="header">
+
         <a class="mark" href="index.html">
             shykii <span>冬</span>
         </a>
 
         <nav class="navigation">
+
             <a href="index.html">Home</a>
-            <a href="about.html" class="active">About</a>
+
+            <a href="about.html" class="active"
+               aria-current="page">About</a>
+
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
-            <a href="socials.html">Socials</a>
             <a href="music.html">Music</a>
+            <a href="socials.html">Socials</a>
+            <a href="patchnotes.html">Patch Notes</a>
+            <a href="now.html">Now</a>
+
         </nav>
+
     </header>
+
+
+    <!-- Main Content -->
 
     <main class="about-container">
 
@@ -38,86 +59,128 @@
             <h2>Hello, I'm shykii.</h2>
 
             <p>
+
                 I'm a Computer Science student with an interest
                 in programming, technology and creativity.
+
             </p>
 
             <p>
+
                 Beyond coding, I enjoy exploring fictional worlds,
                 writing stories and discovering new things.
                 I'm always looking for opportunities to learn
                 and improve myself.
+
             </p>
 
             <div class="interests">
+
                 <span>Programming</span>
                 <span>Anime</span>
                 <span>Creative Writing</span>
                 <span>Gaming</span>
+
             </div>
 
-            <a href="projects.html" class="project-button" style="margin-top: 30px;">Explore My Projects</a>
+            <a href="projects.html"
+               class="project-button"
+               style="margin-top: 30px;">
+
+                Explore My Projects
+
+            </a>
 
         </div>
 
+
+        <!-- Portrait -->
+
         <div class="about-portrait">
+
             <div class="portrait-glow"></div>
 
             <img src="portrait.webp" alt="Anime portrait">
 
             <div class="portrait-caption">
+
                 <span>shykii 冬</span>
+
                 <p>Developer · Creator · Dreamer</p>
+
             </div>
+
         </div>
+
+
         <!-- Anime Quote Rotation -->
 
-    <section class="quote-section">
+        <section class="quote-section">
 
-        <span class="quote-symbol">❝</span>
+            <span class="quote-symbol">❝</span>
 
-        <blockquote id="rotating-quote">
-        Even the coldest winter cannot stop
-        the arrival of spring.
-        </blockquote>
+            <blockquote id="rotating-quote">
 
-        <p class="quote-author">
-            shykii 冬 · 物語
-        </p>
+                Even the coldest winter cannot stop
+                the arrival of spring.
 
-        <div class="quote-controls">
+            </blockquote>
 
-            <button id="quote-prev" type="button"
-                aria-label="Previous quote">
-            ‹
-            </button>
+            <p class="quote-author">
 
-            <button id="quote-pause" type="button">
-            Pause
-            </button>
+                shykii 冬 · 物語
 
-            <button id="quote-next" type="button"
-                aria-label="Next quote">
-            ›
-            </button>
+            </p>
 
-        </div>
+            <div class="quote-controls">
 
-    </section>
+                <button id="quote-prev"
+                        type="button"
+                        aria-label="Previous quote">
+
+                    ‹
+
+                </button>
+
+                <button id="quote-pause" type="button">
+
+                    Pause
+
+                </button>
+
+                <button id="quote-next"
+                        type="button"
+                        aria-label="Next quote">
+
+                    ›
+
+                </button>
+
+            </div>
+
+        </section>
 
     </main>
 
+
+    <!-- Footer -->
+
     <footer>
+
         <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+
         <span>自己紹介</span>
+
     </footer>
 
-    <script src="transitions.js"></script>
-    <script src="winter.js"></script>
+
+    <!-- JavaScript -->
+
     <script src="menu.js"></script>
-    <script src="transitions.js"></script>
+    <script src="transition.js"></script>
     <script src="winter.js"></script>
     <script src="quotes.js"></script>
 
 </body>
+
 </html>

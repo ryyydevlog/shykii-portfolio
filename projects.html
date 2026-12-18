@@ -1,16 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>shykii 冬 — Projects</title>
-    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="theme.js?v=2"></script>
+
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body class="projects-page">
+
+    <!-- Header -->
 
     <header class="header">
 
@@ -19,15 +28,25 @@
         </a>
 
         <nav class="navigation">
+
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="skills.html">Skills</a>
-            <a href="projects.html" class="active">Projects</a>
-            <a href="socials.html">Socials</a>
+
+            <a href="projects.html" class="active"
+               aria-current="page">Projects</a>
+
             <a href="music.html">Music</a>
+            <a href="socials.html">Socials</a>
+            <a href="patchnotes.html">Patch Notes</a>
+            <a href="now.html">Now</a>
+
         </nav>
 
     </header>
+
+
+    <!-- Main Content -->
 
     <main class="projects-container">
 
@@ -38,115 +57,161 @@
             <h1>Selected <span>Projects.</span></h1>
 
             <p>
+
                 A collection of my work, experiments and ideas
                 brought to life through code.
+
             </p>
 
         </section>
 
+
+        <!-- Projects Grid -->
+
         <section class="projects-grid">
 
-            <!-- PROJECT 1 -->
+
+            <!-- Project 01 -->
 
             <article class="project-card">
 
                 <div class="project-cover portfolio-cover">
+
                     <span>shykii <b>冬</b></span>
+
                 </div>
 
                 <div class="project-info">
 
-                    <p class="project-category">WEB DEVELOPMENT</p>
+                    <p class="project-category">
+                        WEB DEVELOPMENT
+                    </p>
 
                     <h2>Personal Portfolio</h2>
 
                     <p class="project-description">
+
                         A personal website inspired by Sword Art Online,
                         combining anime aesthetics with modern web design.
+
                     </p>
 
                     <div class="project-tags">
+
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
+
                     </div>
 
                     <a href="index.html" class="project-button">
+
                         View Project
+
                     </a>
 
                 </div>
 
             </article>
 
-            <!-- PROJECT 2 -->
+
+            <!-- Project 02 -->
 
             <article class="project-card">
 
                 <div class="project-cover java-cover">
+
                     <span>Java<span class="code-accent">.</span></span>
+
                 </div>
 
                 <div class="project-info">
 
-                    <p class="project-category">PROGRAMMING</p>
+                    <p class="project-category">
+
+                        PROGRAMMING
+
+                    </p>
 
                     <h2>Java Coursework</h2>
 
                     <p class="project-description">
+
                         Academic programming projects exploring Java,
                         methods, arrays and problem-solving.
+
                     </p>
 
                     <div class="project-tags">
+
                         <span>Java</span>
                         <span>Algorithms</span>
+
                     </div>
 
                     <details class="project-details">
+
                         <summary>View Details</summary>
 
                         <p>
+
                             Coursework focused on developing programming
                             fundamentals and solving practical problems.
+
                         </p>
+
                     </details>
 
                 </div>
 
             </article>
 
-            <!-- PROJECT 3 -->
+
+            <!-- Project 03 -->
 
             <article class="project-card">
 
                 <div class="project-cover algorithm-cover">
+
                     <span>&lt;/&gt;</span>
+
                 </div>
 
                 <div class="project-info">
 
-                    <p class="project-category">PROBLEM SOLVING</p>
+                    <p class="project-category">
+
+                        PROBLEM SOLVING
+
+                    </p>
 
                     <h2>Algorithm Design</h2>
 
                     <p class="project-description">
+
                         A collection of flowcharts and programming
                         exercises designed to solve logical problems.
+
                     </p>
 
                     <div class="project-tags">
+
                         <span>Flowgorithm</span>
                         <span>Logic</span>
+
                     </div>
 
                     <details class="project-details">
+
                         <summary>View Details</summary>
 
                         <p>
+
                             Exercises involving conditional statements,
                             loops, functions and structured algorithms.
+
                         </p>
+
                     </details>
 
                 </div>
@@ -154,137 +219,158 @@
             </article>
 
         </section>
-        <!-- ==================================
-     LIVE GITHUB STATUS
-=================================== -->
 
-<section class="github-status">
 
-    <div class="github-header">
+        <!-- ========================================
+             LIVE GITHUB STATUS
+        ======================================== -->
 
-        <i class="fa-brands fa-github github-icon"></i>
+        <section class="github-status">
 
-        <div class="github-heading">
+            <div class="github-header">
 
-            <p class="github-japanese">開発者ステータス</p>
+                <i class="fa-brands fa-github github-icon"></i>
 
-            <h2>DEVELOPER STATUS</h2>
+                <div class="github-heading">
 
-            <a href="https://github.com/ryyydevlog"
+                    <p class="github-japanese">
+
+                        開発者ステータス
+
+                    </p>
+
+                    <h2>DEVELOPER STATUS</h2>
+
+                    <a href="https://github.com/ryyydevlog"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        @ryyydevlog
+
+                    </a>
+
+                </div>
+
+                <span class="github-connection"
+                      id="github-connection"
+                      role="status">
+
+                    CONNECTING
+
+                </span>
+
+            </div>
+
+
+            <!-- Statistics -->
+
+            <div class="github-stats">
+
+                <div class="github-stat">
+
+                    <i class="fa-solid fa-code-branch"></i>
+
+                    <strong id="github-repos">--</strong>
+
+                    <span>Repositories</span>
+
+                </div>
+
+                <div class="github-stat">
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <strong id="github-followers">--</strong>
+
+                    <span>Followers</span>
+
+                </div>
+
+                <div class="github-stat">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <strong id="github-following">--</strong>
+
+                    <span>Following</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Latest Repository -->
+
+            <p class="github-label">
+
+                LATEST REPOSITORY ACTIVITY
+
+            </p>
+
+            <a class="github-repository"
+               id="github-repository"
+               href="https://github.com/ryyydevlog"
                target="_blank"
                rel="noopener noreferrer">
 
-                @ryyydevlog
+                <i class="fa-solid fa-code"></i>
+
+                <div>
+
+                    <strong id="github-latest">
+
+                        Fetching repository...
+
+                    </strong>
+
+                    <p id="github-language">
+
+                        Waiting for GitHub
+
+                    </p>
+
+                </div>
+
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
 
             </a>
 
-        </div>
 
-        <span class="github-connection" id="github-connection"
-              role="status">
+            <div class="github-footer">
 
-            CONNECTING
+                <span id="github-updated">
 
-        </span>
+                    Waiting for synchronization...
 
-    </div>
+                </span>
 
+                <span>AUTO SYNC</span>
 
-    <!-- GitHub Statistics -->
+            </div>
 
-    <div class="github-stats">
-
-        <div class="github-stat">
-
-            <i class="fa-solid fa-code-branch"></i>
-
-            <strong id="github-repos">--</strong>
-
-            <span>Repositories</span>
-
-        </div>
-
-        <div class="github-stat">
-
-            <i class="fa-solid fa-users"></i>
-
-            <strong id="github-followers">--</strong>
-
-            <span>Followers</span>
-
-        </div>
-
-        <div class="github-stat">
-
-            <i class="fa-solid fa-user-plus"></i>
-
-            <strong id="github-following">--</strong>
-
-            <span>Following</span>
-
-        </div>
-
-    </div>
-
-
-    <!-- Latest Repository -->
-
-    <p class="github-label">
-        LATEST REPOSITORY ACTIVITY
-    </p>
-
-    <a class="github-repository"
-       id="github-repository"
-       href="https://github.com/ryyydevlog"
-       target="_blank"
-       rel="noopener noreferrer">
-
-        <i class="fa-solid fa-code"></i>
-
-        <div>
-
-            <strong id="github-latest">
-                Fetching repository...
-            </strong>
-
-            <p id="github-language">
-                Waiting for GitHub
-            </p>
-
-        </div>
-
-        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-    </a>
-
-
-    <!-- Synchronization Information -->
-
-    <div class="github-footer">
-
-        <span id="github-updated">
-            Waiting for synchronization...
-        </span>
-
-        <span>AUTO SYNC</span>
-
-    </div>
-
-</section>
+        </section>
 
     </main>
 
+
+    <!-- Footer -->
+
     <footer>
+
         <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+
         <span>作品集</span>
+
     </footer>
 
-    <script src="transitions.js"></script>
-    <script src="winter.js"></script>
+
+    <!-- JavaScript -->
+
     <script src="menu.js"></script>
-    <script src="transitions.js"></script>
-    <script src="winter.js"></script>   
+    <script src="transition.js"></script>
+    <script src="winter.js"></script>
     <script src="github.js"></script>
 
 </body>
+
 </html>

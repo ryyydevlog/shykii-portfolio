@@ -1,51 +1,156 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
-<meta name="description" content="shykii 冬 — a personal portfolio. Welcome to my world.">
-<title>shykii 冬 — Welcome</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="script.js"></script>
-</head>
-<body>
-<main class="entrance" id="entrance">
-  <header class="header">
-    <a class="mark" href="index.html" aria-label="shykii 冬 home">
-    shykii <span>冬</span></a>
-    <p class="japanese" lang="ja">ようこそ</p>
-  </header>
-  <section class="hero" aria-labelledby="name">
-    <p class="eyebrow">DEVELOPER <i></i> CREATOR <i></i> DREAMER</p>
-    <div class="composition">
-      <h1 id="name" class="name">shykii <span lang="ja">冬</span></h1>
-      <div class="portrait">
-        <img src="portrait.webp" alt="Original anime fantasy heroine in an ivory and crimson outfit with chestnut hair" fetchpriority="high">
-      </div>
-      <div class="name name-outline" aria-hidden="true">shykii <span lang="ja">冬</span></div>
-      <span class="side-label" aria-hidden="true">PERSONAL PORTFOLIO</span>
-    </div>
-    <div class="greeting" id="greeting">
-      <p class="welcome">Welcome to my world.</p>
-      <p class="description" id="description">A little space for the things I create and the stories I discover.</p>
-      <button type="button" id="start" class="link-start"><span class="diamond" aria-hidden="true"></span><span id="start-label">Link start</span></button>
-    </div>
-  </section>
-  <footer><span>shykii 冬 · PERSONAL PORTFOLIO</span><span class="status" id="status"><span></span> STANDBY</span></footer>
-  <div class="grain" aria-hidden="true"></div>
-</main>
 
-<script src="transitions.js"></script>
-<script src="winter.js"></script>
-<script src="menu.js"></script>
-<script src="transitions.js"></script>
-<script src="winter.js"></script>
-<script src="startup.js"></script>
-<script src="portrait.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+    <meta name="description" content="shykii 冬 — A personal portfolio.">
+
+    <title>shykii 冬 — Welcome</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="theme.js?v=2"></script>
+
+    <link rel="stylesheet" href="style.css?v=2">
+
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <main class="entrance" id="entrance">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <a class="mark" href="index.html"
+               aria-label="shykii 冬 home">
+
+                shykii <span>冬</span>
+
+            </a>
+
+            <p class="japanese" lang="ja">ようこそ</p>
+
+        </header>
+
+
+        <!-- Hero Section -->
+
+        <section class="hero" aria-labelledby="name">
+
+            <p class="eyebrow">
+
+                DEVELOPER <i></i>
+                CREATOR <i></i>
+                DREAMER
+
+            </p>
+
+
+            <div class="composition">
+
+                <h1 id="name" class="name">
+
+                    shykii <span lang="ja">冬</span>
+
+                </h1>
+
+                <div class="portrait">
+
+                    <img src="portrait.webp"
+                         alt="Anime fantasy heroine"
+                         fetchpriority="high">
+
+                </div>
+
+                <div class="name name-outline"
+                     aria-hidden="true">
+
+                    shykii <span lang="ja">冬</span>
+
+                </div>
+
+                <span class="side-label"
+                      aria-hidden="true">
+
+                    PERSONAL PORTFOLIO
+
+                </span>
+
+            </div>
+
+
+            <!-- Welcome Message -->
+
+            <div class="greeting" id="greeting">
+
+                <p class="welcome">
+
+                    Welcome to my world.
+
+                </p>
+
+                <p class="description" id="description">
+
+                    A little space for the things I create
+                    and the stories I discover.
+
+                </p>
+
+                <button type="button"
+                        id="start"
+                        class="link-start">
+
+                    <span class="diamond"
+                          aria-hidden="true"></span>
+
+                    <span id="start-label">
+
+                        Link Start
+
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+
+            <span class="status" id="status">
+
+                <span></span> STANDBY
+
+            </span>
+
+        </footer>
+
+        <div class="grain" aria-hidden="true"></div>
+
+    </main>
+
+
+    <!-- JavaScript -->
+
+    <script src="menu.js"></script>
+    <script src="transition.js"></script>
+    <script src="winter.js"></script>
+    <script src="startup.js"></script>
+    <script src="potrait.js"></script>
 
 </body>
+
 </html>

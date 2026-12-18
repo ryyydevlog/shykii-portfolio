@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,10 +12,14 @@
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <link rel="stylesheet" href="style.css">
+    <script src="theme.js?v=2"></script>
+
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 
 <body class="music-page">
+
+    <!-- Header -->
 
     <header class="header">
 
@@ -23,19 +28,27 @@
         </a>
 
         <nav class="navigation">
+
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="skills.html">Skills</a>
             <a href="projects.html">Projects</a>
+
+            <a href="music.html" class="active"
+               aria-current="page">Music</a>
+
             <a href="socials.html">Socials</a>
-             <a href="music.html" class="active">Music</a>
+            <a href="patchnotes.html">Patch Notes</a>
+            <a href="now.html">Now</a>
+
         </nav>
 
     </header>
 
-    <main class="music-container">
 
-        <!-- Page heading -->
+    <!-- Main Content -->
+
+    <main class="music-container">
 
         <section class="music-heading">
 
@@ -44,12 +57,15 @@
             <h1>My <span>Soundtrack.</span></h1>
 
             <p>
+
                 For the emotions that words could never explain.
+
             </p>
 
         </section>
 
-        <!-- Featured playlist -->
+
+        <!-- Featured Playlist -->
 
         <section class="featured-music">
 
@@ -58,33 +74,55 @@
                 <img src="portrait.webp" alt="Anime character">
 
                 <div class="music-art-content">
+
                     <span>PERSONAL SOUNDTRACK</span>
+
                     <h2>静寂の夜</h2>
+
                     <p>A silent night.</p>
+
                 </div>
 
             </div>
 
+
             <div class="featured-player">
 
                 <div class="music-label">
+
                     <i class="fa-brands fa-spotify"></i>
+
                     FEATURED PLAYLIST
+
                 </div>
 
                 <h2>雪の花・snowfall diaries</h2>
 
                 <p>
-                    Most favourites from my personal playlist, a collection of songs that resonate with my soul.
+
+                    Most favourites from my personal playlist,
+                    a collection of songs that resonate with my soul.
+
                 </p>
 
-                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5VbnJmS40K5yhIp0dmsOyb?theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe
+                    title="Snowfall Diaries Spotify playlist"
+                    style="border-radius: 12px;"
+                    src="https://open.spotify.com/embed/playlist/5VbnJmS40K5yhIp0dmsOyb?theme=0"
+                    width="100%"
+                    height="352"
+                    frameborder="0"
+                    allowfullscreen
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy">
+                </iframe>
 
             </div>
 
         </section>
 
-        <!-- Other playlists -->
+
+        <!-- Playlist Collection -->
 
         <section class="playlist-section">
 
@@ -92,54 +130,115 @@
 
             <div class="playlist-grid">
 
-                <!-- Playlist 1 -->
+
+                <!-- Playlist 01 -->
 
                 <article class="playlist-card">
 
                     <div class="playlist-heading">
+
                         <i class="fa-solid fa-moon"></i>
-                        <span>蛍の涙 — tears of a firefly</span>
+
+                        <span>
+
+                            蛍の涙 — tears of a firefly
+
+                        </span>
+
                     </div>
 
                     <p class="playlist-description">
+
                         Japanese melodies for sleepless nights.
+
                     </p>
 
-                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2QGO8NLdfC8el4a6IsRrw4?theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <iframe
+                        title="Tears of a Firefly Spotify playlist"
+                        style="border-radius: 12px;"
+                        src="https://open.spotify.com/embed/playlist/2QGO8NLdfC8el4a6IsRrw4?theme=0"
+                        width="100%"
+                        height="352"
+                        frameborder="0"
+                        allowfullscreen
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy">
+                    </iframe>
 
                 </article>
 
-                <!-- Playlist 2 -->
+
+                <!-- Playlist 02 -->
 
                 <article class="playlist-card">
 
                     <div class="playlist-heading">
+
                         <i class="fa-solid fa-cloud-rain"></i>
-                        <span>花言葉・where silence blooms</span>
+
+                        <span>
+
+                            花言葉・where silence blooms
+
+                        </span>
+
                     </div>
 
                     <p class="playlist-description">
-                        Malaysian playlist for rainy days, a mix of indie and alternative tracks.
+
+                        Malaysian playlist for rainy days,
+                        a mix of indie and alternative tracks.
+
                     </p>
 
-                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/0MpHNiQmnPgbrJ3CQWjAIp?theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <iframe
+                        title="Where Silence Blooms Spotify playlist"
+                        style="border-radius: 12px;"
+                        src="https://open.spotify.com/embed/playlist/0MpHNiQmnPgbrJ3CQWjAIp?theme=0"
+                        width="100%"
+                        height="352"
+                        frameborder="0"
+                        allowfullscreen
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy">
+                    </iframe>
 
                 </article>
 
-                <!-- Playlist 3 -->
+
+                <!-- Playlist 03 -->
 
                 <article class="playlist-card">
 
                     <div class="playlist-heading">
+
                         <i class="fa-solid fa-snowflake"></i>
-                        <span>片想い・letters to the heart</span>
+
+                        <span>
+
+                            片想い・letters to the heart
+
+                        </span>
+
                     </div>
 
                     <p class="playlist-description">
+
                         Songs that remind me of another time.
+
                     </p>
 
-                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/6BOzPVg32Rr6hcyyI8IBOy?theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <iframe
+                        title="Letters to the Heart Spotify playlist"
+                        style="border-radius: 12px;"
+                        src="https://open.spotify.com/embed/playlist/6BOzPVg32Rr6hcyyI8IBOy?theme=0"
+                        width="100%"
+                        height="352"
+                        frameborder="0"
+                        allowfullscreen
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                        loading="lazy">
+                    </iframe>
 
                 </article>
 
@@ -149,16 +248,24 @@
 
     </main>
 
+
+    <!-- Footer -->
+
     <footer>
+
         <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+
         <span>音楽</span>
+
     </footer>
 
-    <script src="transitions.js"></script>
-    <script src="winter.js"></script>
+
+    <!-- JavaScript -->
+
     <script src="menu.js"></script>
-    <script src="transitions.js"></script>
+    <script src="transition.js"></script>
     <script src="winter.js"></script>
 
 </body>
+
 </html>
