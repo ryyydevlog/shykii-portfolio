@@ -635,3 +635,414 @@ footer{font-size:10px;font-weight:600;letter-spacing:.15em;color:#918b8b;border-
     }
 
 }
+/* ================================== */
+/*       RESPONSIVE OPTIMIZATION      */
+/* ================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header {
+    min-height: 75px;
+}
+
+.navigation a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.about-content,
+.project-card,
+.social-card,
+.social-info {
+    min-width: 0;
+}
+
+.project-description,
+.social-info p,
+.about-content p {
+    overflow-wrap: anywhere;
+}
+
+/* ================================== */
+/*           LARGE DESKTOP            */
+/* ================================== */
+
+@media screen and (min-width: 1440px) {
+
+    .about-container {
+        max-width: 1400px;
+        gap: 100px;
+    }
+
+    .projects-container {
+        max-width: 1500px;
+    }
+
+    .socials-container {
+        max-width: 1100px;
+    }
+
+    .project-cover {
+        height: 280px;
+    }
+
+}
+
+/* ================================== */
+/*              TABLET                */
+/* ================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .header {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .about-container {
+        width: 90%;
+        gap: 35px;
+    }
+
+    .about-content h1 {
+        font-size: clamp(48px, 8vw, 85px);
+    }
+
+    .about-portrait img {
+        max-height: 500px;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .socials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects-heading h1,
+    .socials-heading h1 {
+        font-size: clamp(45px, 8vw, 85px);
+    }
+
+}
+
+/* ================================== */
+/*              MOBILE                */
+/* ================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 20px;
+        min-height: 65px;
+    }
+
+    .mark {
+        font-size: 23px;
+        flex-shrink: 0;
+    }
+
+    .navigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 8px 22px;
+    }
+
+    .navigation a {
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    /* Welcome page */
+
+    .entrance {
+        min-height: 100svh;
+        grid-template-rows: auto 1fr auto;
+    }
+
+    .hero {
+        min-height: calc(100svh - 120px);
+        grid-template-rows: auto minmax(260px, 1fr) auto;
+    }
+
+    .composition {
+        min-height: 300px;
+    }
+
+    .name {
+        font-size: 21vw;
+        letter-spacing: -0.07em;
+    }
+
+    .name span {
+        font-size: 0.78em;
+    }
+
+    .portrait {
+        inset: 0;
+    }
+
+    .portrait img {
+        width: 95%;
+        max-width: 420px;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+        padding: 0 15px;
+    }
+
+    .greeting {
+        padding: 15px 20px 25px;
+        margin: 0 auto;
+    }
+
+    .welcome {
+        font-size: 30px;
+    }
+
+    .description {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .link-start {
+        min-height: 48px;
+        padding: 14px 30px;
+    }
+
+    .side-label {
+        display: none;
+    }
+
+    /* About page */
+
+    .about-container {
+        grid-template-columns: 1fr;
+        width: 88%;
+        padding: 45px 0;
+        gap: 40px;
+    }
+
+    .about-content h1 {
+        font-size: clamp(50px, 12vw, 85px);
+        letter-spacing: -3px;
+    }
+
+    .about-content h2 {
+        font-size: 23px;
+    }
+
+    .about-content > p:not(.about-japanese) {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .about-portrait img {
+        max-height: 450px;
+    }
+
+    .interests {
+        gap: 10px;
+    }
+
+    .interests span {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    /* Projects page */
+
+    .projects-container {
+        width: 88%;
+        padding: 45px 0;
+    }
+
+    .projects-heading {
+        margin-bottom: 35px;
+    }
+
+    .projects-heading h1 {
+        font-size: clamp(42px, 10vw, 70px);
+        letter-spacing: -2px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .project-cover {
+        height: 220px;
+    }
+
+    .project-info {
+        padding: 22px;
+    }
+
+    .project-description {
+        min-height: 0;
+    }
+
+    .project-button,
+    .project-details summary {
+        min-height: 44px;
+    }
+
+    /* Socials page */
+
+    .socials-container {
+        width: 88%;
+        padding: 45px 0;
+    }
+
+    .socials-heading {
+        margin-bottom: 35px;
+    }
+
+    .socials-heading h1 {
+        font-size: clamp(42px, 10vw, 70px);
+        letter-spacing: -2px;
+    }
+
+    .socials-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .social-card {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .social-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .social-icon i {
+        font-size: 25px;
+    }
+
+    .social-info h2 {
+        font-size: 17px;
+    }
+
+    .social-info p {
+        font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+        flex-wrap: wrap;
+        gap: 10px;
+        min-height: 55px;
+        padding: 15px 20px;
+        font-size: 10px;
+    }
+
+}
+
+/* ================================== */
+/*           SMALL MOBILE             */
+/* ================================== */
+
+@media screen and (max-width: 380px) {
+
+    .navigation {
+        gap: 8px 14px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .composition {
+        min-height: 260px;
+    }
+
+    .name {
+        font-size: 20vw;
+    }
+
+    .welcome {
+        font-size: 25px;
+    }
+
+    .project-cover {
+        height: 180px;
+    }
+
+    .social-card {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .social-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+}
+
+/* ================================== */
+/*         TOUCHSCREEN DEVICES        */
+/* ================================== */
+
+@media (hover: none) {
+
+    .project-card:hover,
+    .social-card:hover {
+        transform: none;
+    }
+
+    .social-card:hover .social-icon i {
+        transform: none;
+    }
+
+    .project-card:active,
+    .social-card[href]:active {
+        border-color: var(--red);
+    }
+
+}
+
+/* Accessibility and performance */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
