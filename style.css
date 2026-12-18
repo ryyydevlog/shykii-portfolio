@@ -1613,3 +1613,298 @@ body.page-leaving::after {
     }
 
 }
+/* ================================== */
+/*            MUSIC PAGE              */
+/* ================================== */
+
+.music-page {
+    background: #101010;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.music-container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* Heading */
+
+.music-heading {
+    margin-bottom: 45px;
+    animation: appear 0.8s ease both;
+}
+
+.music-heading h1 {
+    font-size: clamp(45px, 7vw, 100px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1;
+    margin: 15px 0 25px;
+}
+
+.music-heading h1 span {
+    color: var(--red);
+}
+
+.music-heading > p:last-child {
+    font-size: 17px;
+    color: #aaa;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* Featured soundtrack */
+
+.featured-music {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+
+    background: #151515;
+    border: 1px solid #303030;
+
+    overflow: hidden;
+
+    animation: appear 1s ease both;
+}
+
+/* Featured artwork */
+
+.music-art {
+    position: relative;
+    min-height: 470px;
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at center,
+        #54262d,
+        #111111 80%
+    );
+}
+
+.music-art img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center top;
+
+    mask-image: linear-gradient(
+        to bottom,
+        black 50%,
+        transparent 95%
+    );
+}
+
+.music-art-content {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.music-art-content > span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--red);
+}
+
+.music-art-content h2 {
+    font-size: 45px;
+    letter-spacing: 6px;
+    margin: 15px 0;
+}
+
+.music-art-content p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #aaa;
+}
+
+/* Featured player */
+
+.featured-player {
+    padding: 35px;
+}
+
+.music-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--red);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.music-label i {
+    font-size: 20px;
+    color: #1ed760;
+}
+
+.featured-player h2 {
+    font-size: 32px;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.featured-player > p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Spotify player */
+
+.spotify-placeholder {
+    min-height: 160px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    background: #1b1b1b;
+    border: 1px dashed #393939;
+
+    color: #888;
+    font-size: 13px;
+}
+
+.spotify-placeholder i {
+    font-size: 35px;
+    color: #1ed760;
+}
+
+.music-page iframe {
+    display: block;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Playlist collection */
+
+.playlist-section {
+    margin-top: 55px;
+}
+
+.playlist-section > h2 {
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.playlist-section > h2 span {
+    font-size: 15px;
+    font-weight: normal;
+    color: var(--red);
+    margin-left: 10px;
+}
+
+.playlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.playlist-card {
+    padding: 22px;
+    border: 1px solid #303030;
+    background: #151515;
+    transition: 0.3s ease;
+}
+
+.playlist-card:hover {
+    border-color: var(--red);
+    box-shadow: 0 0 25px #ef666910;
+}
+
+.playlist-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.playlist-heading i {
+    color: var(--red);
+    font-size: 20px;
+}
+
+.playlist-description {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+    margin-bottom: 20px;
+}
+
+/* ================================== */
+/*          RESPONSIVE MUSIC          */
+/* ================================== */
+
+@media screen and (max-width: 900px) {
+
+    .playlist-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured-player {
+        padding: 25px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .music-container {
+        width: 90%;
+        padding: 40px 0;
+    }
+
+    .music-heading h1 {
+        font-size: clamp(40px, 10vw, 70px);
+        letter-spacing: -2px;
+    }
+
+    .music-heading > p:last-child {
+        line-height: 1.7;
+    }
+
+    .featured-music {
+        grid-template-columns: 1fr;
+    }
+
+    .music-art {
+        min-height: 350px;
+    }
+
+    .featured-player {
+        padding: 22px;
+    }
+
+    .featured-player h2 {
+        font-size: 26px;
+    }
+
+    .playlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .playlist-description {
+        min-height: 0;
+    }
+
+}
