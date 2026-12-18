@@ -4992,3 +4992,472 @@ html[data-theme]:not([data-theme="original"]) body::after {
     }
 
 }
+
+/* ========================================
+   27. ROSE DAWN — THEME CORRECTIONS
+======================================== */
+
+
+/* ----------------------------------------
+   General Colours
+---------------------------------------- */
+
+html[data-theme="rose"] {
+    color-scheme: light;
+}
+
+html[data-theme="rose"] body {
+    background: var(--bg);
+    color: var(--ivory);
+}
+
+html[data-theme="rose"] ::selection {
+    background: var(--red);
+    color: #ffffff;
+}
+
+
+/* ----------------------------------------
+   Welcome Page
+---------------------------------------- */
+
+html[data-theme="rose"] .entrance {
+    background: radial-gradient(
+        ellipse at center,
+        #ecd4dc,
+        var(--bg) 70%
+    );
+}
+
+html[data-theme="rose"] .japanese {
+    color: var(--muted);
+}
+
+html[data-theme="rose"] .name:not(.name-outline) {
+    color: var(--ivory);
+    text-shadow: none;
+}
+
+html[data-theme="rose"] .name span {
+    color: var(--red);
+}
+
+
+/* Portrait Outline */
+
+html[data-theme="rose"] .name-outline {
+    color: transparent;
+
+    -webkit-text-stroke:
+        1px rgba(73, 52, 60, 0.5);
+}
+
+html[data-theme="rose"] .name-outline span {
+    color: transparent;
+
+    -webkit-text-stroke:
+        1px rgba(150, 59, 89, 0.65);
+}
+
+html[data-theme="rose"] .portrait img {
+    filter:
+        drop-shadow(0 10px 22px rgba(150, 59, 89, 0.15));
+}
+
+
+/* Welcome Button */
+
+html[data-theme="rose"] .link-start:hover {
+    background: var(--theme-hover);
+    color: var(--red);
+    border-color: var(--red);
+}
+
+html[data-theme="rose"] .entrance.connected .status > span {
+    background: #34734f;
+    box-shadow: 0 0 9px rgba(52, 115, 79, 0.3);
+}
+
+
+/* ----------------------------------------
+   About Page
+---------------------------------------- */
+
+html[data-theme="rose"] .interests span {
+    background: var(--surface);
+
+    color: var(--ivory);
+
+    border-color: var(--border);
+}
+
+html[data-theme="rose"] .interests span:hover {
+    background: var(--theme-hover);
+
+    color: var(--red);
+
+    border-color: var(--red);
+}
+
+html[data-theme="rose"] .portrait-caption span {
+    color: var(--ivory);
+}
+
+html[data-theme="rose"] .portrait-glow {
+    background: radial-gradient(
+        ellipse at center,
+        rgba(150, 59, 89, 0.15),
+        transparent 70%
+    );
+}
+
+
+/* ----------------------------------------
+   Projects Page
+---------------------------------------- */
+
+html[data-theme="rose"] .project-info h2 {
+    color: var(--ivory);
+}
+
+html[data-theme="rose"] .project-tags span {
+    background: var(--surface);
+
+    color: var(--muted);
+
+    border-color: var(--border);
+}
+
+html[data-theme="rose"] .project-cover {
+    color: var(--ivory);
+
+    border-color: var(--border);
+}
+
+
+/* Project Cover Backgrounds */
+
+html[data-theme="rose"] .portfolio-cover {
+    background: radial-gradient(
+        ellipse at center,
+        #e4b9c8,
+        #fffafa 85%
+    );
+}
+
+html[data-theme="rose"] .java-cover {
+    background: radial-gradient(
+        ellipse at center,
+        #ecd2b7,
+        #fffafa 85%
+    );
+}
+
+html[data-theme="rose"] .algorithm-cover {
+    background: radial-gradient(
+        ellipse at center,
+        #ccd6e5,
+        #fffafa 85%
+    );
+}
+
+
+/* Project Buttons */
+
+html[data-theme="rose"] .project-button,
+html[data-theme="rose"] .project-details summary {
+    color: var(--ivory);
+
+    background: var(--surface);
+
+    border-color: var(--border);
+}
+
+html[data-theme="rose"] .project-button:hover,
+html[data-theme="rose"] .project-details summary:hover {
+    background: var(--red);
+
+    color: #ffffff;
+
+    border-color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Music Page
+---------------------------------------- */
+
+html[data-theme="rose"] .music-art {
+    background: radial-gradient(
+        ellipse at center,
+        #eac3d0,
+        #f8f1ef 85%
+    );
+}
+
+html[data-theme="rose"] .music-art-content h2,
+html[data-theme="rose"] .featured-player h2,
+html[data-theme="rose"] .playlist-heading {
+    color: var(--ivory);
+}
+
+html[data-theme="rose"] .music-art-content p,
+html[data-theme="rose"] .playlist-description {
+    color: var(--muted);
+}
+
+html[data-theme="rose"] .spotify-placeholder {
+    background: var(--surface);
+
+    color: var(--muted);
+
+    border-color: var(--border);
+}
+
+html[data-theme="rose"] .music-label i {
+    color: #176c3e;
+}
+
+
+/* ----------------------------------------
+   Social Media Colours
+---------------------------------------- */
+
+html[data-theme="rose"] .discord {
+    --brand: #4b50b9;
+}
+
+html[data-theme="rose"] .instagram {
+    --brand: #ac315f;
+}
+
+html[data-theme="rose"] .github {
+    --brand: #302934;
+}
+
+html[data-theme="rose"] .spotify {
+    --brand: #176c3e;
+}
+
+html[data-theme="rose"] .tiktok {
+    --brand: #247276;
+}
+
+
+/* Social Cards */
+
+html[data-theme="rose"] .social-icon {
+    background: var(--surface);
+
+    border-color: var(--border);
+}
+
+html[data-theme="rose"] .social-card[href]:hover {
+    background: var(--theme-hover);
+
+    border-color: var(--brand);
+}
+
+html[data-theme="rose"] .social-card[href]:hover .social-icon {
+    background: var(--brand);
+
+    color: #ffffff;
+}
+
+html[data-theme="rose"] .social-arrow {
+    color: var(--muted);
+}
+
+
+/* ----------------------------------------
+   Developer Skill Tree
+---------------------------------------- */
+
+html[data-theme="rose"] .tree-node:hover,
+html[data-theme="rose"] .tree-node.selected {
+    background: var(--theme-hover);
+
+    border-color: var(--red);
+}
+
+
+/* Practicing Status */
+
+html[data-theme="rose"] .tree-node.practicing small,
+html[data-theme="rose"] .tree-status.practicing {
+    color: #34734f;
+}
+
+html[data-theme="rose"] .tree-dot.practicing {
+    background: #34734f;
+}
+
+
+/* Learning Status */
+
+html[data-theme="rose"] .tree-node.learning small,
+html[data-theme="rose"] .tree-status.learning {
+    color: #8a5c21;
+}
+
+html[data-theme="rose"] .tree-dot.learning {
+    background: #8a5c21;
+}
+
+
+/* Planned Status */
+
+html[data-theme="rose"] .tree-node.planned small,
+html[data-theme="rose"] .tree-status.planned {
+    color: var(--muted);
+}
+
+
+/* ----------------------------------------
+   System Archive
+---------------------------------------- */
+
+html[data-theme="rose"] .patch-added {
+    color: var(--red);
+}
+
+html[data-theme="rose"] .patch-improved {
+    color: #8a5c21;
+}
+
+html[data-theme="rose"] .patch-fixed {
+    color: #34734f;
+}
+
+html[data-theme="rose"] .patch-badge {
+    background: var(--theme-hover);
+
+    color: var(--red);
+
+    border-color: var(--border);
+}
+
+
+/* ----------------------------------------
+   System Menu
+---------------------------------------- */
+
+html[data-theme="rose"] .system-menu-button:hover,
+html[data-theme="rose"] .system-close:hover,
+html[data-theme="rose"] .winter-toggle:hover {
+    color: var(--red);
+
+    background: var(--theme-hover);
+
+    border-color: var(--red);
+}
+
+html[data-theme="rose"] .system-links a.active {
+    background: var(--theme-hover);
+
+    border-left-color: var(--red);
+}
+
+html[data-theme="rose"] .appearance-option.selected {
+    background: var(--theme-hover);
+
+    border-color: var(--red);
+}
+
+html[data-theme="rose"] .appearance-option.selected .appearance-check {
+    background: var(--red);
+
+    color: #ffffff;
+}
+
+
+/* ----------------------------------------
+   Startup Screen
+---------------------------------------- */
+
+html[data-theme="rose"] .startup-progress {
+    background: var(--border);
+}
+
+html[data-theme="rose"] .startup-skip {
+    border-color: var(--border);
+
+    color: var(--muted);
+}
+
+html[data-theme="rose"] .loader-ring {
+    border-color: var(--border);
+
+    border-top-color: var(--red);
+    border-bottom-color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Footer
+---------------------------------------- */
+
+html[data-theme="rose"] footer {
+    color: var(--muted);
+
+    border-top-color: var(--border);
+}
+
+html[data-theme="rose"] .winter-toggle.winter-active {
+    color: var(--red);
+
+    border-color: var(--red);
+}
+
+
+/* ==================================================
+   28. ROSE DAWN — CUSTOM DOT CURSOR
+   ================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    /* Dark Rose Dot — Default Cursor */
+
+    html[data-theme="rose"] body,
+    html[data-theme="rose"] .system-menu,
+    html[data-theme="rose"] .startup-screen {
+
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='4' fill='%2349343c' stroke='%23fffafa' stroke-width='1'/%3E%3C/svg%3E")
+        12 12, auto;
+
+    }
+
+
+    /* Larger Rose Dot — Interactive Elements */
+
+    html[data-theme="rose"] a[href],
+    html[data-theme="rose"] button:not(:disabled),
+    html[data-theme="rose"] summary,
+    html[data-theme="rose"] select,
+    html[data-theme="rose"] .project-button {
+
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='6' fill='%23963b59' stroke='%23fffafa' stroke-width='1'/%3E%3C/svg%3E")
+        12 12, pointer;
+
+    }
+
+
+    /* Disabled Controls */
+
+    html[data-theme="rose"] button:disabled {
+        cursor: not-allowed;
+    }
+
+    html[data-theme="rose"] .link-start:disabled {
+        cursor: wait;
+    }
+
+
+    /* Text Input */
+
+    html[data-theme="rose"] input,
+    html[data-theme="rose"] textarea {
+        cursor: text;
+    }
+
+}
