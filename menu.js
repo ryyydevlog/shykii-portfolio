@@ -1,5 +1,5 @@
 /* ========================================
-   SHYKII 冬 — SYSTEM MENU
+   SHYKII 冬 — WORLD NAVIGATION
 ======================================== */
 
 (() => {
@@ -12,63 +12,77 @@
 
     if (!header) return;
 
-    // Prevent duplicate menu initialization
     if (document.getElementById("system-menu")) return;
 
 
     /* ========================================
-       02. MENU PAGES
+       02. WORLD FLOORS
     ======================================== */
 
     const pages = [
 
         {
-            name: "Home",
-            japanese: "ホーム",
+            floor: "01",
+            name: "Starting Town",
+            japanese: "ホーム · Home",
             icon: "fa-house",
             url: "index.html"
         },
 
         {
+            floor: "02",
             name: "Player Profile",
-            japanese: "プロフィール",
+            japanese: "プロフィール · About",
             icon: "fa-user",
             url: "about.html"
         },
 
         {
-            name: "Skill Archive",
-            japanese: "スキル",
+            floor: "03",
+            name: "Training Grounds",
+            japanese: "スキル · Skills",
             icon: "fa-bolt",
             url: "skills.html"
         },
 
         {
-            name: "Projects",
-            japanese: "作品集",
+            floor: "04",
+            name: "Creator's Workshop",
+            japanese: "作品集 · Projects",
             icon: "fa-code",
             url: "projects.html"
         },
 
         {
-            name: "Soundtrack",
-            japanese: "音楽",
+            floor: "05",
+            name: "Sound Sanctuary",
+            japanese: "音楽 · Music",
             icon: "fa-music",
             url: "music.html"
         },
 
         {
-            name: "Socials",
-            japanese: "交流",
+            floor: "06",
+            name: "Communication Hub",
+            japanese: "交流 · Socials",
             icon: "fa-globe",
             url: "socials.html"
         },
 
         {
-            name: "Patch Notes",
-            japanese: "更新履歴",
+            floor: "07",
+            name: "System Archive",
+            japanese: "更新履歴 · Patch Notes",
             icon: "fa-clock-rotate-left",
             url: "patchnotes.html"
+        },
+
+        {
+            floor: "08",
+            name: "Present World",
+            japanese: "現在 · Now",
+            icon: "fa-clock",
+            url: "now.html"
         }
 
     ];
@@ -81,11 +95,11 @@
     const menu = document.createElement("dialog");
 
     menu.id = "system-menu";
+
     menu.className = "system-menu";
 
     menu.setAttribute("aria-labelledby", "menu-title");
 
-    // Keep original navigation if dialog is unsupported
     if (typeof menu.showModal !== "function") return;
 
 
@@ -96,10 +110,13 @@
     const menuButton = document.createElement("button");
 
     menuButton.className = "system-menu-button";
+
     menuButton.type = "button";
 
     menuButton.setAttribute("aria-haspopup", "dialog");
+
     menuButton.setAttribute("aria-controls", "system-menu");
+
     menuButton.setAttribute("aria-expanded", "false");
 
     menuButton.innerHTML = `
@@ -116,17 +133,25 @@
 
 
     /* ========================================
-       05. GENERATE NAVIGATION LINKS
+       05. GENERATE FLOOR LINKS
     ======================================== */
 
     const menuLinks = pages.map(page => `
 
         <a href="${page.url}">
 
+            <span class="floor-number">
+
+                <span>FLOOR</span>
+
+                <strong>${page.floor}</strong>
+
+            </span>
+
             <i class="fa-solid ${page.icon}"
                aria-hidden="true"></i>
 
-            <div>
+            <div class="floor-information">
 
                 <strong>${page.name}</strong>
 
@@ -144,51 +169,43 @@
 
 
     /* ========================================
-       06. SYSTEM MENU STRUCTURE
+       06. MENU STRUCTURE
     ======================================== */
 
     menu.innerHTML = `
 
         <div class="system-panel">
 
-            <!-- Menu Heading -->
-
             <div class="system-heading">
 
                 <div>
 
                     <span class="system-japanese">
-                        メインメニュー
+                        階層移動
                     </span>
 
                     <h2 id="menu-title">
-                        SYSTEM MENU
+                        FLOOR DIRECTORY
                     </h2>
 
                 </div>
 
-                <button
-                    class="system-close"
-                    aria-label="Close menu"
-                    type="button"
-                >
+                <button class="system-close"
+                        type="button"
+                        aria-label="Close menu">
                     ×
                 </button>
 
             </div>
 
 
-            <!-- Navigation Links -->
-
             <nav class="system-links"
-                 aria-label="Main navigation">
+                 aria-label="World navigation">
 
                 ${menuLinks}
 
             </nav>
 
-
-            <!-- Menu Footer -->
 
             <div class="system-footer">
 
@@ -215,13 +232,15 @@
        07. MENU ELEMENTS
     ======================================== */
 
-    const closeButton = menu.querySelector(".system-close");
+    const closeButton =
+        menu.querySelector(".system-close");
 
-    const links = menu.querySelectorAll(".system-links a");
+    const links =
+        menu.querySelectorAll(".system-links a");
 
 
     /* ========================================
-       08. HIGHLIGHT CURRENT PAGE
+       08. CURRENT FLOOR
     ======================================== */
 
     const currentPage =
@@ -245,7 +264,7 @@
 
 
     /* ========================================
-       09. OPEN SYSTEM MENU
+       09. OPEN AND CLOSE MENU
     ======================================== */
 
     function openMenu() {
@@ -254,31 +273,25 @@
 
         menu.showModal();
 
-        menuButton.setAttribute("aria-expanded", "true");
-
         document.body.classList.add("menu-open");
+
+        menuButton.setAttribute("aria-expanded", "true");
 
         closeButton.focus();
 
     }
 
 
-    /* ========================================
-       10. CLOSE SYSTEM MENU
-    ======================================== */
-
     function closeMenu() {
 
-        if (!menu.open) return;
+        if (menu.open) {
 
-        menu.close();
+            menu.close();
+
+        }
 
     }
 
-
-    /* ========================================
-       11. MENU BUTTON EVENTS
-    ======================================== */
 
     menuButton.addEventListener("click", openMenu);
 
@@ -286,7 +299,7 @@
 
 
     /* ========================================
-       12. RESTORE PAGE STATE
+       10. RESTORE PAGE STATE
     ======================================== */
 
     menu.addEventListener("close", () => {
@@ -301,7 +314,7 @@
 
 
     /* ========================================
-       13. CLOSE WHEN CLICKING OUTSIDE
+       11. OUTSIDE CLICK
     ======================================== */
 
     menu.addEventListener("click", event => {
@@ -316,14 +329,13 @@
 
 
     /* ========================================
-       14. CLOSE WHEN SELECTING A PAGE
+       12. FLOOR SELECTION
     ======================================== */
 
     links.forEach(link => {
 
         link.addEventListener("click", event => {
 
-            // Preserve Ctrl + Click and similar shortcuts
             if (
                 event.ctrlKey ||
                 event.metaKey ||
@@ -339,7 +351,7 @@
 
 
     /* ========================================
-       15. ENABLE SYSTEM NAVIGATION
+       13. ENABLE SYSTEM MENU
     ======================================== */
 
     header.classList.add("system-enabled");
