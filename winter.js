@@ -1,5 +1,11 @@
 (() => {
 
+    /* Prevent duplicate winter mode initialization */
+
+    if (window.winterInitialized) return;
+
+    window.winterInitialized = true;
+
     // Winter mode settings
 
     const reducedMotion = window.matchMedia(

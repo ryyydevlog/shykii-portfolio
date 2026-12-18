@@ -3046,3 +3046,333 @@ body.startup-active {
     }
 
 }
+
+/* ========================================
+   17. LIVE GITHUB STATUS
+======================================== */
+
+.github-status {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 60px auto;
+    padding: 30px;
+
+    background: var(--panel);
+    border: 1px solid var(--border);
+}
+
+
+/* ----------------------------------------
+   GitHub Header
+---------------------------------------- */
+
+.github-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.github-icon {
+    font-size: 46px;
+    color: var(--ivory);
+}
+
+.github-japanese {
+    color: var(--red);
+
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+.github-heading h2 {
+    margin: 0 0 6px;
+
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.github-heading a {
+    color: var(--muted);
+    font-size: 13px;
+
+    text-decoration: none;
+}
+
+.github-heading a:hover {
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Connection Status
+---------------------------------------- */
+
+.github-connection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-left: auto;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.github-connection::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    background: currentColor;
+    border-radius: 50%;
+}
+
+.github-connection.connected {
+    color: var(--red);
+}
+
+.github-connection.connected::before {
+    box-shadow: 0 0 10px var(--red);
+
+    animation: githubPulse 2s ease infinite;
+}
+
+.github-connection.disconnected {
+    color: var(--muted);
+}
+
+
+/* ----------------------------------------
+   GitHub Statistics
+---------------------------------------- */
+
+.github-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.github-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    padding: 25px 10px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+
+    transition: 0.3s ease;
+}
+
+.github-stat:hover {
+    border-color: var(--red);
+    transform: translateY(-4px);
+}
+
+.github-stat i {
+    color: var(--red);
+    font-size: 20px;
+}
+
+.github-stat strong {
+    color: var(--ivory);
+
+    font-size: 32px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.github-stat span {
+    color: var(--muted);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------
+   Latest Repository
+---------------------------------------- */
+
+.github-label {
+    margin-bottom: 12px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.github-repository {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+
+    color: var(--ivory);
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.github-repository:hover {
+    border-color: var(--red);
+    background: rgba(239, 102, 105, 0.05);
+}
+
+.github-repository i {
+    color: var(--red);
+    font-size: 20px;
+}
+
+.github-repository div {
+    flex: 1;
+    min-width: 0;
+}
+
+.github-repository strong {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.github-repository p {
+    margin-top: 6px;
+
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.github-repository i:last-child {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* ----------------------------------------
+   GitHub Footer
+---------------------------------------- */
+
+.github-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-top: 20px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------
+   Animations
+---------------------------------------- */
+
+@keyframes githubPulse {
+
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Mobile Optimization
+---------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .github-status {
+        margin: 35px auto;
+        padding: 18px;
+    }
+
+    .github-header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .github-icon {
+        font-size: 35px;
+    }
+
+    .github-heading h2 {
+        font-size: 15px;
+    }
+
+    .github-connection {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .github-stats {
+        gap: 8px;
+    }
+
+    .github-stat {
+        padding: 20px 5px;
+    }
+
+    .github-stat strong {
+        font-size: 25px;
+    }
+
+    .github-stat span {
+        font-size: 10px;
+        letter-spacing: 0;
+    }
+
+    .github-repository {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .github-footer {
+        font-size: 9px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .github-connection.connected::before {
+        animation: none;
+    }
+
+    .github-stat,
+    .github-repository {
+        transition: none;
+    }
+
+    .github-stat:hover {
+        transform: none;
+    }
+
+}
