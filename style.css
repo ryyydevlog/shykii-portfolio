@@ -1152,3 +1152,169 @@ img {
     }
 
 }
+/* ================================== */
+/*        REFINED DESKTOP HERO        */
+/* ================================== */
+
+@media screen and (min-width: 769px) {
+
+    .entrance {
+        min-height: 100svh;
+        grid-template-rows: 75px 1fr 55px;
+    }
+
+    .hero {
+        min-height: 0;
+        grid-template-rows: auto auto auto;
+        align-content: center;
+        gap: 15px;
+    }
+
+    /* Opening text */
+
+    .eyebrow {
+        font-size: 14px;
+        letter-spacing: 5px;
+        margin: 0;
+    }
+
+    /* Main composition */
+
+    .composition {
+        position: relative;
+        width: 100%;
+        height: clamp(330px, 57vh, 680px);
+        min-height: 0;
+        isolation: isolate;
+    }
+
+    /* Character portrait */
+
+    .portrait {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+
+        display: grid;
+        place-items: center;
+
+        mask-image: linear-gradient(
+            to bottom,
+            black 0%,
+            black 65%,
+            transparent 100%
+        );
+    }
+
+    .portrait img {
+        width: clamp(340px, 36vw, 600px);
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center top;
+
+        filter: drop-shadow(0 0 30px #ef666915);
+    }
+
+    /* Oversized foreground name */
+
+    .name:not(.name-outline) {
+        position: absolute;
+
+        left: 50%;
+        bottom: 0;
+
+        transform: translateX(-50%);
+
+        z-index: 4;
+
+        font-size: clamp(100px, 17vw, 280px);
+        font-weight: 900;
+        letter-spacing: -0.07em;
+        line-height: 0.9;
+
+        color: #f5f2ef;
+
+        text-shadow: 0 10px 35px #0008;
+
+        animation: desktop-name-reveal 1.2s ease both;
+    }
+
+    .name span {
+        font-size: 0.78em;
+        color: #ef6669;
+    }
+
+    .name-outline {
+        display: none;
+    }
+
+    /* Welcome message */
+
+    .greeting {
+        margin: 0 auto;
+        padding: 5px 25px 20px;
+    }
+
+    .welcome {
+        font-size: clamp(28px, 3vw, 45px);
+        margin: 0 0 12px;
+    }
+
+    .description {
+        font-size: 17px;
+        line-height: 1.7;
+        max-width: 550px;
+        margin: 0 auto 22px;
+    }
+
+    .link-start {
+        padding: 15px 35px;
+        min-height: 48px;
+    }
+
+}
+
+/* Desktop entrance animation */
+
+@keyframes desktop-name-reveal {
+
+    from {
+        opacity: 0;
+        translate: 0 25px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+
+}
+
+/* Smaller laptop screens */
+
+@media screen and (min-width: 769px)
+              and (max-height: 800px) {
+
+    .composition {
+        height: clamp(250px, 49vh, 400px);
+    }
+
+    .name:not(.name-outline) {
+        font-size: min(17vw, 215px);
+    }
+
+    .hero {
+        gap: 10px;
+    }
+
+    .welcome {
+        font-size: 30px;
+    }
+
+    .description {
+        font-size: 15px;
+        margin-bottom: 16px;
+    }
+
+}
