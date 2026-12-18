@@ -18,7 +18,7 @@ if (button) {
             status.innerHTML = "<span></span> CONNECTED";
 
             setTimeout(() => {
-                window.location.href = "about.html";
+                navigateWithTransition("about.html");
             }, 500);
 
         }, 1000);

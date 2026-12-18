@@ -1152,3 +1152,56 @@ img {
     }
 
 }
+/* ================================== */
+/*          PAGE TRANSITIONS          */
+/* ================================== */
+
+body::after {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background: #101010;
+
+    z-index: 9999;
+    pointer-events: none;
+
+    opacity: 0;
+
+    transition: opacity 0.35s ease;
+}
+
+/* Entering a page */
+
+body.page-enter::after {
+    animation: page-reveal 0.65s ease forwards;
+}
+
+/* Leaving a page */
+
+body.page-leaving::after {
+    animation: none;
+    opacity: 1;
+}
+
+@keyframes page-reveal {
+
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    body::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
