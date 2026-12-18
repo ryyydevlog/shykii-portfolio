@@ -1046,3 +1046,109 @@ img {
     }
 
 }
+/* Refined mobile welcome page */
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        grid-template-rows: auto auto auto;
+        align-content: center;
+        gap: 12px;
+    }
+
+    .composition {
+        position: relative;
+        height: clamp(300px, 50svh, 480px);
+        min-height: 300px;
+        width: 100%;
+    }
+
+    /* Portrait */
+
+    .portrait {
+        inset: 0 0 20px;
+        display: grid;
+        place-items: center;
+        mask-image: linear-gradient(
+            to bottom,
+            black 65%,
+            transparent 100%
+        );
+    }
+
+    .portrait img {
+        width: 100%;
+        height: 100%;
+        max-width: 450px;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    /* Name in front of the portrait */
+
+    .name:not(.name-outline) {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        z-index: 4;
+
+        transform: translateX(-50%);
+
+        font-size: clamp(55px, 16vw, 105px);
+        letter-spacing: -0.07em;
+        line-height: 1;
+
+        color: #f5f2ef;
+        text-shadow: 0 5px 25px #000;
+
+        animation: mobile-name-reveal 1.2s ease both;
+    }
+
+    .name span {
+        color: #ef6669;
+        font-size: 0.8em;
+    }
+
+    .name-outline {
+        display: none;
+    }
+
+    /* Greeting */
+
+    .greeting {
+        padding: 8px 25px 25px;
+        margin: 0 auto;
+    }
+
+    .welcome {
+        font-size: clamp(22px, 6vw, 32px);
+        margin-bottom: 12px;
+    }
+
+    .description {
+        max-width: 300px;
+        margin: 0 auto 22px;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2.5px;
+    }
+
+}
+
+@keyframes mobile-name-reveal {
+
+    from {
+        opacity: 0;
+        translate: 0 15px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+
+}
