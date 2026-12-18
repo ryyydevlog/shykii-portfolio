@@ -1,13 +1,97 @@
 /* ========================================
-   SYSTEM MENU
+   SHYKII 冬 — SYSTEM MENU
 ======================================== */
 
 (() => {
+
+    /* ========================================
+       01. INITIALIZATION
+    ======================================== */
+
     const header = document.querySelector("header");
 
     if (!header) return;
 
-    /* Create menu button */
+    // Prevent duplicate menu initialization
+    if (document.getElementById("system-menu")) return;
+
+
+    /* ========================================
+       02. MENU PAGES
+    ======================================== */
+
+    const pages = [
+
+        {
+            name: "Home",
+            japanese: "ホーム",
+            icon: "fa-house",
+            url: "index.html"
+        },
+
+        {
+            name: "Player Profile",
+            japanese: "プロフィール",
+            icon: "fa-user",
+            url: "about.html"
+        },
+
+        {
+            name: "Skill Archive",
+            japanese: "スキル",
+            icon: "fa-bolt",
+            url: "skills.html"
+        },
+
+        {
+            name: "Projects",
+            japanese: "作品集",
+            icon: "fa-code",
+            url: "projects.html"
+        },
+
+        {
+            name: "Soundtrack",
+            japanese: "音楽",
+            icon: "fa-music",
+            url: "music.html"
+        },
+
+        {
+            name: "Socials",
+            japanese: "交流",
+            icon: "fa-globe",
+            url: "socials.html"
+        },
+
+        {
+            name: "Patch Notes",
+            japanese: "更新履歴",
+            icon: "fa-clock-rotate-left",
+            url: "patchnotes.html"
+        }
+
+    ];
+
+
+    /* ========================================
+       03. CREATE MENU DIALOG
+    ======================================== */
+
+    const menu = document.createElement("dialog");
+
+    menu.id = "system-menu";
+    menu.className = "system-menu";
+
+    menu.setAttribute("aria-labelledby", "menu-title");
+
+    // Keep original navigation if dialog is unsupported
+    if (typeof menu.showModal !== "function") return;
+
+
+    /* ========================================
+       04. CREATE MENU BUTTON
+    ======================================== */
 
     const menuButton = document.createElement("button");
 
@@ -19,32 +103,68 @@
     menuButton.setAttribute("aria-expanded", "false");
 
     menuButton.innerHTML = `
-        <span class="menu-symbol">☰</span>
+
+        <span class="menu-symbol" aria-hidden="true">
+            ☰
+        </span>
+
         <span>MENU</span>
+
     `;
 
     header.appendChild(menuButton);
 
-    /* Create system menu */
 
-    const menu = document.createElement("dialog");
+    /* ========================================
+       05. GENERATE NAVIGATION LINKS
+    ======================================== */
 
-    menu.id = "system-menu";
-    menu.className = "system-menu";
+    const menuLinks = pages.map(page => `
 
-    menu.setAttribute("aria-labelledby", "menu-title");
+        <a href="${page.url}">
+
+            <i class="fa-solid ${page.icon}"
+               aria-hidden="true"></i>
+
+            <div>
+
+                <strong>${page.name}</strong>
+
+                <small>${page.japanese}</small>
+
+            </div>
+
+            <span class="menu-arrow" aria-hidden="true">
+                ›
+            </span>
+
+        </a>
+
+    `).join("");
+
+
+    /* ========================================
+       06. SYSTEM MENU STRUCTURE
+    ======================================== */
 
     menu.innerHTML = `
+
         <div class="system-panel">
+
+            <!-- Menu Heading -->
 
             <div class="system-heading">
 
                 <div>
+
                     <span class="system-japanese">
                         メインメニュー
                     </span>
 
-                    <h2 id="menu-title">SYSTEM MENU</h2>
+                    <h2 id="menu-title">
+                        SYSTEM MENU
+                    </h2>
+
                 </div>
 
                 <button
@@ -57,70 +177,27 @@
 
             </div>
 
+
+            <!-- Navigation Links -->
+
             <nav class="system-links"
                  aria-label="Main navigation">
 
-                <a href="index.html">
-                    <i class="fa-solid fa-house"></i>
-                    <div>
-                        <strong>Home</strong>
-                        <small>ホーム</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
-
-                <a href="about.html">
-                    <i class="fa-solid fa-user"></i>
-                    <div>
-                        <strong>Player Profile</strong>
-                        <small>プロフィール</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
-
-                <a href="skills.html">
-                    <i class="fa-solid fa-bolt"></i>
-                    <div>
-                        <strong>Skill Archive</strong>
-                        <small>スキル</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
-
-                <a href="projects.html">
-                    <i class="fa-solid fa-code"></i>
-                    <div>
-                        <strong>Projects</strong>
-                        <small>作品集</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
-
-                <a href="music.html">
-                    <i class="fa-solid fa-music"></i>
-                    <div>
-                        <strong>Soundtrack</strong>
-                        <small>音楽</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
-
-                <a href="socials.html">
-                    <i class="fa-solid fa-globe"></i>
-                    <div>
-                        <strong>Socials</strong>
-                        <small>交流</small>
-                    </div>
-                    <span class="menu-arrow">›</span>
-                </a>
+                ${menuLinks}
 
             </nav>
+
+
+            <!-- Menu Footer -->
 
             <div class="system-footer">
 
                 <span>
+
                     <span class="system-status"></span>
+
                     SYSTEM ONLINE
+
                 </span>
 
                 <span>shykii 冬</span>
@@ -128,62 +205,142 @@
             </div>
 
         </div>
+
     `;
 
     document.body.appendChild(menu);
 
+
+    /* ========================================
+       07. MENU ELEMENTS
+    ======================================== */
+
     const closeButton = menu.querySelector(".system-close");
+
     const links = menu.querySelectorAll(".system-links a");
 
-    /* Highlight current page */
+
+    /* ========================================
+       08. HIGHLIGHT CURRENT PAGE
+    ======================================== */
 
     const currentPage =
+
         window.location.pathname.split("/").pop()
+
         || "index.html";
 
+
     links.forEach(link => {
+
         if (link.getAttribute("href") === currentPage) {
+
             link.classList.add("active");
+
             link.setAttribute("aria-current", "page");
+
         }
 
-        link.addEventListener("click", () => {
-            menu.close();
-        });
     });
 
-    /* Open menu */
 
-    menuButton.addEventListener("click", () => {
+    /* ========================================
+       09. OPEN SYSTEM MENU
+    ======================================== */
+
+    function openMenu() {
+
+        if (menu.open) return;
+
         menu.showModal();
 
         menuButton.setAttribute("aria-expanded", "true");
+
         document.body.classList.add("menu-open");
 
         closeButton.focus();
-    });
 
-    /* Close menu */
+    }
 
-    closeButton.addEventListener("click", () => {
+
+    /* ========================================
+       10. CLOSE SYSTEM MENU
+    ======================================== */
+
+    function closeMenu() {
+
+        if (!menu.open) return;
+
         menu.close();
-    });
+
+    }
+
+
+    /* ========================================
+       11. MENU BUTTON EVENTS
+    ======================================== */
+
+    menuButton.addEventListener("click", openMenu);
+
+    closeButton.addEventListener("click", closeMenu);
+
+
+    /* ========================================
+       12. RESTORE PAGE STATE
+    ======================================== */
 
     menu.addEventListener("close", () => {
+
         document.body.classList.remove("menu-open");
+
         menuButton.setAttribute("aria-expanded", "false");
+
         menuButton.focus();
+
     });
 
-    /* Close when clicking outside */
+
+    /* ========================================
+       13. CLOSE WHEN CLICKING OUTSIDE
+    ======================================== */
 
     menu.addEventListener("click", event => {
+
         if (event.target === menu) {
-            menu.close();
+
+            closeMenu();
+
         }
+
     });
 
-    /* Enable new navigation */
+
+    /* ========================================
+       14. CLOSE WHEN SELECTING A PAGE
+    ======================================== */
+
+    links.forEach(link => {
+
+        link.addEventListener("click", event => {
+
+            // Preserve Ctrl + Click and similar shortcuts
+            if (
+                event.ctrlKey ||
+                event.metaKey ||
+                event.shiftKey ||
+                event.altKey
+            ) return;
+
+            closeMenu();
+
+        });
+
+    });
+
+
+    /* ========================================
+       15. ENABLE SYSTEM NAVIGATION
+    ======================================== */
 
     header.classList.add("system-enabled");
 
