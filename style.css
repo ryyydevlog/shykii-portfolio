@@ -5577,3 +5577,440 @@ html[data-theme="rose"] .emberveil-cover {
     }
 
 }
+/* ========================================
+   30. CINEMATIC WELCOME PAGE
+======================================== */
+
+.entrance#entrance {
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            color-mix(in srgb, var(--red) 12%, var(--bg)),
+            var(--bg) 65%
+        );
+}
+
+
+/* Cinematic Portrait Lighting */
+
+.entrance .portrait img {
+    filter: drop-shadow(
+        0 15px 45px
+        color-mix(in srgb, var(--red) 20%, transparent)
+    );
+}
+
+
+/* Welcome Message */
+
+.welcome {
+    letter-spacing: -1.5px;
+}
+
+.greeting .description {
+    line-height: 1.8;
+}
+
+
+/* Link Start Button */
+
+.entrance .link-start {
+    position: relative;
+
+    overflow: hidden;
+
+    background: color-mix(
+        in srgb,
+        var(--red) 7%,
+        var(--panel)
+    );
+
+    border-color: color-mix(
+        in srgb,
+        var(--red) 40%,
+        var(--border)
+    );
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.link-start:not(:disabled)::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -100%;
+
+    width: 60%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.12),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+
+    transition: left 0.6s ease;
+
+    pointer-events: none;
+}
+
+.link-start:not(:disabled):hover::before {
+    left: 150%;
+}
+
+.entrance .link-start:not(:disabled):hover {
+    transform: translateY(-3px);
+
+    border-color: var(--red);
+
+    box-shadow: 0 0 30px
+        color-mix(in srgb, var(--red) 18%, transparent);
+}
+
+
+/* Portrait Caption */
+
+.side-label {
+    opacity: 0.8;
+
+    letter-spacing: 5px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .entrance .portrait img {
+        filter: drop-shadow(
+            0 8px 20px
+            color-mix(in srgb, var(--red) 12%, transparent)
+        );
+    }
+
+    .welcome {
+        letter-spacing: -0.5px;
+    }
+
+}
+/* ========================================
+   31. GLASS INTERFACE
+======================================== */
+
+html[data-theme] .system-menu,
+html[data-theme]:not([data-theme="original"]) .system-menu {
+    background: color-mix(
+        in srgb,
+        var(--panel) 88%,
+        transparent
+    );
+
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+
+    border: 1px solid color-mix(
+        in srgb,
+        var(--red) 30%,
+        var(--border)
+    );
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.2),
+        0 0 45px
+        color-mix(in srgb, var(--red) 8%, transparent);
+}
+
+html[data-theme] .system-menu::backdrop,
+html[data-theme]:not([data-theme="original"]) .system-menu::backdrop {
+    background: var(
+        --theme-backdrop,
+        rgba(0, 0, 0, 0.65)
+    );
+
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+
+
+/* Navigation Cards */
+
+html[data-theme] .system-links a,
+html[data-theme]:not([data-theme="original"]) .system-links a {
+    background: color-mix(
+        in srgb,
+        var(--surface) 80%,
+        transparent
+    );
+
+    border-color: var(--border);
+    border-left-color: transparent;
+
+    border-radius: 6px;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+html[data-theme] .system-links a:hover,
+html[data-theme] .system-links a.active,
+html[data-theme]:not([data-theme="original"]) .system-links a:hover,
+html[data-theme]:not([data-theme="original"]) .system-links a.active {
+    background: color-mix(
+        in srgb,
+        var(--red) 12%,
+        var(--surface)
+    );
+
+    border-color: var(--red);
+
+    box-shadow: 0 0 18px
+        color-mix(in srgb, var(--red) 10%, transparent);
+}
+
+
+/* Appearance Panel */
+
+.appearance-option {
+    border-radius: 6px;
+}
+
+.appearance-preview {
+    border-radius: 5px;
+}
+
+
+/* Glass Content Cards */
+
+.project-card,
+.social-card,
+.now-card,
+.patch-card,
+.github-status,
+.skill-tree,
+.tree-details,
+.playlist-card,
+.featured-music {
+    border-radius: 10px;
+}
+
+
+/* Keyboard Focus */
+
+.system-links a:focus-visible,
+.appearance-option:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 3px;
+}
+/* ========================================
+   32. CINEMATIC PROJECT SHOWCASE
+======================================== */
+
+.project-card {
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.project-cover {
+    position: relative;
+
+    height: auto;
+
+    aspect-ratio: 16 / 10;
+}
+
+
+/* Project Screenshot */
+
+.project-preview {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transition:
+        transform 0.6s ease,
+        filter 0.6s ease;
+}
+
+.project-card:hover .project-preview {
+    transform: scale(1.06);
+}
+
+
+/* Project Card Hover */
+
+html[data-theme] .project-card:hover {
+    transform: translateY(-7px);
+
+    border-color: var(--red);
+
+    box-shadow:
+        0 15px 40px
+        color-mix(in srgb, var(--red) 8%, transparent);
+}
+
+
+/* Technology Tags */
+
+.project-tags span {
+    border-radius: 4px;
+}
+
+
+/* Project Button */
+
+.project-button {
+    position: relative;
+
+    border-radius: 4px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .project-cover {
+        aspect-ratio: 16 / 10;
+        height: auto;
+    }
+
+}
+
+@media (hover: none) {
+
+    html[data-theme] .project-card:hover {
+        transform: none;
+    }
+
+    .project-card:hover .project-preview {
+        transform: none;
+    }
+
+}
+/* ========================================
+   33. ATMOSPHERIC BACKGROUNDS
+======================================== */
+
+html[data-theme] body,
+html[data-theme]:not([data-theme="original"]) body {
+
+    background-color: var(--bg);
+
+    background-image:
+
+        radial-gradient(
+            ellipse at 10% 15%,
+            color-mix(in srgb, var(--red) 7%, transparent),
+            transparent 40%
+        ),
+
+        radial-gradient(
+            ellipse at 90% 80%,
+            color-mix(in srgb, var(--red) 5%, transparent),
+            transparent 40%
+        );
+
+    background-attachment: fixed;
+}
+
+
+/* Subtle Texture */
+
+.grain {
+    opacity: 0.1;
+}
+
+
+/* Theme-Aware Scrollbar */
+
+html {
+    scrollbar-color: var(--red) var(--bg);
+
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--red);
+
+    border-radius: 10px;
+}
+
+
+/* Ambient Text Selection */
+
+::selection {
+    background: var(--red);
+    color: var(--bg);
+}
+
+html[data-theme="rose"] ::selection {
+    color: #ffffff;
+}
+
+
+/* Mobile Performance */
+
+@media (max-width: 768px) {
+
+    html[data-theme] body,
+    html[data-theme]:not([data-theme="original"]) body {
+        background-attachment: scroll;
+    }
+
+    .grain {
+        opacity: 0.06;
+    }
+
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .link-start,
+    .link-start::before,
+    .project-card,
+    .project-preview {
+        transition: none;
+    }
+
+    html[data-theme] .project-card:hover,
+    .entrance .link-start:hover,
+    .project-card:hover .project-preview {
+        transform: none;
+    }
+
+}
