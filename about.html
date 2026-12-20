@@ -2,43 +2,63 @@
 <html lang="en">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>shykii 冬 — About Me</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description"
+          content="Discover the person behind shykii 冬.">
+
+    <title>About | shykii 冬</title>
+
+    <link rel="icon"
+          type="image/svg+xml"
+          href="favicon.svg">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <script src="theme.js?v=3"></script>
 
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=7">
+
 </head>
 
-<body class="about-page">
+<body class="about-page" data-floor="02">
 
-    <!-- Header -->
+
+    <!-- ========================================
+         01. HEADER
+    ======================================== -->
 
     <header class="header">
 
         <a class="mark" href="index.html">
+
             shykii <span>冬</span>
+
         </a>
 
         <nav class="navigation">
 
             <a href="index.html">Home</a>
 
-            <a href="about.html" class="active"
+            <a href="about.html"
+               class="active"
                aria-current="page">About</a>
 
             <a href="skills.html">Skills</a>
+
             <a href="projects.html">Projects</a>
+
             <a href="music.html">Music</a>
+
             <a href="socials.html">Socials</a>
+
             <a href="patchnotes.html">Patch Notes</a>
+
             <a href="now.html">Now</a>
 
         </nav>
@@ -46,140 +66,383 @@
     </header>
 
 
-    <!-- Main Content -->
+    <!-- ========================================
+         02. MAIN CONTENT
+    ======================================== -->
 
-    <main class="about-container">
+    <main class="bento-main">
 
-        <div class="about-content">
 
-            <p class="about-japanese">自己紹介</p>
+        <!-- Page Heading -->
 
-            <h1>Beyond<br>the <span>name.</span></h1>
+        <section class="bento-intro">
 
-            <h2>Hello, I'm shykii.</h2>
+            <p class="bento-eyebrow">
+
+                FLOOR 02 · PLAYER PROFILE · 自己紹介
+
+            </p>
+
+            <h1>
+
+                Beyond the <span>name.</span>
+
+            </h1>
 
             <p>
 
-                I'm a Computer Science student with an interest
-                in programming, technology and creativity.
+                The person behind the screen,
+                the code and the stories.
 
             </p>
 
-            <p>
-
-                Beyond coding, I enjoy exploring fictional worlds,
-                writing stories and discovering new things.
-                I'm always looking for opportunities to learn
-                and improve myself.
-
-            </p>
-
-            <div class="interests">
-
-                <span>Programming</span>
-                <span>Anime</span>
-                <span>Creative Writing</span>
-                <span>Gaming</span>
-
-            </div>
-
-            <a href="projects.html"
-               class="project-button"
-               style="margin-top: 30px;">
-
-                Explore My Projects
-
-            </a>
-
-        </div>
+        </section>
 
 
-        <!-- Portrait -->
+        <!-- ========================================
+             03. BENTO GRID
+        ======================================== -->
 
-        <div class="about-portrait">
-
-            <div class="portrait-glow"></div>
-
-            <img src="portrait.webp" alt="Anime portrait">
-
-            <div class="portrait-caption">
-
-                <span>shykii 冬</span>
-
-                <p>Developer · Creator · Dreamer</p>
-
-            </div>
-
-        </div>
+        <section class="about-bento">
 
 
-        <!-- Anime Quote Rotation -->
+            <!-- Introduction Card -->
 
-        <section class="quote-section">
+            <article class="bento-card bento-profile">
 
-            <span class="quote-symbol">❝</span>
+                <p class="bento-label">
 
-            <blockquote id="rotating-quote">
+                    INTRODUCTION
 
-                Even the coldest winter cannot stop
-                the arrival of spring.
+                </p>
 
-            </blockquote>
+                <h2>Hello, I'm shykii.</h2>
 
-            <p class="quote-author">
+                <p>
 
-                shykii 冬 · 物語
+                    I'm a Computer Science student with an
+                    interest in programming, technology
+                    and creativity.
 
-            </p>
+                </p>
 
-            <div class="quote-controls">
+                <p>
 
-                <button id="quote-prev"
-                        type="button"
-                        aria-label="Previous quote">
+                    Beyond coding, I enjoy exploring fictional
+                    worlds, writing stories and discovering
+                    new things. I'm always looking for
+                    opportunities to learn and improve myself.
 
-                    ‹
+                </p>
 
-                </button>
+                <div class="bento-tags">
 
-                <button id="quote-pause" type="button">
+                    <span>Developer</span>
 
-                    Pause
+                    <span>Creator</span>
 
-                </button>
+                    <span>Writer</span>
 
-                <button id="quote-next"
-                        type="button"
-                        aria-label="Next quote">
+                </div>
 
-                    ›
+            </article>
 
-                </button>
 
-            </div>
+            <!-- Portrait Card -->
+
+            <article class="bento-card bento-portrait">
+
+                <img src="portrait.webp"
+                     alt="Anime fantasy heroine portrait">
+
+                <div class="bento-portrait-info">
+
+                    <h2>shykii <span>冬</span></h2>
+
+                    <p>Developer · Creator · Dreamer</p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Programming Card -->
+
+            <article class="bento-card bento-development">
+
+                <i class="fa-solid fa-code bento-icon"></i>
+
+                <h3>Development</h3>
+
+                <p>
+
+                    Building digital experiences and
+                    bringing ideas to life through code.
+
+                </p>
+
+                <a href="skills.html">
+
+                    Explore my skills ↗
+
+                </a>
+
+            </article>
+
+
+            <!-- Creative Writing Card -->
+
+            <article class="bento-card bento-writing">
+
+                <i class="fa-solid fa-feather-pointed bento-icon"></i>
+
+                <h3>Storytelling</h3>
+
+                <p>
+
+                    Creating fictional worlds, characters
+                    and stories beyond reality.
+
+                </p>
+
+            </article>
+
+
+            <!-- Emberveil Project Card -->
+
+            <article class="bento-card bento-emberveil">
+
+                <p class="bento-label">
+
+                    CURRENT PROJECT
+
+                </p>
+
+                <div class="bento-emberveil-title">
+
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+
+                    <h2>Emberveil</h2>
+
+                </div>
+
+                <p>
+
+                    An independent literary collective
+                    by Shykii and Lurima.
+
+                    A digital home for original stories,
+                    imagination and creative expression.
+
+                </p>
+
+                <a href="https://ryyydevlog.github.io/emberveil/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Discover Emberveil ↗
+
+                </a>
+
+            </article>
+
+
+            <!-- Music Card -->
+
+            <article class="bento-card bento-music">
+
+                <i class="fa-solid fa-headphones bento-icon"></i>
+
+                <h3>Soundtrack</h3>
+
+                <p>
+
+                    Music for the different chapters
+                    of my world.
+
+                </p>
+
+                <a href="music.html">
+
+                    My collection ↗
+
+                </a>
+
+            </article>
+
+
+            <!-- Interests Card -->
+
+            <article class="bento-card bento-interests">
+
+                <p class="bento-label">
+
+                    PERSONAL INTERESTS
+
+                </p>
+
+                <div class="bento-interest-grid">
+
+                    <div>
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                        <span>Programming</span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                        <span>Creative Writing</span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-film"></i>
+
+                        <span>Anime</span>
+
+                    </div>
+
+                    <div>
+
+                        <i class="fa-solid fa-gamepad"></i>
+
+                        <span>Gaming</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Current Chapter Card -->
+
+            <article class="bento-card bento-current">
+
+                <p class="bento-label">
+
+                    CURRENT CHAPTER
+
+                </p>
+
+                <i class="fa-solid fa-compass bento-icon"></i>
+
+                <h3>Still exploring.</h3>
+
+                <p>
+
+                    Learning, creating and discovering
+                    new possibilities.
+
+                </p>
+
+                <a href="now.html">
+
+                    See what I'm doing now ↗
+
+                </a>
+
+            </article>
+
+
+            <!-- Rotating Quote Card -->
+
+            <section class="bento-card quote-section bento-quote">
+
+                <span class="quote-symbol">
+
+                    ❝
+
+                </span>
+
+                <blockquote id="rotating-quote">
+
+                    Even the coldest winter cannot stop
+                    the arrival of spring.
+
+                </blockquote>
+
+                <p class="quote-author">
+
+                    shykii 冬 · 物語
+
+                </p>
+
+                <div class="quote-controls">
+
+                    <button id="quote-prev"
+                            type="button"
+                            aria-label="Previous quote">
+
+                        ‹
+
+                    </button>
+
+                    <button id="quote-pause"
+                            type="button">
+
+                        Pause
+
+                    </button>
+
+                    <button id="quote-next"
+                            type="button"
+                            aria-label="Next quote">
+
+                        ›
+
+                    </button>
+
+                </div>
+
+            </section>
 
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- ========================================
+         04. FOOTER
+    ======================================== -->
 
     <footer>
 
-        <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+        <span>
 
-        <span>自己紹介</span>
+            shykii 冬 · PLAYER PROFILE
+
+        </span>
+
+        <span>
+
+            FLOOR 02 · 自己紹介
+
+        </span>
 
     </footer>
 
 
-    <!-- JavaScript -->
+    <!-- ========================================
+         05. JAVASCRIPT
+    ======================================== -->
 
     <script src="menu.js"></script>
+
+    <script src="hud.js"></script>
+
     <script src="transition.js"></script>
+
     <script src="winter.js"></script>
+
     <script src="quotes.js"></script>
+
+    <script src="atmosphere.js" defer></script>
 
 </body>
 

@@ -6014,3 +6014,1342 @@ html[data-theme="rose"] ::selection {
     }
 
 }
+/* ========================================
+   34. BENTO GRID — ABOUT PAGE
+======================================== */
+
+.bento-main {
+    width: min(1250px, 90%);
+
+    margin: 70px auto;
+}
+
+
+/* ----------------------------------------
+   Page Introduction
+---------------------------------------- */
+
+.bento-intro {
+    margin-bottom: 45px;
+}
+
+.bento-eyebrow {
+    margin-bottom: 18px;
+
+    color: var(--red);
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.bento-intro h1 {
+    margin: 0 0 20px;
+
+    color: var(--ivory);
+
+    font-size: clamp(45px, 8vw, 100px);
+    font-weight: 900;
+
+    letter-spacing: -4px;
+    line-height: 1;
+}
+
+.bento-intro h1 span {
+    color: var(--red);
+}
+
+.bento-intro > p:last-child {
+    color: var(--muted);
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------
+   Main Bento Grid
+---------------------------------------- */
+
+.about-bento {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+
+/* ----------------------------------------
+   Shared Bento Cards
+---------------------------------------- */
+
+.bento-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: var(--panel);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.bento-card:hover {
+    border-color: var(--red);
+
+    box-shadow: 0 0 30px
+        color-mix(in srgb, var(--red) 8%, transparent);
+}
+
+.bento-card h2 {
+    margin: 10px 0 18px;
+
+    color: var(--ivory);
+
+    font-size: clamp(25px, 3vw, 42px);
+    line-height: 1.2;
+}
+
+.bento-card h3 {
+    margin: 15px 0 10px;
+
+    color: var(--ivory);
+
+    font-size: 23px;
+}
+
+.bento-card p {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.bento-card .bento-label {
+    margin: 0 0 15px;
+
+    color: var(--red);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.bento-icon {
+    color: var(--red);
+
+    font-size: 28px;
+}
+
+.bento-card a {
+    display: inline-block;
+
+    align-self: flex-start;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    color: var(--red);
+
+    font-size: 13px;
+
+    transition: transform 0.3s ease;
+}
+
+.bento-card a:hover {
+    transform: translateX(4px);
+}
+
+.bento-card a:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 4px;
+}
+
+
+/* ----------------------------------------
+   Introduction Card
+---------------------------------------- */
+
+.bento-profile {
+    grid-column: span 2;
+
+    min-height: 300px;
+
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        color-mix(in srgb, var(--red) 6%, var(--panel)),
+        var(--panel)
+    );
+}
+
+.bento-profile p {
+    max-width: 650px;
+}
+
+.bento-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.bento-tags span {
+    padding: 8px 14px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 4px;
+
+    color: var(--ivory);
+
+    font-size: 11px;
+}
+
+
+/* ----------------------------------------
+   Portrait Card
+---------------------------------------- */
+
+.bento-portrait {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+
+    min-height: 500px;
+
+    padding: 0;
+
+    background: radial-gradient(
+        ellipse at center,
+        color-mix(in srgb, var(--red) 16%, var(--panel)),
+        var(--panel) 75%
+    );
+}
+
+.bento-portrait img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center top;
+
+    mask-image: linear-gradient(
+        to bottom,
+        black 55%,
+        transparent 100%
+    );
+
+    transition: transform 0.6s ease;
+}
+
+.bento-portrait:hover img {
+    transform: scale(1.04);
+}
+
+.bento-portrait-info {
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: auto;
+
+    padding: 50px 20px 25px;
+
+    background: linear-gradient(
+        transparent,
+        var(--panel) 65%
+    );
+
+    text-align: center;
+}
+
+.bento-portrait-info h2 {
+    margin-bottom: 8px;
+
+    font-size: 30px;
+}
+
+.bento-portrait-info h2 span {
+    color: var(--red);
+}
+
+.bento-portrait-info p {
+    margin: 0;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------
+   Development & Storytelling
+---------------------------------------- */
+
+.bento-development,
+.bento-writing {
+    min-height: 215px;
+}
+
+
+/* ----------------------------------------
+   Emberveil Card
+---------------------------------------- */
+
+.bento-emberveil {
+    grid-column: span 2;
+
+    min-height: 240px;
+
+    background: radial-gradient(
+        ellipse at 15% 30%,
+        #43251e,
+        #211514 70%
+    );
+
+    border-color: #593a2e;
+}
+
+.bento-emberveil-title {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 10px 0;
+}
+
+.bento-emberveil-title i {
+    color: #dc9867;
+
+    font-size: 30px;
+}
+
+.bento-emberveil-title h2 {
+    margin: 0;
+
+    color: #edd6bd;
+
+    font-family: var(--font-serif);
+    font-weight: normal;
+
+    letter-spacing: 3px;
+}
+
+.bento-emberveil p {
+    color: #d1b6a2;
+}
+
+.bento-emberveil .bento-label,
+.bento-emberveil a {
+    color: #e3a77f;
+}
+
+.bento-emberveil:hover {
+    border-color: #dc9867;
+}
+
+
+/* ----------------------------------------
+   Interests Card
+---------------------------------------- */
+
+.bento-interests {
+    grid-column: span 2;
+}
+
+.bento-interest-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+.bento-interest-grid > div {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-width: 0;
+
+    padding: 20px 8px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    text-align: center;
+}
+
+.bento-interest-grid i {
+    color: var(--red);
+
+    font-size: 23px;
+}
+
+.bento-interest-grid span {
+    color: var(--ivory);
+
+    font-size: 11px;
+}
+
+
+/* ----------------------------------------
+   Quote Card
+---------------------------------------- */
+
+.about-bento .bento-quote {
+    grid-column: 1 / -1;
+
+    width: 100%;
+    max-width: none;
+
+    margin: 0;
+    padding: 45px 30px;
+
+    text-align: center;
+}
+
+.bento-quote blockquote {
+    max-width: 750px;
+
+    margin: 0 auto;
+}
+
+.bento-quote .quote-controls {
+    justify-content: center;
+}
+
+
+/* ----------------------------------------
+   Tablet
+---------------------------------------- */
+
+@media (max-width: 1000px) {
+
+    .about-bento {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bento-profile {
+        grid-column: 1;
+
+        min-height: 350px;
+    }
+
+    .bento-portrait {
+        grid-column: 2;
+        grid-row: 1;
+
+        min-height: 350px;
+    }
+
+    .bento-emberveil,
+    .bento-interests {
+        grid-column: span 2;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Mobile
+---------------------------------------- */
+
+@media (max-width: 650px) {
+
+    .bento-main {
+        margin: 40px auto;
+    }
+
+    .bento-intro h1 {
+        letter-spacing: -2px;
+    }
+
+    .about-bento {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .bento-card {
+        grid-column: 1 / -1;
+        grid-row: auto;
+
+        padding: 24px;
+    }
+
+    .bento-profile {
+        min-height: auto;
+    }
+
+    .bento-portrait {
+        min-height: 400px;
+
+        padding: 0;
+    }
+
+    .bento-development,
+    .bento-writing {
+        min-height: auto;
+    }
+
+    .bento-interest-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-bento .bento-quote {
+        padding: 30px 20px;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Reduced Motion
+---------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bento-card,
+    .bento-card a,
+    .bento-portrait img {
+        transition: none;
+    }
+
+    .bento-card a:hover,
+    .bento-portrait:hover img {
+        transform: none;
+    }
+
+}
+/* ========================================
+   35. PERSISTENT HUD NAVIGATION
+======================================== */
+
+
+/* ----------------------------------------
+   Main HUD Container
+---------------------------------------- */
+
+.world-hud {
+    position: fixed;
+
+    top: 50%;
+    left: 12px;
+
+    z-index: 20;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
+
+    width: 44px;
+
+    max-height: calc(100dvh - 40px);
+
+    padding: 10px 4px;
+
+    background: color-mix(
+        in srgb,
+        var(--panel) 88%,
+        transparent
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    -webkit-backdrop-filter: blur(18px);
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.12);
+
+    transform: translateY(-50%);
+
+    overflow-y: auto;
+
+    scrollbar-width: none;
+}
+
+.world-hud::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* ----------------------------------------
+   Current Floor
+---------------------------------------- */
+
+.hud-current-floor {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 5px 0;
+}
+
+.hud-current-floor span {
+    color: var(--muted);
+
+    font-size: 7px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+.hud-current-floor strong {
+    color: var(--red);
+
+    font-size: 21px;
+    font-weight: 800;
+
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* ----------------------------------------
+   HUD Divider
+---------------------------------------- */
+
+.hud-divider {
+    flex-shrink: 0;
+
+    width: 23px;
+    height: 1px;
+
+    margin: 8px auto;
+
+    background: var(--border);
+}
+
+
+/* ----------------------------------------
+   Navigation Links
+---------------------------------------- */
+
+.hud-links {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.hud-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+    border-radius: 6px;
+
+    color: var(--muted);
+
+    font-family: inherit;
+
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.hud-link i {
+    font-size: 14px;
+}
+
+
+/* Hover State */
+
+.hud-link:hover {
+    background: color-mix(
+        in srgb,
+        var(--red) 10%,
+        var(--surface)
+    );
+
+    border-color: var(--border);
+
+    color: var(--red);
+}
+
+
+/* Active Floor */
+
+.hud-link.active {
+    background: var(--red);
+
+    color: var(--bg);
+
+    border-color: var(--red);
+
+    box-shadow: 0 0 14px
+        color-mix(in srgb, var(--red) 25%, transparent);
+}
+
+
+/* Keyboard Focus */
+
+.hud-link:focus-visible {
+    outline: 2px solid var(--red);
+
+    outline-offset: 1px;
+}
+
+
+/* ----------------------------------------
+   Appearance Shortcut
+---------------------------------------- */
+
+.hud-settings {
+    color: var(--red);
+}
+
+.hud-settings:hover {
+    background: var(--surface);
+
+    border-color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Mobile Floor Indicator
+---------------------------------------- */
+
+.hud-mobile-floor {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 8px 10px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 4px;
+
+    color: var(--red);
+
+    font-size: 9px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    letter-spacing: 1px;
+}
+
+
+/* ----------------------------------------
+   Desktop
+---------------------------------------- */
+
+@media (min-width: 1280px) {
+
+    .world-hud {
+        display: flex;
+    }
+
+    .hud-mobile-floor {
+        display: none;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Short Desktop Screens
+---------------------------------------- */
+
+@media (min-width: 1280px) and (max-height: 600px) {
+
+    .hud-link {
+        height: 28px;
+    }
+
+    .hud-links {
+        gap: 3px;
+    }
+
+    .hud-link i {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Small Mobile Devices
+---------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .entrance .hud-mobile-floor {
+        display: none;
+    }
+
+    .hud-mobile-floor {
+        font-size: 8px;
+
+        padding: 7px 8px;
+    }
+
+}
+
+
+/* ----------------------------------------
+   Rose Dawn Compatibility
+---------------------------------------- */
+
+html[data-theme="rose"] .hud-link.active {
+    color: #ffffff;
+}
+
+html[data-theme="rose"] .world-hud {
+    box-shadow:
+        0 8px 30px rgba(150, 59, 89, 0.08);
+}
+
+
+/* ----------------------------------------
+   Reduced Motion
+---------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hud-link {
+        transition: none;
+    }
+
+}
+/* ========================================
+   36. WORLD FLOOR ATMOSPHERES
+======================================== */
+
+
+/* ----------------------------------------
+   Default Floor Variables
+---------------------------------------- */
+
+body[data-floor] {
+
+    --floor-accent: var(--red);
+
+    --floor-art: none;
+
+}
+
+
+/* Floor 02 — Player Profile */
+
+body[data-floor="02"] {
+    --floor-accent: #ef6669;
+}
+
+
+/* Floor 03 — Training Grounds */
+
+body[data-floor="03"] {
+    --floor-accent: #85b9db;
+}
+
+
+/* Floor 04 — Creator's Workshop */
+
+body[data-floor="04"] {
+    --floor-accent: #dc9867;
+}
+
+
+/* Floor 05 — Sound Sanctuary */
+
+body[data-floor="05"] {
+    --floor-accent: #ad91d5;
+}
+
+
+/* Floor 06 — Communication Hub */
+
+body[data-floor="06"] {
+    --floor-accent: #78c5bb;
+}
+
+
+/* Floor 07 — System Archive */
+
+body[data-floor="07"] {
+    --floor-accent: #aab3c3;
+}
+
+
+/* Floor 08 — Present World */
+
+body[data-floor="08"] {
+    --floor-accent: #d6b879;
+}
+
+
+/* ========================================
+   37. CINEMATIC FLOOR BANNERS
+======================================== */
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+) {
+    position: relative;
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: clamp(30px, 5vw, 65px);
+
+    min-height: 240px;
+
+    background: radial-gradient(
+        ellipse at 85% 40%,
+
+        color-mix(
+            in srgb,
+            var(--floor-accent) 14%,
+            var(--panel)
+        ),
+
+        var(--panel) 75%
+    );
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+}
+
+
+/* ----------------------------------------
+   Background Artwork
+---------------------------------------- */
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+)::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    background-image: var(--floor-art);
+
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.25;
+
+    mask-image: linear-gradient(
+        to right,
+        transparent 10%,
+        black 100%
+    );
+
+    pointer-events: none;
+}
+
+
+/* ----------------------------------------
+   Decorative Accent Line
+---------------------------------------- */
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+)::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: linear-gradient(
+        to right,
+        var(--floor-accent),
+        transparent 80%
+    );
+
+    pointer-events: none;
+}
+
+
+/* ----------------------------------------
+   Banner Heading
+---------------------------------------- */
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+) h1 {
+    position: relative;
+
+    color: var(--ivory);
+}
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+) h1 span {
+    color: var(--red);
+}
+
+
+/* ----------------------------------------
+   Banner Descriptions
+---------------------------------------- */
+
+body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+) > p:last-child {
+    max-width: 650px;
+
+    color: var(--muted);
+
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   38. FLOOR BACKGROUND GLOW
+======================================== */
+
+html[data-theme] body[data-floor]:not([data-floor="01"]) {
+
+    background-color: var(--bg);
+
+    background-image:
+
+        radial-gradient(
+            ellipse at 85% 5%,
+
+            color-mix(
+                in srgb,
+                var(--floor-accent) 8%,
+                transparent
+            ),
+
+            transparent 40%
+        ),
+
+        radial-gradient(
+            ellipse at 10% 85%,
+
+            color-mix(
+                in srgb,
+                var(--red) 5%,
+                transparent
+            ),
+
+            transparent 45%
+        );
+
+    background-attachment: fixed;
+}
+
+
+/* ========================================
+   39. ROSE DAWN COMPATIBILITY
+======================================== */
+
+html[data-theme="rose"] body[data-floor] {
+
+    --floor-accent: color-mix(
+        in srgb,
+        var(--red) 65%,
+        #ffffff
+    );
+
+}
+
+html[data-theme="rose"] body[data-floor] :is(
+    .bento-intro,
+    .tree-intro,
+    .projects-heading,
+    .music-heading,
+    .socials-heading,
+    .patch-intro,
+    .now-intro
+)::before {
+    opacity: 0.12;
+}
+
+
+/* ========================================
+   40. MOBILE OPTIMIZATION
+======================================== */
+
+@media (max-width: 768px) {
+
+    body[data-floor] :is(
+        .bento-intro,
+        .tree-intro,
+        .projects-heading,
+        .music-heading,
+        .socials-heading,
+        .patch-intro,
+        .now-intro
+    ) {
+        min-height: 200px;
+
+        padding: 28px 22px;
+
+        border-radius: 8px;
+    }
+
+    body[data-floor] :is(
+        .bento-intro,
+        .tree-intro,
+        .projects-heading,
+        .music-heading,
+        .socials-heading,
+        .patch-intro,
+        .now-intro
+    )::before {
+        opacity: 0.15;
+    }
+
+    html[data-theme] body[data-floor]:not([data-floor="01"]) {
+        background-attachment: scroll;
+    }
+
+}
+/* ========================================
+   41. WORLD FLOOR ARTWORK
+======================================== */
+
+body[data-floor="02"] {
+    --floor-art: url("assets/floors/profile.webp");
+}
+
+body[data-floor="03"] {
+    --floor-art: url("assets/floors/training.webp");
+}
+
+body[data-floor="04"] {
+    --floor-art: url("assets/floors/workshop.webp");
+}
+
+body[data-floor="05"] {
+    --floor-art: url("assets/floors/sanctuary.webp");
+}
+
+body[data-floor="06"] {
+    --floor-art: url("assets/floors/communication.webp");
+}
+
+body[data-floor="07"] {
+    --floor-art: url("assets/floors/archive.webp");
+}
+
+body[data-floor="08"] {
+    --floor-art: url("assets/floors/present.webp");
+}
+
+/* ==================================================
+   CINEMATIC BACKGROUND — SEAMLESS HEADER FIX
+   ================================================== */
+
+body[data-floor]:not([data-floor="01"]) {
+    background-attachment: fixed;
+}
+
+/* Blend the navigation bar into the background */
+
+body[data-floor]:not([data-floor="01"]) :is(
+    .site-header,
+    .header,
+    .topbar,
+    .top-bar
+) {
+    background: transparent !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-bottom-color: transparent;
+    box-shadow: none;
+}
+
+/* Prevent an abrupt background boundary */
+
+body[data-floor]:not([data-floor="01"]) > main {
+    background: transparent;
+}
+
+/* ==================================================
+   CINEMATIC ATMOSPHERE SYSTEM
+   ================================================== */
+
+#atmosphere-canvas {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+    user-select: none;
+
+    z-index: 2;
+    opacity: 0.7;
+
+    animation: atmosphere-reveal 1.8s ease both;
+}
+
+
+/* ==================================================
+   ATMOSPHERE ENTRANCE
+   ================================================== */
+
+@keyframes atmosphere-reveal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 0.7;
+    }
+}
+
+
+/* ==================================================
+   OPTIONAL BACKGROUND PARALLAX
+   ================================================== */
+
+:root {
+    --atmosphere-x: 0px;
+    --atmosphere-y: 0px;
+}
+
+[data-atmosphere-art] {
+    transform:
+        translate3d(
+            var(--atmosphere-x),
+            var(--atmosphere-y),
+            0
+        )
+        scale(1.025);
+
+    transition: transform 0.8s ease-out;
+    will-change: transform;
+}
+
+
+/* ==================================================
+   MOBILE OPTIMIZATION
+   ================================================== */
+
+@media (max-width: 768px), (pointer: coarse) {
+
+    #atmosphere-canvas {
+        opacity: 0.45;
+        animation: none;
+    }
+
+    [data-atmosphere-art] {
+        transform: none;
+        will-change: auto;
+    }
+
+}
+
+
+/* ==================================================
+   ACCESSIBILITY
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #atmosphere-canvas {
+        display: none;
+    }
+
+    [data-atmosphere-art] {
+        transform: none;
+        transition: none;
+        will-change: auto;
+    }
+
+}
