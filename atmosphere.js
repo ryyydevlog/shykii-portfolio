@@ -183,8 +183,15 @@
         ctx.save();
 
         ctx.globalAlpha = p.opacity;
-        ctx.fillStyle = settings.color;
-        ctx.strokeStyle = settings.color;
+        const isRose =
+            document.documentElement.dataset.theme === "rose";
+
+        const particleColor = isRose
+            ? "#b87991"
+            : settings.color;
+
+        ctx.fillStyle = particleColor;
+        ctx.strokeStyle = particleColor;
 
         ctx.translate(p.x, p.y);
 
@@ -227,7 +234,7 @@
             default:
                 if (settings.type !== "snow") {
                     ctx.shadowBlur = p.size * 4;
-                    ctx.shadowColor = settings.color;
+                    ctx.shadowColor = particleColor;
                 }
 
                 ctx.beginPath();

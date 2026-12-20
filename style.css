@@ -7353,3 +7353,114 @@ body[data-floor]:not([data-floor="01"]) > main {
     }
 
 }
+
+/* ==================================================
+   ROSE DAWN — CINEMATIC THEME FIX
+   ================================================== */
+
+html[data-theme="rose"] {
+    color-scheme: light;
+}
+
+html[data-theme="rose"] body {
+    color: var(--ivory);
+}
+
+
+/* ==================================================
+   BACKGROUND ARTWORK VISIBILITY
+   ================================================== */
+
+html[data-theme="rose"]
+body:not([data-floor="01"])
+main :is(section, header, div):has(> h1)::before {
+
+    opacity: 0.32 !important;
+
+    mask-image: linear-gradient(
+        to right,
+        transparent 15%,
+        rgba(0, 0, 0, 0.15) 40%,
+        black 100%
+    );
+
+    filter: saturate(0.85);
+}
+
+
+/* ==================================================
+   SYSTEM MENU
+   ================================================== */
+
+html[data-theme="rose"] .system-panel {
+    background: #fffafa !important;
+    color: #49343c;
+}
+
+html[data-theme="rose"] .system-links a,
+html[data-theme="rose"] .appearance-option {
+    background: #f0e3e7 !important;
+    color: #49343c !important;
+    border-color: #dec9d0;
+}
+
+html[data-theme="rose"] .system-links a:hover,
+html[data-theme="rose"] .appearance-option:hover,
+html[data-theme="rose"] .system-links a.active,
+html[data-theme="rose"] .appearance-option.selected {
+    background: #f3dce4 !important;
+    border-color: #963b59;
+}
+
+html[data-theme="rose"] .floor-information strong,
+html[data-theme="rose"] .appearance-information strong {
+    color: #49343c !important;
+}
+
+html[data-theme="rose"] .floor-information small,
+html[data-theme="rose"] .appearance-information small {
+    color: #70545f !important;
+}
+
+
+/* ==================================================
+   PREVENT MIXED COLOURS DURING THEME SWITCHING
+   ================================================== */
+
+.system-panel,
+.system-links a,
+.appearance-option {
+    transition-property: transform, box-shadow !important;
+}
+
+
+/* ==================================================
+   ROSE DAWN DOT CURSOR
+   ================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    html[data-theme="rose"] body {
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='4' fill='%23963b59' stroke='%23ffffff' stroke-width='1'/%3E%3C/svg%3E") 12 12, auto;
+    }
+
+    html[data-theme="rose"] :is(a, button, summary) {
+        cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='6' fill='none' stroke='%23963b59' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23963b59'/%3E%3C/svg%3E") 12 12, pointer !important;
+    }
+
+}
+
+
+/* ==================================================
+   MOBILE OPTIMIZATION
+   ================================================== */
+
+@media (max-width: 768px) {
+
+    html[data-theme="rose"]
+    body:not([data-floor="01"])
+    main :is(section, header, div):has(> h1)::before {
+        opacity: 0.22 !important;
+    }
+
+}
