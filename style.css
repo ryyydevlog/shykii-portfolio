@@ -5461,3 +5461,119 @@ html[data-theme="rose"] .winter-toggle.winter-active {
     }
 
 }
+
+/* ========================================
+   29. EMBERVEIL PROJECT COVER
+======================================== */
+
+.emberveil-cover {
+    position: relative;
+
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at center,
+        #49251e 0%,
+        #251616 50%,
+        #100d0d 100%
+    );
+
+    border-bottom: 1px solid #62382b;
+}
+
+
+/* Emberveil Branding */
+
+.emberveil-brand {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    transition: transform 0.5s ease;
+}
+
+.emberveil-brand i {
+    color: #dc9867;
+
+    font-size: 35px;
+
+    filter: drop-shadow(
+        0 0 15px rgba(220, 152, 103, 0.4)
+    );
+}
+
+.emberveil-brand > span {
+    color: #edd6bd;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(25px, 3vw, 40px);
+    font-weight: 500;
+
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+
+.emberveil-brand small {
+    color: #c69878;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+
+/* Hover Effect */
+
+.project-card:hover .emberveil-brand {
+    transform: scale(1.06);
+}
+
+
+/* Rose Dawn Compatibility */
+
+html[data-theme="rose"] .emberveil-cover {
+    border-color: var(--border);
+}
+
+
+/* Mobile Optimization */
+
+@media (max-width: 600px) {
+
+    .emberveil-brand > span {
+        font-size: 27px;
+        letter-spacing: 4px;
+    }
+
+    .emberveil-brand small {
+        font-size: 8px;
+    }
+
+    .emberveil-brand i {
+        font-size: 28px;
+    }
+
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .emberveil-brand {
+        transition: none;
+    }
+
+    .project-card:hover .emberveil-brand {
+        transform: none;
+    }
+
+}
