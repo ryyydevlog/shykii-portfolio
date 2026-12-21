@@ -4401,3 +4401,334 @@ html {
     }
 
 }
+
+/* ==================================================
+   67. SECRET PAGE — A LITTLE CORNER
+   ================================================== */
+
+.secret-page {
+
+    --secret-accent: #d8a6b8;
+    --secret-surface: #1d191e;
+    --secret-border: #3b2b34;
+    --secret-text: #ead8de;
+
+}
+
+html[data-theme="light"] .secret-page {
+
+    --secret-accent: #95536e;
+    --secret-surface: #fff5f8;
+    --secret-border: #e8cfd9;
+    --secret-text: #49323e;
+
+}
+
+.secret-main {
+
+    max-width: 850px;
+
+}
+
+
+/* ==================================================
+   68. SECRET HERO
+   ================================================== */
+
+.secret-hero {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 110px 20px 75px;
+
+    text-align: center;
+
+    animation: fade-up 900ms ease both;
+
+}
+
+.secret-heart {
+
+    color: var(--secret-accent);
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+
+}
+
+.secret-label {
+
+    color: var(--secret-accent);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+}
+
+.secret-hero h1 {
+
+    color: var(--secret-text);
+
+    font-family: Georgia, serif;
+    font-weight: 400;
+
+    font-size: clamp(65px, 11vw, 110px);
+    letter-spacing: -0.05em;
+    line-height: 1.2;
+
+    margin: 25px 0 18px;
+
+}
+
+.secret-hero > p:last-child {
+
+    color: var(--muted);
+
+    font-size: 16px;
+    font-style: italic;
+
+}
+
+
+/* ==================================================
+   69. PERSONAL NOTE CARDS
+   ================================================== */
+
+.secret-card {
+
+    padding: 35px;
+
+    background: var(--secret-surface);
+
+    border: 1px solid var(--secret-border);
+    border-radius: var(--radius);
+
+}
+
+.secret-card h2 {
+
+    color: var(--secret-text);
+
+    font-family: Georgia, serif;
+    font-weight: 400;
+
+    font-size: clamp(26px, 4vw, 36px);
+
+    margin: 18px 0 24px;
+
+}
+
+.secret-card p:not(.secret-label) {
+
+    color: var(--muted);
+
+    font-size: 15px;
+    line-height: 1.95;
+
+    margin-bottom: 20px;
+
+}
+
+.secret-card .secret-signature {
+
+    color: var(--secret-accent);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    margin: 25px 0 0;
+
+}
+
+
+/* ==================================================
+   70. LITTLE THINGS
+   ================================================== */
+
+.secret-thoughts {
+
+    padding-top: 65px;
+
+}
+
+.secret-thoughts > h2 {
+
+    color: var(--secret-text);
+
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 400;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+}
+
+.secret-grid {
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+
+}
+
+.secret-grid .secret-card {
+
+    padding: 25px;
+
+    text-align: center;
+
+}
+
+.secret-card-symbol {
+
+    display: block;
+
+    color: var(--secret-accent);
+
+    font-size: 27px;
+
+    margin-bottom: 15px;
+
+}
+
+.secret-card h3 {
+
+    color: var(--secret-text);
+
+    font-family: Georgia, serif;
+    font-weight: 400;
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+.secret-grid .secret-card p {
+
+    font-size: 13px;
+    margin-bottom: 0;
+
+}
+
+
+/* ==================================================
+   71. SECRET CLOSING
+   ================================================== */
+
+.secret-closing {
+
+    padding: 90px 15px;
+
+    text-align: center;
+
+}
+
+.secret-closing > span {
+
+    color: var(--secret-accent);
+    font-size: 30px;
+
+}
+
+.secret-closing blockquote {
+
+    max-width: 550px;
+
+    margin: 20px auto;
+
+    color: var(--secret-text);
+
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    font-size: clamp(23px, 4vw, 32px);
+    line-height: 1.5;
+
+}
+
+.secret-closing p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+}
+
+
+/* ==================================================
+   72. HIDDEN FOOTER LINK
+   ================================================== */
+
+.secret-entry {
+
+    display: inline-grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    color: var(--muted);
+
+    font-size: 15px;
+
+    opacity: 0.35;
+
+    border-radius: 8px;
+
+    transition:
+
+        opacity var(--transition),
+        color var(--transition);
+
+}
+
+.secret-entry:hover,
+.secret-entry:focus-visible {
+
+    opacity: 1;
+
+    color: #d8a6b8;
+
+}
+
+
+/* ==================================================
+   73. SECRET PAGE MOBILE RESPONSIVENESS
+   ================================================== */
+
+@media (max-width: 600px) {
+
+    .secret-hero {
+
+        padding: 65px 15px 45px;
+
+    }
+
+    .secret-card {
+
+        padding: 25px;
+
+    }
+
+    .secret-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .secret-closing {
+
+        padding: 65px 15px;
+
+    }
+
+}
