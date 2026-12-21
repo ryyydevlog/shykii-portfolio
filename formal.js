@@ -18,7 +18,7 @@
     );
 
     const mobileScreen = window.matchMedia(
-        "(max-width: 768px)"
+        "(max-width: 1024px)"
     );
 
 
@@ -402,3 +402,32 @@
     });
 
 })();
+
+/* ==================================================
+   AUTOMATIC ACTIVE NAVIGATION
+   ================================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+
+    const links = document.querySelectorAll(".nav-links a");
+
+    links.forEach(link => {
+
+        const linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage) {
+
+            link.setAttribute("aria-current", "page");
+
+        } else {
+
+            link.removeAttribute("aria-current");
+
+        }
+
+    });
+
+});

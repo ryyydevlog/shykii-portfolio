@@ -4313,3 +4313,91 @@ html {
     }
 
 }
+
+/* ==================================================
+   COMPLETE NAVIGATION LAYOUT
+   ================================================== */
+
+.nav-links {
+
+    gap: clamp(12px, 1.6vw, 26px);
+
+}
+
+.nav-links a {
+
+    font-size: 13px;
+    white-space: nowrap;
+
+}
+
+.nav-links a[aria-current="page"] {
+
+    color: var(--text);
+    font-weight: 600;
+
+}
+
+@media (max-width: 1024px) {
+
+    .navbar {
+
+        flex-wrap: wrap;
+
+    }
+
+    .brand {
+
+        margin-right: auto;
+
+    }
+
+    .mobile-menu-toggle {
+
+        display: inline-flex;
+
+    }
+
+    .navbar .nav-links {
+
+        order: 4;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 4px;
+
+    }
+
+    .navbar[data-mobile-ready] .nav-links {
+
+        display: none;
+
+    }
+
+    .navbar[data-mobile-ready] .nav-links.is-open {
+
+        display: flex;
+
+    }
+
+    .nav-links a {
+
+        padding: 12px 15px;
+
+        font-size: 14px;
+
+        border-radius: 7px;
+
+    }
+
+    .nav-links a[aria-current="page"] {
+
+        background: var(--surface);
+        color: var(--accent);
+
+    }
+
+}
