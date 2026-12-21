@@ -1,272 +1,565 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>shykii 冬 — Soundtrack</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description"
+          content="Explore Shykii's personal interests, creative writing, literature and music collections.">
+
+    <title>Interests — Shykii</title>
+
+    <link rel="stylesheet" href="formal.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+          
+          <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <script src="theme.js?v=3"></script>
+    <script src="formal.js"></script>
 
-    <link rel="stylesheet" href="style.css?v=7">
 </head>
 
-<body class="music-page" data-floor="05">
+<body>
 
-    <!-- Header -->
+    <!-- NAVIGATION -->
 
-    <header class="header">
+    <header class="site-header">
 
-        <a class="mark" href="index.html">
-            shykii <span>冬</span>
-        </a>
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <nav class="navigation">
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
+            </a>
 
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
+            <div class="nav-links">
 
-            <a href="music.html" class="active"
-               aria-current="page">Music</a>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html">Contact</a>
 
-            <a href="socials.html">Socials</a>
-            <a href="patchnotes.html">Patch Notes</a>
-            <a href="now.html">Now</a>
+            </div>
+
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- Main Content -->
+    <main class="container">
 
-    <main class="music-container">
+        <!-- PAGE INTRODUCTION -->
 
-        <section class="music-heading">
+        <section class="page-intro">
 
-            <p class="about-japanese">音楽</p>
+            <p class="section-label">PERSONAL INTERESTS</p>
 
-            <h1>My <span>Soundtrack.</span></h1>
+            <h1>Beyond the <span>screen.</span></h1>
 
-            <p>
+            <p class="page-description">
 
-                For the emotions that words could never explain.
+                Development is only one part of who I am.
+                Outside programming, I find inspiration in
+                literature, music and creative expression.
 
             </p>
 
         </section>
 
 
-        <!-- Featured Playlist -->
+        <!-- INTERESTS -->
 
-        <section class="featured-music">
+        <section class="interests-section">
 
-            <div class="music-art">
+            <div class="section-heading">
 
-                <img src="portrait.webp" alt="Anime character">
+                <div>
 
-                <div class="music-art-content">
+                    <p class="section-label">WHAT INSPIRES ME</p>
 
-                    <span>PERSONAL SOUNDTRACK</span>
-
-                    <h2>静寂の夜</h2>
-
-                    <p>A silent night.</p>
+                    <h2>Creative pursuits.</h2>
 
                 </div>
 
             </div>
 
+            <div class="interest-grid">
 
-            <div class="featured-player">
+                <!-- PROGRAMMING -->
 
-                <div class="music-label">
+                <article class="professional-card interest-card">
 
-                    <i class="fa-brands fa-spotify"></i>
+                    <div class="interest-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
 
-                    FEATURED PLAYLIST
+                    <h3>Programming</h3>
 
-                </div>
+                    <p>
 
-                <h2>雪の花・snowfall diaries</h2>
+                        Exploring new technologies, building
+                        personal projects and developing
+                        solutions through logical thinking.
 
-                <p>
+                    </p>
 
-                    Most favourites from my personal playlist,
-                    a collection of songs that resonate with my soul.
+                    <a href="projects.html" class="text-link">
+                        Explore my work ↗
+                    </a>
 
-                </p>
+                </article>
 
-                <iframe
-                    title="Snowfall Diaries Spotify playlist"
-                    style="border-radius: 12px;"
-                    src="https://open.spotify.com/embed/playlist/5VbnJmS40K5yhIp0dmsOyb?theme=0"
-                    width="100%"
-                    height="352"
-                    frameborder="0"
-                    allowfullscreen
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy">
-                </iframe>
+
+                <!-- CREATIVE WRITING -->
+
+                <article class="professional-card interest-card">
+
+                    <div class="interest-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+
+                    <h3>Creative Writing</h3>
+
+                    <p>
+
+                        Expressing ideas and emotions through
+                        prose poetry, fictional narratives
+                        and original storytelling.
+
+                    </p>
+
+                    <a href="https://ryyydevlog.github.io/emberveil/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Explore Emberveil ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- LITERATURE -->
+
+                <article class="professional-card interest-card">
+
+                    <div class="interest-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+
+                    <h3>Literature</h3>
+
+                    <p>
+
+                        Discovering fictional worlds, exploring
+                        human perspectives and finding
+                        inspiration through meaningful stories.
+
+                    </p>
+
+                </article>
+
+
+                <!-- MUSIC -->
+
+                <article class="professional-card interest-card">
+
+                    <div class="interest-icon">
+                        <i class="fa-solid fa-headphones"></i>
+                    </div>
+
+                    <h3>Music</h3>
+
+                    <p>
+
+                        A source of inspiration during
+                        development, writing and quiet
+                        moments away from the screen.
+
+                    </p>
+
+                    <a href="#music-collection" class="text-link">
+                        Browse my playlists ↓
+                    </a>
+
+                </article>
 
             </div>
 
         </section>
 
 
-        <!-- Playlist Collection -->
+        <!-- CREATIVE WRITING FEATURE -->
 
-        <section class="playlist-section">
+        <section class="writing-feature">
 
-            <h2>My Collection <span>音楽</span></h2>
+            <div class="writing-feature-content">
+
+                <p class="section-label">CREATIVE EXPRESSION</p>
+
+                <h2>Where logic meets imagination.</h2>
+
+                <p>
+
+                    Programming allows me to build things.
+                    Writing allows me to explore ideas that
+                    cannot always be expressed through code.
+
+                </p>
+
+                <p>
+
+                    Through Emberveil, I bring these two
+                    interests together by contributing to
+                    literary works and creating a home for
+                    original stories on the web.
+
+                </p>
+
+                <a href="https://ryyydevlog.github.io/emberveil/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button secondary-button">
+
+                    Discover my creative work ↗
+
+                </a>
+
+            </div>
+
+            <div class="writing-feature-visual"
+                 aria-hidden="true">
+
+                <span class="writing-symbol">Aa.</span>
+                <span class="writing-caption">
+                    Ideas. Words. Stories.
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC COLLECTION -->
+
+        <section class="music-collection"
+                 id="music-collection">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">SOUNDTRACK</p>
+
+                    <h2>Curated listening.</h2>
+
+                </div>
+
+                <i class="fa-brands fa-spotify spotify-heading-icon"
+                   aria-hidden="true"></i>
+
+            </div>
+
+            <p class="collection-description">
+
+                A collection of personal playlists for
+                different moods, creative sessions and
+                moments of inspiration.
+
+            </p>
+
+
+            <!-- FEATURED PLAYLIST -->
+
+            <article class="featured-playlist">
+
+                <div class="playlist-information">
+
+                    <span class="playlist-category">
+                        <i class="fa-brands fa-spotify"></i>
+                        FEATURED PLAYLIST
+                    </span>
+
+                    <h3>Snowfall Diaries</h3>
+
+                    <p class="playlist-original-title">
+                        雪の花
+                    </p>
+
+                    <p>
+
+                        A collection of favourite songs,
+                        Japanese melodies and tracks that
+                        accompany my everyday creative journey.
+
+                    </p>
+
+                    <div class="tags">
+
+                        <span>Japanese Music</span>
+                        <span>Personal Favourites</span>
+
+                    </div>
+
+                    <a href="https://open.spotify.com/playlist/5VbnJmS40K5yhIp0dmsOyb"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Open in Spotify ↗
+
+                    </a>
+
+                </div>
+
+                <div class="playlist-player">
+
+                    <iframe
+
+                        src="https://open.spotify.com/embed/playlist/5VbnJmS40K5yhIp0dmsOyb?theme=0"
+
+                        title="Snowfall Diaries Spotify playlist"
+
+                        height="352"
+
+                        loading="lazy"
+
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+
+                    </iframe>
+
+                </div>
+
+            </article>
+
+
+            <!-- PLAYLIST COLLECTION -->
 
             <div class="playlist-grid">
 
 
-                <!-- Playlist 01 -->
+                <!-- TEARS OF A FIREFLY -->
 
                 <article class="playlist-card">
 
-                    <div class="playlist-heading">
+                    <div class="playlist-card-content">
 
-                        <i class="fa-solid fa-moon"></i>
-
-                        <span>
-
-                            蛍の涙 — tears of a firefly
-
+                        <span class="playlist-category">
+                            JAPANESE MUSIC
                         </span>
+
+                        <h3>Tears of a Firefly</h3>
+
+                        <p class="playlist-original-title">
+                            蛍の涙
+                        </p>
+
+                        <p>
+                            Quiet Japanese melodies for
+                            thoughtful evenings.
+                        </p>
 
                     </div>
 
-                    <p class="playlist-description">
-
-                        Japanese melodies for sleepless nights.
-
-                    </p>
-
                     <iframe
-                        title="Tears of a Firefly Spotify playlist"
-                        style="border-radius: 12px;"
+
                         src="https://open.spotify.com/embed/playlist/2QGO8NLdfC8el4a6IsRrw4?theme=0"
-                        width="100%"
+
+                        title="Tears of a Firefly Spotify playlist"
+
                         height="352"
-                        frameborder="0"
-                        allowfullscreen
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                        loading="lazy">
+
+                        loading="lazy"
+
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+
                     </iframe>
+
+                    <a href="https://open.spotify.com/playlist/2QGO8NLdfC8el4a6IsRrw4"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Open in Spotify ↗
+
+                    </a>
 
                 </article>
 
 
-                <!-- Playlist 02 -->
+                <!-- WHERE SILENCE BLOOMS -->
 
                 <article class="playlist-card">
 
-                    <div class="playlist-heading">
+                    <div class="playlist-card-content">
 
-                        <i class="fa-solid fa-cloud-rain"></i>
-
-                        <span>
-
-                            花言葉・where silence blooms
-
+                        <span class="playlist-category">
+                            MALAYSIAN MUSIC
                         </span>
+
+                        <h3>Where Silence Blooms</h3>
+
+                        <p class="playlist-original-title">
+                            花言葉
+                        </p>
+
+                        <p>
+                            Malaysian indie and alternative
+                            music for rainy days.
+                        </p>
 
                     </div>
 
-                    <p class="playlist-description">
-
-                        Malaysian playlist for rainy days,
-                        a mix of indie and alternative tracks.
-
-                    </p>
-
                     <iframe
-                        title="Where Silence Blooms Spotify playlist"
-                        style="border-radius: 12px;"
+
                         src="https://open.spotify.com/embed/playlist/0MpHNiQmnPgbrJ3CQWjAIp?theme=0"
-                        width="100%"
+
+                        title="Where Silence Blooms Spotify playlist"
+
                         height="352"
-                        frameborder="0"
-                        allowfullscreen
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                        loading="lazy">
+
+                        loading="lazy"
+
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+
                     </iframe>
+
+                    <a href="https://open.spotify.com/playlist/0MpHNiQmnPgbrJ3CQWjAIp"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Open in Spotify ↗
+
+                    </a>
 
                 </article>
 
 
-                <!-- Playlist 03 -->
+                <!-- LETTERS TO THE HEART -->
 
                 <article class="playlist-card">
 
-                    <div class="playlist-heading">
+                    <div class="playlist-card-content">
 
-                        <i class="fa-solid fa-snowflake"></i>
-
-                        <span>
-
-                            片想い・letters to the heart
-
+                        <span class="playlist-category">
+                            PERSONAL COLLECTION
                         </span>
+
+                        <h3>Letters to the Heart</h3>
+
+                        <p class="playlist-original-title">
+                            片想い
+                        </p>
+
+                        <p>
+                            Songs associated with memories,
+                            reflections and different chapters.
+                        </p>
 
                     </div>
 
-                    <p class="playlist-description">
-
-                        Songs that remind me of another time.
-
-                    </p>
-
                     <iframe
-                        title="Letters to the Heart Spotify playlist"
-                        style="border-radius: 12px;"
+
                         src="https://open.spotify.com/embed/playlist/6BOzPVg32Rr6hcyyI8IBOy?theme=0"
-                        width="100%"
+
+                        title="Letters to the Heart Spotify playlist"
+
                         height="352"
-                        frameborder="0"
-                        allowfullscreen
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                        loading="lazy">
+
+                        loading="lazy"
+
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+
                     </iframe>
+
+                    <a href="https://open.spotify.com/playlist/6BOzPVg32Rr6hcyyI8IBOy"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Open in Spotify ↗
+
+                    </a>
 
                 </article>
 
             </div>
+
+        </section>
+
+
+        <!-- SPOTIFY PROFILE -->
+
+        <section class="contact-section">
+
+            <p class="section-label">DISCOVER MORE</p>
+
+            <h2>Creativity has its own soundtrack.</h2>
+
+            <p>
+
+                Explore more of my personal music collections
+                and curated playlists.
+
+            </p>
+
+            <a href="https://open.spotify.com/user/31a6ru76vca6krbgjbxn54crdm7a"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button secondary-button">
+
+                <i class="fa-brands fa-spotify"></i>
+                Spotify profile ↗
+
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+        <div class="container footer-content">
 
-        <span>音楽</span>
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="music.html" aria-current="page">
+                    Interests
+                </a>
+
+                <a href="now.html">Now</a>
+                <a href="patchnotes.html">Changelog</a>
+
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- JavaScript -->
-
-    <script src="menu.js"></script>
-    <script src="hud.js"></script>
-    <script src="transition.js"></script>
-    <script src="winter.js"></script>
-    <script src="atmosphere.js" defer></script>
 
 </body>
 

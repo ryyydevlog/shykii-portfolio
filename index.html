@@ -1,157 +1,279 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101010">
-    <meta name="description" content="shykii 冬 — A personal portfolio.">
 
-    <title>shykii 冬 — Welcome</title>
+    <meta name="description"
+          content="Shykii — Computer Science student, developer and creative writer.">
 
+    <title>Shykii — Developer & Creator</title>
+
+    <link rel="stylesheet" href="formal.css">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="formal.js"></script>
 
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <script src="theme.js?v=3"></script>
-
-    <link rel="stylesheet" href="style.css?v=7">
-
-    <script defer src="script.js"></script>
 </head>
 
-<body data-floor="01">
+<body>
 
-    <main class="entrance" id="entrance">
+    <!-- NAVIGATION -->
 
-        <!-- Header -->
+    <header class="site-header">
 
-        <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
 
-            <a class="mark" href="index.html"
-               aria-label="shykii 冬 home">
-
-                shykii <span>冬</span>
-
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
             </a>
 
-            <p class="japanese" lang="ja">ようこそ</p>
+            <div class="nav-links">
 
-        </header>
-
-
-        <!-- Hero Section -->
-
-        <section class="hero" aria-labelledby="name">
-
-            <p class="eyebrow">
-
-                DEVELOPER <i></i>
-                CREATOR <i></i>
-                DREAMER
-
-            </p>
-
-
-            <div class="composition">
-
-                <h1 id="name" class="name">
-
-                    shykii <span lang="ja">冬</span>
-
-                </h1>
-
-                <div class="portrait">
-
-                    <img src="portrait.webp"
-                         alt="Anime fantasy heroine"
-                         fetchpriority="high">
-
-                </div>
-
-                <div class="name name-outline"
-                     aria-hidden="true">
-
-                    shykii <span lang="ja">冬</span>
-
-                </div>
-
-                <span class="side-label"
-                      aria-hidden="true">
-
-                    PERSONAL PORTFOLIO
-
-                </span>
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html">Contact</a>
 
             </div>
 
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
 
-            <!-- Welcome Message -->
+                ☀
 
-            <div class="greeting" id="greeting">
+            </button>
 
-                <p class="welcome">
+        </nav>
 
-                    Welcome to my world.
+    </header>
 
-                </p>
 
-                <p class="description" id="description">
+    <main class="container">
 
-                    A little space for the things I create
-                    and the stories I discover.
+        <!-- HERO SECTION -->
 
-                </p>
+        <section class="hero">
 
-                <button type="button"
-                        id="start"
-                        class="link-start">
+            <div class="availability">
 
-                    <span class="diamond"
-                          aria-hidden="true"></span>
+                <span class="status-dot"></span>
+                Open to collaboration
 
-                    <span id="start-label">
+            </div>
 
-                        Link Start
+            <p class="hero-intro">
+                Hello, I'm Shykii.
+            </p>
 
-                    </span>
+            <h1>
+                Building digital
+                <span>experiences.</span>
+            </h1>
 
-                </button>
+            <p class="hero-description">
+
+                A Computer Science student, aspiring software
+                developer and creative writer. Exploring the
+                intersection of technology, design and
+                storytelling.
+
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="projects.html" class="button primary-button">
+                    Explore my work <span>↗</span>
+                </a>
+
+                <a href="about.html" class="button secondary-button">
+                    About me
+                </a>
 
             </div>
 
         </section>
 
 
-        <!-- Footer -->
+        <!-- PERSONAL OVERVIEW -->
 
-        <footer>
+        <section class="overview" aria-label="Professional overview">
 
-            <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+            <div class="overview-item">
+                <span>Focus</span>
+                <strong>Software Development</strong>
+            </div>
 
-            <span class="status" id="status">
+            <div class="overview-item">
+                <span>Education</span>
+                <strong>Computer Science</strong>
+            </div>
 
-                <span></span> STANDBY
+            <div class="overview-item">
+                <span>Interests</span>
+                <strong>Technology & Writing</strong>
+            </div>
 
-            </span>
+        </section>
 
-        </footer>
 
-        <div class="grain" aria-hidden="true"></div>
+        <!-- FEATURED PROJECTS -->
+
+        <section class="featured-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="section-label">PORTFOLIO</p>
+                    <h2>Selected work.</h2>
+                </div>
+
+                <a href="projects.html" class="text-link">
+                    All projects ↗
+                </a>
+
+            </div>
+
+            <div class="project-grid">
+
+                <!-- EMBERVEIL -->
+
+                <article class="project-card">
+
+                    <div class="project-visual emberveil-visual">
+
+                        <span>Emberveil.</span>
+                        <small>Literature & digital experiences</small>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">WEB DEVELOPMENT</p>
+
+                        <h3>Emberveil</h3>
+
+                        <p>
+                            An independent literary platform
+                            dedicated to original stories,
+                            creative expression and meaningful
+                            digital experiences.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://ryyydevlog.github.io/emberveil/"
+                           class="text-link"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            View project ↗
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JAVA PROJECTS -->
+
+                <article class="project-card">
+
+                    <div class="project-visual java-visual">
+
+                        <span>Java.</span>
+                        <small>Programming & problem-solving</small>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="project-category">SOFTWARE DEVELOPMENT</p>
+
+                        <h3>Java Projects</h3>
+
+                        <p>
+                            A collection of academic programming
+                            projects exploring algorithms,
+                            application development and
+                            computational problem-solving.
+                        </p>
+
+                        <div class="tags">
+                            <span>Java</span>
+                            <span>Algorithms</span>
+                            <span>OOP</span>
+                        </div>
+
+                        <a href="projects.html" class="text-link">
+                            Explore projects ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact-section">
+
+            <p class="section-label">GET IN TOUCH</p>
+
+            <h2>Let's build something meaningful.</h2>
+
+            <p>
+                Always interested in learning, collaborating
+                and exploring new opportunities.
+            </p>
+
+            <a href="socials.html" class="button primary-button">
+                Contact me ↗
+            </a>
+
+        </section>
 
     </main>
 
 
-    <!-- JavaScript -->
+    <!-- FOOTER -->
 
-    <script src="menu.js"></script>
-    <script src="hud.js"></script>
-    <script src="transition.js"></script>
-    <script src="winter.js"></script>
-    <script src="startup.js"></script>
-    <script src="potrait.js"></script>
-    <script src="atmosphere.js" defer></script>
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="music.html">Interests</a>
+                <a href="now.html">Now</a>
+                <a href="patchnotes.html">Changelog</a>
+
+            </div>
+
+        </div>
+
+    </footer>
 
 </body>
 

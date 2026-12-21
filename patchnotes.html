@@ -1,11 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
-
-    <!-- ========================================
-         PAGE INFORMATION
-    ======================================== -->
 
     <meta charset="UTF-8">
 
@@ -13,967 +9,857 @@
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Follow the development history,
-          updates and improvements of shykii 冬.">
+          content="Development history, feature releases and improvements to the Shykii portfolio.">
 
-    <title>Patch Notes | shykii 冬</title>
+    <title>Changelog — Shykii</title>
 
-
-    <!-- ========================================
-         STYLESHEETS & THEME SYSTEM
-    ======================================== -->
-
-    <link rel="icon"
-          type="image/svg+xml"
-          href="favicon.svg">
+    <link rel="stylesheet" href="formal.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <script src="theme.js?v=3"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <link rel="stylesheet" href="style.css?v=7">
+    <script src="formal.js"></script>
 
 </head>
 
 <body>
 
+    <!-- NAVIGATION -->
 
-    <!-- ========================================
-         01. HEADER AND NAVIGATION
-    ======================================== -->
+    <header class="site-header">
 
-    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <!-- Website Logo -->
-
-        <a class="mark" href="index.html">
-
-            shykii <span>冬</span>
-
-        </a>
-
-
-        <!-- Navigation -->
-
-        <nav class="navigation">
-
-            <a href="index.html">Home</a>
-
-            <a href="about.html">About</a>
-
-            <a href="skills.html">Skills</a>
-
-            <a href="projects.html">Projects</a>
-
-            <a href="music.html">Music</a>
-
-            <a href="socials.html">Socials</a>
-
-            <a href="patchnotes.html"
-               class="active"
-               aria-current="page">
-
-                Patch Notes
-
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
             </a>
 
-            <a href="now.html">Now</a>
+            <div class="nav-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html">Contact</a>
+
+            </div>
+
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- ========================================
-         02. MAIN CONTENT
-    ======================================== -->
+    <main class="container">
 
-    <main class="patch-main">
+        <!-- PAGE INTRODUCTION -->
 
+        <section class="page-intro">
 
-        <!-- Page Introduction -->
+            <p class="section-label">DEVELOPMENT HISTORY</p>
 
-        <section class="patch-intro">
+            <h1>Built to <span>evolve.</span></h1>
 
-            <p class="patch-eyebrow">
+            <p class="page-description">
 
-                FLOOR 07 · SYSTEM ARCHIVE · 更新履歴
-
-            </p>
-
-            <h1>
-
-                System Patch Notes<span>.</span>
-
-            </h1>
-
-            <p class="patch-description">
-
-                A collection of updates, improvements
-                and milestones throughout the evolution
-                of shykii 冬.
-
-                Every update represents another step
-                forward in my development journey.
+                A record of releases, improvements and
+                milestones documenting the continuous
+                development of this portfolio.
 
             </p>
 
         </section>
 
 
-        <!-- ========================================
-             03. DEVELOPMENT TIMELINE
-        ======================================== -->
+        <!-- CURRENT RELEASE -->
 
-        <section class="patch-timeline">
+        <section class="release-overview">
 
-                        <!-- ========================================
-                VERSION 2.1.0
-                BREATH OF THE WORLD
-            ======================================== -->
+            <div>
 
-            <article class="patch-card latest">
+                <p class="section-label">CURRENT DEVELOPMENT VERSION</p>
 
-                <div class="patch-header">
-                    <span class="patch-version">v2.1.0</span>
-                    <span class="patch-badge">LATEST</span>
+                <h2>v3.0.0</h2>
+
+                <p>A New Chapter</p>
+
+            </div>
+
+            <div class="release-overview-status">
+
+                <span class="release-badge major-release">
+                    Major release
+                </span>
+
+                <span class="release-badge release-active">
+                    In development
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- RELEASE TIMELINE -->
+
+        <section class="release-timeline"
+                 aria-label="Portfolio release history">
+
+
+            <!-- =====================================
+                 VERSION 3.0.0
+                 A NEW CHAPTER
+                 ===================================== -->
+
+            <article class="release-card latest-release">
+
+                <div class="release-marker"></div>
+
+                <div class="release-card-heading">
+
+                    <div>
+
+                        <div class="release-version-row">
+
+                            <span class="release-version">
+                                v3.0.0
+                            </span>
+
+                            <span class="release-badge release-active">
+                                In development
+                            </span>
+
+                        </div>
+
+                        <h2>A New Chapter</h2>
+
+                        <p class="release-date">
+                            Development started December 2026
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="release-summary">
+
+                    A complete transition from an immersive,
+                    anime-inspired portfolio into a professional
+                    developer website focused on technical
+                    skills, projects and creative pursuits.
+
+                </p>
+
+
+                <!-- ADDED -->
+
+                <div class="release-group">
+
+                    <h3 class="release-added">
+                        <i class="fa-solid fa-plus"></i>
+                        Added
+                    </h3>
+
+                    <ul>
+
+                        <li>Professional developer-focused visual identity</li>
+
+                        <li>New shared formal.css design system</li>
+
+                        <li>Modern charcoal and muted blue colour palette</li>
+
+                        <li>Professional dark and light appearance modes</li>
+
+                        <li>Persistent appearance preferences</li>
+
+                        <li>Case-study-style project showcase</li>
+
+                        <li>Featured Emberveil project presentation</li>
+
+                        <li>Dedicated XWXW Discord bot project card</li>
+
+                        <li>Technology stack and development tools dashboard</li>
+
+                        <li>Personal interests and creative pursuits page</li>
+
+                        <li>Professional contact and collaboration section</li>
+
+                        <li>Redesigned GitHub developer statistics</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CHANGED -->
+
+                <div class="release-group">
+
+                    <h3 class="release-changed">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                        Changed
+                    </h3>
+
+                    <ul>
+
+                        <li>Redesigned the homepage with professional typography</li>
+
+                        <li>Replaced fantasy navigation with conventional page navigation</li>
+
+                        <li>Replaced character portraits with typography and lettermarks</li>
+
+                        <li>Redesigned the About page as a professional introduction</li>
+
+                        <li>Converted the RPG skill tree into technical skill categories</li>
+
+                        <li>Reorganized social platforms by professional and personal purpose</li>
+
+                        <li>Preserved Spotify collections within a redesigned interests page</li>
+
+                        <li>Reorganized the System Archive into a software changelog</li>
+
+                        <li>Made interactive controls more consistent across themes</li>
+
+                        <li>Refined mobile navigation and responsive layouts</li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- REMOVED -->
+
+                <div class="release-group">
+
+                    <h3 class="release-removed">
+                        <i class="fa-solid fa-minus"></i>
+                        Removed
+                    </h3>
+
+                    <ul>
+
+                        <li>Anime character portraits and illustrations</li>
+
+                        <li>Fantasy floor navigation and world HUD</li>
+
+                        <li>Previous cinematic startup sequence</li>
+
+                        <li>Atmospheric particle effects from redesigned pages</li>
+
+                        <li>Winter Mode controls from redesigned pages</li>
+
+                        <li>Custom dot cursor in favour of standard browser cursors</li>
+
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 VERSION 2.1.0
+                 ===================================== -->
+
+            <article class="release-card">
+
+                <div class="release-marker"></div>
+
+                <div class="release-version-row">
+
+                    <span class="release-version">v2.1.0</span>
+
+                    <span class="release-badge">
+                        Feature release
+                    </span>
+
                 </div>
 
                 <h2>Breath of the World</h2>
 
-                <!-- Added -->
+                <p class="release-summary">
 
-                <div class="patch-group">
+                    Expanded the portfolio's cinematic identity
+                    through dynamic environments and visual
+                    refinements.
 
-                    <h3 class="patch-added">+ Added</h3>
+                </p>
 
-                    <ul>
-                        <li>Cinematic atmosphere system across all eight floors</li>
-                        <li>Unique environmental animations for each floor</li>
-                        <li>Floating crimson particles in Starting Town</li>
-                        <li>Gentle snowfall in Player Profile</li>
-                        <li>Digital grid and particles in Training Grounds</li>
-                        <li>Floating embers in Creator's Workshop</li>
-                        <li>Drifting sakura petals in Sound Sanctuary</li>
-                        <li>Gentle rainfall in Communication Hub</li>
-                        <li>Digital fragments in System Archive</li>
-                        <li>Golden particles in Present World</li>
-                        <li>Dedicated atmosphere.js animation system</li>
-                    </ul>
+                <details class="release-details">
 
-                </div>
+                    <summary>View release notes</summary>
 
-                <!-- Improved -->
+                    <div class="release-group">
 
-                <div class="patch-group">
+                        <h3 class="release-added">Added</h3>
 
-                    <h3 class="patch-improved">~ Improved</h3>
+                        <ul>
 
-                    <ul>
-                        <li>Theme-aware atmospheric particle colours</li>
-                        <li>Background artwork visibility in Rose Dawn</li>
-                        <li>Adaptive particle density on mobile devices</li>
-                        <li>Animation performance through requestAnimationFrame</li>
-                        <li>Automatic animation suspension in inactive browser tabs</li>
-                        <li>Reduced-motion accessibility support</li>
-                        <li>Smoother visual integration of floor environments</li>
-                    </ul>
+                            <li>Dedicated atmosphere animation system</li>
 
-                </div>
+                            <li>Unique environmental effects across eight pages</li>
 
-                <!-- Fixed -->
+                            <li>Snow, rain, petals, embers and digital particles</li>
 
-                <div class="patch-group">
+                            <li>Optional background artwork parallax</li>
 
-                    <h3 class="patch-fixed">✓ Fixed</h3>
+                        </ul>
 
-                    <ul>
-                        <li>Visible background boundary beneath the navigation bar</li>
-                        <li>Mixed light and dark colours during theme switching</li>
-                        <li>Rose Dawn menu card contrast</li>
-                        <li>Rose Dawn cursor colour inconsistencies</li>
-                        <li>Excessively faded artwork in light mode</li>
-                        <li>Duplicate atmosphere layer initialization</li>
-                    </ul>
+                    </div>
 
-                </div>
+                    <div class="release-group">
+
+                        <h3 class="release-changed">Improved</h3>
+
+                        <ul>
+
+                            <li>Theme-aware atmospheric particle colours</li>
+
+                            <li>Mobile animation performance</li>
+
+                            <li>Reduced-motion accessibility support</li>
+
+                            <li>Rose Dawn artwork visibility</li>
+
+                            <li>Automatic animation suspension in inactive tabs</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="release-group">
+
+                        <h3 class="release-fixed">Fixed</h3>
+
+                        <ul>
+
+                            <li>Background boundaries underneath navigation</li>
+
+                            <li>Mixed menu colours during theme switching</li>
+
+                            <li>Rose Dawn cursor and text contrast issues</li>
+
+                        </ul>
+
+                    </div>
+
+                </details>
 
             </article>
 
 
-            <!-- ========================================
-                VERSION 2.0.0
-                A WORLD REIMAGINED
-            ======================================== -->
+            <!-- =====================================
+                 VERSION 2.0.0
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
-                    <span class="patch-version">v2.0.0</span>
-                    <span class="patch-badge">MAJOR UPDATE</span>
+                <div class="release-marker"></div>
+
+                <div class="release-version-row">
+
+                    <span class="release-version">v2.0.0</span>
+
+                    <span class="release-badge major-release">
+                        Major release
+                    </span>
+
                 </div>
 
                 <h2>A World Reimagined</h2>
 
-                <!-- Added -->
+                <p class="release-summary">
 
-                <div class="patch-group">
+                    Introduced a major cinematic redesign
+                    with original environments and improved
+                    visual storytelling.
 
-                    <h3 class="patch-added">+ Added</h3>
+                </p>
 
-                    <ul>
-                        <li>New cinematic visual direction for shykii 冬</li>
-                        <li>Seven original background environment artworks</li>
-                        <li>Individual visual identities for each inner floor</li>
-                        <li>Bento-style Player Profile layout</li>
-                        <li>Dedicated Emberveil project showcase</li>
-                        <li>Visual project screenshot previews</li>
-                        <li>Persistent world navigation HUD</li>
-                        <li>Quick-access floor navigation icons</li>
-                        <li>Quick-access appearance settings</li>
-                    </ul>
+                <details class="release-details">
 
-                </div>
+                    <summary>View release notes</summary>
 
-                <!-- Improved -->
+                    <div class="release-group">
 
-                <div class="patch-group">
+                        <h3 class="release-added">Added</h3>
 
-                    <h3 class="patch-improved">~ Improved</h3>
+                        <ul>
 
-                    <ul>
-                        <li>Cinematic welcome page composition</li>
-                        <li>Glass-inspired System Menu interface</li>
-                        <li>Project cards with immersive visual previews</li>
-                        <li>Typography and visual hierarchy</li>
-                        <li>Spacing and layout consistency</li>
-                        <li>Responsive desktop and mobile interfaces</li>
-                        <li>Integration between existing appearance themes</li>
-                        <li>Background artwork optimization using WebP</li>
-                        <li>Overall visual storytelling throughout the portfolio</li>
-                    </ul>
+                            <li>Seven original background environment artworks</li>
 
-                </div>
+                            <li>Bento-style About page layout</li>
+
+                            <li>Persistent world navigation HUD</li>
+
+                            <li>Dedicated Emberveil project showcase</li>
+
+                            <li>Project screenshot previews</li>
+
+                            <li>Quick-access appearance settings</li>
+
+                        </ul>
+
+                    </div>
+
+                    <div class="release-group">
+
+                        <h3 class="release-changed">Improved</h3>
+
+                        <ul>
+
+                            <li>Glass-inspired navigation interface</li>
+
+                            <li>Typography and visual hierarchy</li>
+
+                            <li>Responsive layouts and project presentations</li>
+
+                            <li>WebP artwork optimization</li>
+
+                        </ul>
+
+                    </div>
+
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.6.0
-                 COLOURS OF DAWN
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.6.0
+                    <span class="release-version">v1.6.0</span>
 
+                    <span class="release-badge">
+                        Feature release
                     </span>
 
                 </div>
 
                 <h2>Colours of Dawn</h2>
 
+                <p class="release-summary">
 
-                <!-- New Features -->
+                    Introduced appearance customization and
+                    multiple visual themes.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Interactive appearance customization
-                            system
-                        </li>
+                        <ul>
 
-                        <li>
-                            Crimson Knight — original system theme
-                        </li>
+                            <li>Crimson Knight appearance theme</li>
 
-                        <li>
-                            Rose Dawn — soft aesthetic theme
-                        </li>
+                            <li>Rose Dawn appearance theme</li>
 
-                        <li>
-                            Midnight Bloom — dark lavender theme
-                        </li>
+                            <li>Midnight Bloom appearance theme</li>
 
-                        <li>
-                            Visual theme preview cards
-                        </li>
+                            <li>Interactive theme selection interface</li>
 
-                        <li>
-                            Persistent theme preferences across pages
-                        </li>
+                            <li>Persistent theme preferences</li>
 
-                        <li>
-                            Theme synchronization between browser tabs
-                        </li>
+                            <li>Theme synchronization across browser tabs</li>
 
-                    </ul>
+                        </ul>
 
-                </div>
+                    </div>
 
+                    <div class="release-group">
 
-                <!-- Improvements -->
+                        <h3 class="release-fixed">Fixed</h3>
 
-                <div class="patch-group">
+                        <ul>
 
-                    <h3 class="patch-improved">
+                            <li>Inconsistent light and dark text colours</li>
 
-                        ~ Improved
+                            <li>Custom cursor visibility issues</li>
 
-                    </h3>
+                            <li>Duplicate script imports</li>
 
-                    <ul>
+                            <li>Missing navigation links</li>
 
-                        <li>
-                            Redesigned the theme selection interface
-                        </li>
+                        </ul>
 
-                        <li>
-                            Improved text contrast in Rose Dawn
-                        </li>
+                    </div>
 
-                        <li>
-                            Theme-aware project cover backgrounds
-                        </li>
-
-                        <li>
-                            Improved social media icon visibility
-                        </li>
-
-                        <li>
-                            Improved skill status colour visibility
-                        </li>
-
-                        <li>
-                            Unified appearance across all eight floors
-                        </li>
-
-                        <li>
-                            Improved light-theme button interactions
-                        </li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- Bug Fixes -->
-
-                <div class="patch-group">
-
-                    <h3 class="patch-fixed">
-
-                        ✓ Fixed
-
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            Invisible custom cursor in Rose Dawn
-                        </li>
-
-                        <li>
-                            Inconsistent light and dark text colours
-                        </li>
-
-                        <li>
-                            Hardcoded dark-theme interface backgrounds
-                        </li>
-
-                        <li>
-                            Incorrect transition script filename
-                        </li>
-
-                        <li>
-                            Incorrect portrait animation script filename
-                        </li>
-
-                        <li>
-                            Duplicate JavaScript imports across pages
-                        </li>
-
-                        <li>
-                            Missing navigation links on older pages
-                        </li>
-
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.5.0
-                 BEYOND THE HORIZON
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.5.0
-
-                    </span>
+                    <span class="release-version">v1.5.0</span>
 
                 </div>
 
                 <h2>Beyond the Horizon</h2>
 
+                <p class="release-summary">
 
-                <!-- New Features -->
+                    Expanded the website structure and
+                    introduced an interactive skill system.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Interactive portrait parallax effect
-                        </li>
+                        <ul>
 
-                        <li>
-                            Eight-floor world navigation system
-                        </li>
+                            <li>Interactive portrait parallax</li>
 
-                        <li>
-                            Floor 08 — Present World (Now page)
-                        </li>
+                            <li>Eight-page navigation system</li>
 
-                        <li>
-                            Interactive developer skill tree
-                        </li>
+                            <li>Dedicated Now page</li>
 
-                        <li>
-                            Individual skill information panels
-                        </li>
+                            <li>Interactive developer skill tree</li>
 
-                        <li>
-                            Skill status classifications:
-                            Practicing, Learning and Planned
-                        </li>
+                            <li>Individual technical skill information panels</li>
 
-                    </ul>
+                            <li>Skill progress classifications</li>
 
-                </div>
+                        </ul>
 
+                    </div>
 
-                <!-- Improvements -->
-
-                <div class="patch-group">
-
-                    <h3 class="patch-improved">
-
-                        ~ Improved
-
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            Redesigned the Skills page with
-                            an RPG-inspired branching layout
-                        </li>
-
-                        <li>
-                            Reorganized the System Menu into
-                            a virtual-world floor directory
-                        </li>
-
-                        <li>
-                            Improved mobile navigation layout
-                        </li>
-
-                        <li>
-                            Refactored navigation data for
-                            easier future expansion
-                        </li>
-
-                        <li>
-                            Added reduced-motion support
-                            for portrait interactions
-                        </li>
-
-                        <li>
-                            Improved keyboard accessibility
-                            for interactive skill nodes
-                        </li>
-
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.4.0
-                 THE WINTER UPDATE
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.4.0
-
-                    </span>
+                    <span class="release-version">v1.4.0</span>
 
                 </div>
 
                 <h2>The Winter Update</h2>
 
+                <p class="release-summary">
 
-                <!-- New Features -->
+                    Introduced live developer information
+                    and additional interactive functionality.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Anime-inspired quote rotation
-                        </li>
+                        <ul>
 
-                        <li>
-                            Automatic quote transitions
-                        </li>
+                            <li>Interactive quote rotation</li>
 
-                        <li>
-                            Manual quote navigation and pause controls
-                        </li>
+                            <li>Manual quote navigation and pause controls</li>
 
-                        <li>
-                            System Patch Notes page
-                        </li>
+                            <li>System Patch Notes page</li>
 
-                        <li>
-                            Live GitHub developer status
-                        </li>
+                            <li>Live GitHub developer statistics</li>
 
-                        <li>
-                            Public repository, follower and
-                            following statistics
-                        </li>
+                            <li>Latest repository activity display</li>
 
-                        <li>
-                            Latest repository activity display
-                        </li>
+                        </ul>
 
-                        <li>
-                            Automatic GitHub synchronization
-                            every five minutes
-                        </li>
+                    </div>
 
-                    </ul>
+                    <div class="release-group">
 
-                </div>
+                        <h3 class="release-fixed">Fixed</h3>
 
+                        <ul>
 
-                <!-- Improvements -->
+                            <li>Duplicate Winter Mode initialization</li>
 
-                <div class="patch-group">
+                            <li>Duplicate System Menu initialization</li>
 
-                    <h3 class="patch-improved">
+                            <li>GitHub API error handling</li>
 
-                        ~ Improved
+                        </ul>
 
-                    </h3>
+                    </div>
 
-                    <ul>
-
-                        <li>
-                            Refactored System Menu JavaScript
-                        </li>
-
-                        <li>
-                            Improved navigation organization
-                        </li>
-
-                        <li>
-                            Added fallback handling for GitHub API errors
-                        </li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- Bug Fixes -->
-
-                <div class="patch-group">
-
-                    <h3 class="patch-fixed">
-
-                        ✓ Fixed
-
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            Duplicate Winter Mode initialization
-                        </li>
-
-                        <li>
-                            Protection against duplicate
-                            System Menu initialization
-                        </li>
-
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.3.0
-                 SYSTEM EXPANSION
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.3.0
-
-                    </span>
+                    <span class="release-version">v1.3.0</span>
 
                 </div>
 
                 <h2>System Expansion</h2>
 
+                <p class="release-summary">
 
-                <!-- New Features -->
+                    Expanded the original portfolio with
+                    new pages and interactive features.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Cinematic system initialization animation
-                        </li>
+                        <ul>
 
-                        <li>
-                            Startup progress indicator and skip button
-                        </li>
+                            <li>Cinematic startup animation</li>
 
-                        <li>
-                            Interactive SAO-inspired System Menu
-                        </li>
+                            <li>Interactive navigation menu</li>
 
-                        <li>
-                            Winter Mode snowfall effect
-                        </li>
+                            <li>Winter Mode and saved preferences</li>
 
-                        <li>
-                            Saved Winter Mode preferences
-                        </li>
+                            <li>Dedicated Skills page</li>
 
-                        <li>
-                            SAO-inspired Skills page
-                        </li>
+                            <li>Soundtrack collection page</li>
 
-                        <li>
-                            Soundtrack collection page
-                        </li>
+                            <li>Spotify playlist integration</li>
 
-                        <li>
-                            Spotify playlist integration
-                        </li>
+                        </ul>
 
-                    </ul>
+                    </div>
 
-                </div>
-
-
-                <!-- Improvements -->
-
-                <div class="patch-group">
-
-                    <h3 class="patch-improved">
-
-                        ~ Improved
-
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            Mobile responsiveness across pages
-                        </li>
-
-                        <li>
-                            Desktop welcome page layout
-                        </li>
-
-                        <li>
-                            CSS organization and readability
-                        </li>
-
-                        <li>
-                            Responsive soundtrack collection
-                        </li>
-
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.2.0
-                 WORLD EXPANSION
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.2.0
-
-                    </span>
+                    <span class="release-version">v1.2.0</span>
 
                 </div>
 
                 <h2>World Expansion</h2>
 
+                <p class="release-summary">
 
-                <!-- New Features -->
+                    Introduced social integrations and
+                    improvements to the browsing experience.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Custom minimal dot cursor
-                        </li>
+                        <ul>
 
-                        <li>
-                            Smooth page transitions
-                        </li>
+                            <li>Custom minimal dot cursor</li>
 
-                        <li>
-                            Custom shykii 冬 favicon
-                        </li>
+                            <li>Smooth page transitions</li>
 
-                        <li>
-                            Dedicated Socials page
-                        </li>
+                            <li>Custom portfolio favicon</li>
 
-                        <li>
-                            Social media platform icons
-                        </li>
+                            <li>Dedicated Socials page</li>
 
-                    </ul>
+                            <li>Social platform brand icons</li>
 
-                </div>
+                        </ul>
 
+                    </div>
 
-                <!-- Improvements -->
-
-                <div class="patch-group">
-
-                    <h3 class="patch-improved">
-
-                        ~ Improved
-
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            Desktop and mobile compatibility
-                        </li>
-
-                        <li>
-                            Navigation links and page structure
-                        </li>
-
-                        <li>
-                            Consistency of the crimson-black theme
-                        </li>
-
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
 
 
-            <!-- ========================================
+            <!-- =====================================
                  VERSION 1.0.0
-                 LINK START
-            ======================================== -->
+                 ===================================== -->
 
-            <article class="patch-card">
+            <article class="release-card">
 
-                <div class="patch-header">
+                <div class="release-marker"></div>
 
-                    <span class="patch-version">
+                <div class="release-version-row">
 
-                        v1.0.0
+                    <span class="release-version">v1.0.0</span>
 
-                    </span>
-
-                    <span class="patch-release">
-
-                        INITIAL RELEASE
-
+                    <span class="release-badge">
+                        Initial release
                     </span>
 
                 </div>
 
                 <h2>Link Start</h2>
 
+                <p class="release-summary">
 
-                <!-- Initial Features -->
+                    The original release of Shykii's personal
+                    portfolio, marking the beginning of an
+                    independent web development journey.
 
-                <div class="patch-group">
+                </p>
 
-                    <h3 class="patch-added">
+                <details class="release-details">
 
-                        + Added
+                    <summary>View release notes</summary>
 
-                    </h3>
+                    <div class="release-group">
 
-                    <ul>
+                        <h3 class="release-added">Added</h3>
 
-                        <li>
-                            Initial personal portfolio release
-                        </li>
+                        <ul>
 
-                        <li>
-                            Yuuki Asuna-inspired welcome page
-                        </li>
+                            <li>Initial personal portfolio</li>
 
-                        <li>
-                            shykii 冬 visual identity
-                        </li>
+                            <li>Original anime-inspired visual identity</li>
 
-                        <li>
-                            Black, ivory and crimson colour theme
-                        </li>
+                            <li>Welcome page and interactive introduction</li>
 
-                        <li>
-                            Layered portrait and typography
-                        </li>
+                            <li>Personal About page</li>
 
-                        <li>
-                            Interactive Link Start button
-                        </li>
+                            <li>Projects showcase</li>
 
-                        <li>
-                            Personal About page
-                        </li>
+                            <li>GitHub Pages deployment</li>
 
-                        <li>
-                            Projects showcase
-                        </li>
+                        </ul>
 
-                        <li>
-                            GitHub Pages deployment
-                        </li>
+                    </div>
 
-                    </ul>
-
-                </div>
+                </details>
 
             </article>
+
+        </section>
+
+
+        <!-- SOURCE CODE -->
+
+        <section class="contact-section">
+
+            <p class="section-label">
+                OPEN DEVELOPMENT
+            </p>
+
+            <h2>Follow the development journey.</h2>
+
+            <p>
+
+                Explore the repository, source code and
+                development history of this portfolio.
+
+            </p>
+
+            <a href="https://github.com/ryyydevlog/shykii-portfolio"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button primary-button">
+
+                <i class="fa-brands fa-github"></i>
+
+                View repository ↗
+
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         04. FOOTER
-    ======================================== -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>
+        <div class="container footer-content">
 
-            shykii 冬 · DEVELOPMENT ARCHIVE
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
 
-        </span>
+            <div class="footer-links">
 
-        <span>
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
 
-            ● VERSION 2.1.0 · BREATH OF THE WORLD
+                <a href="music.html">Interests</a>
 
-        </span>
+                <a href="now.html">Now</a>
+
+                <a href="patchnotes.html" aria-current="page">
+                    Changelog
+                </a>
+
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- ========================================
-         05. JAVASCRIPT FILES
-    ======================================== -->
-
-    <!-- Floor Navigation -->
-
-    <script src="menu.js"></script>
-
-    <script src="hud.js"></script>
-
-
-    <!-- Smooth Page Transitions -->
-
-    <script src="transition.js"></script>
-
-
-    <!-- Winter Mode -->
-
-    <script src="winter.js"></script>
-
-    <script src="atmosphere.js" defer></script>
 
 </body>
 

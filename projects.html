@@ -1,11 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
-
-    <!-- ========================================
-         PAGE INFORMATION
-    ======================================== -->
 
     <meta charset="UTF-8">
 
@@ -13,569 +9,607 @@
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Explore the projects, experiments and
-          creative works of shykii 冬.">
+          content="Explore Shykii's software development projects, websites and programming experiments.">
 
-    <title>Projects | shykii 冬</title>
+    <title>Projects — Shykii</title>
 
-
-    <!-- ========================================
-         STYLESHEETS & THEME SYSTEM
-    ======================================== -->
-
-    <link rel="icon"
-          type="image/svg+xml"
-          href="favicon.svg">
+    <link rel="stylesheet" href="formal.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <script src="theme.js?v=3"></script>
-
-    <link rel="stylesheet" href="style.css?v=7">
+    <script src="formal.js"></script>
+    <script src="formal-projects.js" defer></script>
 
 </head>
 
-<body class="projects-page" data-floor="04">
+<body>
 
+    <!-- NAVIGATION -->
 
-    <!-- ========================================
-         01. HEADER AND NAVIGATION
-    ======================================== -->
+    <header class="site-header">
 
-    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <a class="mark" href="index.html">
-
-            shykii <span>冬</span>
-
-        </a>
-
-
-        <!-- Navigation -->
-
-        <nav class="navigation">
-
-            <a href="index.html">Home</a>
-
-            <a href="about.html">About</a>
-
-            <a href="skills.html">Skills</a>
-
-            <a href="projects.html"
-               class="active"
-               aria-current="page">
-
-                Projects
-
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
             </a>
 
-            <a href="music.html">Music</a>
+            <div class="nav-links">
 
-            <a href="socials.html">Socials</a>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html" aria-current="page">Projects</a>
+                <a href="socials.html">Contact</a>
 
-            <a href="patchnotes.html">Patch Notes</a>
+            </div>
 
-            <a href="now.html">Now</a>
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- ========================================
-         02. MAIN CONTENT
-    ======================================== -->
+    <main class="container">
 
-    <main class="projects-container">
+        <!-- PAGE INTRODUCTION -->
 
+        <section class="page-intro">
 
-        <!-- Page Introduction -->
+            <p class="section-label">SELECTED WORK</p>
 
-        <section class="projects-heading">
+            <h1>Ideas into <span>reality.</span></h1>
 
-            <p class="about-japanese">
+            <p class="page-description">
 
-                FLOOR 04 · CREATOR'S WORKSHOP · 作品集
-
-            </p>
-
-            <h1>
-
-                Selected <span>Projects.</span>
-
-            </h1>
-
-            <p>
-
-                A collection of my work, experiments and ideas
-                brought to life through code.
-
-                Every project represents a different chapter
-                of my journey as a developer and creator.
+                A collection of personal projects, academic
+                work and creative experiments that reflect
+                my development journey and interests.
 
             </p>
 
         </section>
 
 
-        <!-- ========================================
-             03. PROJECTS GRID
-        ======================================== -->
+        <!-- FEATURED PROJECT -->
 
-        <section class="projects-grid">
+        <section class="featured-project-section">
 
+            <p class="section-label">FEATURED PROJECT</p>
 
-            <!-- ========================================
-                 PROJECT 01 — PERSONAL PORTFOLIO
-            ======================================== -->
+            <article class="featured-project">
 
-            <article class="project-card">
+                <div class="featured-project-content">
 
+                    <div class="project-meta">
 
-                <!-- Project Cover -->
+                        <span class="project-type">
+                            WEB DEVELOPMENT
+                        </span>
 
-                <div class="project-cover portfolio-cover has-preview">
-
-                    <img class="project-preview"
-                         src="assets/portfolio-preview.webp"
-                         alt="Preview of the shykii personal portfolio"
-                         loading="lazy">
-
-                </div>
-
-
-                <!-- Project Information -->
-
-                <div class="project-info">
-
-                    <p class="project-category">
-
-                        WEB DEVELOPMENT
-
-                    </p>
-
-                    <h2>Personal Portfolio</h2>
-
-                    <p class="project-description">
-
-                        A personal website inspired by
-                        Sword Art Online, combining anime
-                        aesthetics with modern web design.
-
-                        Featuring interactive floor navigation,
-                        dynamic themes, a skill tree and
-                        cinematic visual experiences.
-
-                    </p>
-
-
-                    <!-- Technologies -->
-
-                    <div class="project-tags">
-
-                        <span>HTML</span>
-
-                        <span>CSS</span>
-
-                        <span>JavaScript</span>
+                        <span class="project-status ongoing">
+                            In development
+                        </span>
 
                     </div>
 
+                    <h2>Emberveil.</h2>
 
-                    <!-- Project Link -->
+                    <p class="featured-project-subtitle">
+                        An independent literary platform.
+                    </p>
 
-                    <a href="index.html"
-                       class="project-button">
+                    <p class="featured-project-description">
 
-                        View Project →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- ========================================
-                 PROJECT 02 — JAVA COURSEWORK
-            ======================================== -->
-
-            <article class="project-card">
-
-
-                <!-- Project Cover -->
-
-                <div class="project-cover java-cover">
-
-                    <span>
-
-                        Java<span class="code-accent">.</span>
-
-                    </span>
-
-                </div>
-
-
-                <!-- Project Information -->
-
-                <div class="project-info">
-
-                    <p class="project-category">
-
-                        PROGRAMMING · COMPUTER SCIENCE
+                        Emberveil is a creative collaboration
+                        between Shykii and Lurima, designed to
+                        provide a dedicated digital space for
+                        original literary works, prose poetry
+                        and storytelling.
 
                     </p>
 
-                    <h2>Java Coursework</h2>
-
-                    <p class="project-description">
-
-                        Academic programming projects
-                        exploring Java, methods, arrays
-                        and problem-solving.
-
-                        A collection of exercises that
-                        strengthen my programming fundamentals
-                        and logical thinking.
-
-                    </p>
-
-
-                    <!-- Technologies -->
-
-                    <div class="project-tags">
-
-                        <span>Java</span>
-
-                        <span>Algorithms</span>
-
-                        <span>Problem Solving</span>
-
-                    </div>
-
-
-                    <!-- Project Details -->
-
-                    <details class="project-details">
-
-                        <summary>
-
-                            View Details →
-
-                        </summary>
-
-                        <p>
-
-                            Coursework focused on developing
-                            programming fundamentals and solving
-                            practical problems through structured
-                            programming techniques.
-
-                        </p>
-
-                    </details>
-
-                </div>
-
-            </article>
-
-
-            <!-- ========================================
-                 PROJECT 03 — EMBERVEIL
-            ======================================== -->
-
-            <article class="project-card">
-
-
-                <!-- Project Cover -->
-
-                <div class="project-cover emberveil-cover has-preview">
-
-                    <img class="project-preview"
-                         src="assets/emberveil-preview.webp"
-                         alt="Preview of the Emberveil literary collective website"
-                         loading="lazy">
-
-                </div>
-
-
-                <!-- Project Information -->
-
-                <div class="project-info">
-
-                    <p class="project-category">
-
-                        WEB DEVELOPMENT · CREATIVE WRITING
-
-                    </p>
-
-                    <h2>Emberveil</h2>
-
-                    <p class="project-description">
-
-                        An independent literary collective
-                        by Shykii and Lurima, blending
-                        storytelling, creative expression
-                        and immersive web design.
-
-                        A digital home for fictional worlds,
-                        original stories and creative minds.
-
-                    </p>
-
-
-                    <!-- Technologies -->
-
-                    <div class="project-tags">
+                    <div class="tags">
 
                         <span>HTML</span>
-
                         <span>CSS</span>
-
                         <span>JavaScript</span>
-
+                        <span>UI Design</span>
                         <span>Creative Writing</span>
 
                     </div>
 
+                    <div class="project-actions">
 
-                    <!-- Project Link -->
+                        <a href="https://ryyydevlog.github.io/emberveil/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button primary-button">
 
-                    <a href="https://ryyydevlog.github.io/emberveil/"
-                       class="project-button"
-                       target="_blank"
-                       rel="noopener noreferrer">
+                            Live website ↗
 
-                        View Project ↗
+                        </a>
 
-                    </a>
+                        <a href="https://github.com/ryyydevlog/emberveil"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="button secondary-button">
+
+                            <i class="fa-brands fa-github"></i>
+                            Source code
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="featured-project-visual">
+
+                    <div class="emberveil-preview">
+
+                        <span class="preview-identity">
+                            EMBERVEIL
+                        </span>
+
+                        <h3>Emberveil.</h3>
+
+                        <p>Literature beyond the ordinary.</p>
+
+                        <span class="preview-line"></span>
+
+                    </div>
 
                 </div>
 
             </article>
 
-        </section>
 
+            <!-- PROJECT DETAILS -->
 
-        <!-- ========================================
-             04. LIVE GITHUB DEVELOPER STATUS
-        ======================================== -->
+            <div class="case-study-grid">
 
-        <section class="github-status">
+                <article class="case-study-card">
 
+                    <i class="fa-solid fa-lightbulb"></i>
 
-            <!-- GitHub Header -->
+                    <h3>Purpose</h3>
 
-            <div class="github-header">
+                    <p>
 
-                <i class="fa-brands fa-github github-icon"
-                   aria-hidden="true"></i>
-
-                <div class="github-heading">
-
-                    <p class="github-japanese">
-
-                        開発者ステータス
+                        Create a meaningful platform where
+                        original literary works can be shared
+                        through an elegant digital experience.
 
                     </p>
 
-                    <h2>DEVELOPER STATUS</h2>
+                </article>
 
-                    <a href="https://github.com/ryyydevlog"
-                       target="_blank"
-                       rel="noopener noreferrer">
+                <article class="case-study-card">
 
-                        @ryyydevlog
+                    <i class="fa-solid fa-code"></i>
 
-                    </a>
+                    <h3>Development</h3>
+
+                    <p>
+
+                        Built using HTML, CSS and JavaScript,
+                        with responsive layouts and a
+                        custom visual identity.
+
+                    </p>
+
+                </article>
+
+                <article class="case-study-card">
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                    <h3>Collaboration</h3>
+
+                    <p>
+
+                        A creative partnership between Shykii
+                        and Lurima combining writing, design
+                        and web development.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OTHER PROJECTS -->
+
+        <section class="other-projects-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">PROJECT COLLECTION</p>
+
+                    <h2>More things I've built.</h2>
 
                 </div>
 
+            </div>
 
-                <!-- Connection Indicator -->
+            <div class="project-grid">
 
-                <span class="github-connection"
-                      id="github-connection"
+
+                <!-- PERSONAL PORTFOLIO -->
+
+                <article class="project-card">
+
+                    <div class="project-visual portfolio-visual">
+
+                        <span>shykii.</span>
+                        <small>Developer & Creator</small>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span class="project-type">
+                                WEB DEVELOPMENT
+                            </span>
+
+                            <span class="project-status ongoing">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <h3>Personal Portfolio</h3>
+
+                        <p>
+
+                            A personal website designed to
+                            showcase my development skills,
+                            creative projects and professional
+                            journey.
+
+                        </p>
+
+                        <div class="project-highlights">
+
+                            <span>Responsive web design</span>
+                            <span>Dynamic appearance themes</span>
+                            <span>GitHub API integration</span>
+
+                        </div>
+
+                        <div class="tags">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+
+                        </div>
+
+                        <a href="index.html" class="text-link">
+                            View website ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- XWXW DISCORD BOT -->
+
+                <article class="project-card">
+
+                    <div class="project-visual xwxw-visual">
+
+                        <i class="fa-solid fa-robot"></i>
+
+                        <span>xwxw.</span>
+
+                        <small>Discord Bot Development</small>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span class="project-type">
+                                BOT DEVELOPMENT
+                            </span>
+
+                            <span class="project-status ongoing">
+                                In development
+                            </span>
+
+                        </div>
+
+                        <h3>XWXW</h3>
+
+                        <p>
+
+                            A personal Discord bot project
+                            exploring event-driven programming,
+                            modular command structures and
+                            community management utilities.
+
+                        </p>
+
+                        <div class="project-highlights">
+
+                            <span>Modular command architecture</span>
+                            <span>Event-driven programming</span>
+                            <span>Community utilities</span>
+
+                        </div>
+
+                        <div class="tags">
+
+                            <span>JavaScript</span>
+                            <span>Node.js</span>
+                            <span>Discord.js</span>
+
+                        </div>
+
+                        <span class="project-note">
+                            Personal development project
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JAVA PROJECTS -->
+
+                <article class="project-card">
+
+                    <div class="project-visual java-visual">
+
+                        <i class="fa-brands fa-java"></i>
+
+                        <span>Java.</span>
+
+                        <small>Programming & Computer Science</small>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+
+                            <span class="project-type">
+                                ACADEMIC DEVELOPMENT
+                            </span>
+
+                            <span class="project-status academic">
+                                Coursework
+                            </span>
+
+                        </div>
+
+                        <h3>Java Programming Projects</h3>
+
+                        <p>
+
+                            A collection of academic exercises
+                            and application development projects
+                            focused on programming fundamentals
+                            and computational problem-solving.
+
+                        </p>
+
+                        <div class="project-highlights">
+
+                            <span>Methods and arrays</span>
+                            <span>Object-oriented programming</span>
+                            <span>Java GUI applications</span>
+
+                        </div>
+
+                        <div class="tags">
+
+                            <span>Java</span>
+                            <span>NetBeans</span>
+                            <span>Swing</span>
+
+                        </div>
+
+                        <span class="project-note">
+                            Academic project collection
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- GITHUB DEVELOPER STATUS -->
+
+        <section class="github-dashboard">
+
+            <div class="github-dashboard-header">
+
+                <div class="github-heading">
+
+                    <div class="github-dashboard-icon">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+
+                    <div>
+
+                        <p class="section-label">
+                            OPEN SOURCE & DEVELOPMENT
+                        </p>
+
+                        <h2>GitHub Activity</h2>
+
+                        <a href="https://github.com/ryyydevlog"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="text-link">
+
+                            @ryyydevlog ↗
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <span id="github-sync-status"
+                      class="github-sync-status"
                       role="status">
 
-                    CONNECTING
+                    Connecting...
 
                 </span>
 
             </div>
 
 
-            <!-- ========================================
-                 05. GITHUB STATISTICS
-            ======================================== -->
+            <!-- GITHUB STATISTICS -->
 
-            <div class="github-stats">
+            <div class="github-stat-grid">
 
+                <article class="github-stat-card">
 
-                <!-- Repositories -->
+                    <i class="fa-solid fa-book"></i>
 
-                <div class="github-stat">
+                    <strong id="github-repos">—</strong>
 
-                    <i class="fa-solid fa-code-branch"
-                       aria-hidden="true"></i>
+                    <span>Public repositories</span>
 
-                    <strong id="github-repos">
+                </article>
 
-                        --
+                <article class="github-stat-card">
 
-                    </strong>
+                    <i class="fa-solid fa-users"></i>
 
-                    <span>Repositories</span>
-
-                </div>
-
-
-                <!-- Followers -->
-
-                <div class="github-stat">
-
-                    <i class="fa-solid fa-users"
-                       aria-hidden="true"></i>
-
-                    <strong id="github-followers">
-
-                        --
-
-                    </strong>
+                    <strong id="github-followers">—</strong>
 
                     <span>Followers</span>
 
-                </div>
+                </article>
 
+                <article class="github-stat-card">
 
-                <!-- Following -->
+                    <i class="fa-solid fa-user-plus"></i>
 
-                <div class="github-stat">
-
-                    <i class="fa-solid fa-user-plus"
-                       aria-hidden="true"></i>
-
-                    <strong id="github-following">
-
-                        --
-
-                    </strong>
+                    <strong id="github-following">—</strong>
 
                     <span>Following</span>
 
-                </div>
+                </article>
 
             </div>
 
 
-            <!-- ========================================
-                 06. LATEST REPOSITORY ACTIVITY
-            ======================================== -->
+            <!-- LATEST REPOSITORY -->
 
-            <p class="github-label">
-
-                LATEST REPOSITORY ACTIVITY
-
-            </p>
-
-            <a class="github-repository"
-               id="github-repository"
-               href="https://github.com/ryyydevlog"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <i class="fa-solid fa-code"
-                   aria-hidden="true"></i>
+            <div class="latest-repository">
 
                 <div>
 
-                    <strong id="github-latest">
-
-                        Fetching repository...
-
-                    </strong>
-
-                    <p id="github-language">
-
-                        Waiting for GitHub
-
+                    <p class="section-label">
+                        RECENTLY UPDATED REPOSITORY
                     </p>
+
+                    <a id="github-latest-repo"
+                       href="https://github.com/ryyydevlog"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        Loading repository...
+
+                    </a>
+
+                    <p id="github-repo-description">
+                        Retrieving public repository information.
+                    </p>
+
+                    <span id="github-repo-time"></span>
 
                 </div>
 
                 <i class="fa-solid fa-arrow-up-right-from-square"
                    aria-hidden="true"></i>
 
-            </a>
-
-
-            <!-- Synchronization Information -->
-
-            <div class="github-footer">
-
-                <span id="github-updated">
-
-                    Waiting for synchronization...
-
-                </span>
-
-                <span>AUTO SYNC</span>
-
             </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section">
+
+            <p class="section-label">COLLABORATION</p>
+
+            <h2>Have an idea worth building?</h2>
+
+            <p>
+
+                I'm interested in meaningful projects,
+                creative collaboration and opportunities
+                to develop new skills.
+
+            </p>
+
+            <a href="socials.html" class="button primary-button">
+                Let's connect ↗
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         07. FOOTER
-    ======================================== -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>
+        <div class="container footer-content">
 
-            shykii 冬 · CREATOR'S WORKSHOP
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
 
-        </span>
+            <div class="footer-links">
 
-        <span>
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
 
-            FLOOR 04 · 作品集
+                <a href="music.html">Interests</a>
+                <a href="now.html">Now</a>
+                <a href="patchnotes.html">Changelog</a>
 
-        </span>
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- ========================================
-         08. JAVASCRIPT FILES
-    ======================================== -->
-
-    <!-- Floor Navigation -->
-
-    <script src="menu.js"></script>
-
-    <script src="hud.js"></script>
-
-
-    <!-- Smooth Page Transitions -->
-
-    <script src="transition.js"></script>
-
-
-    <!-- Winter Mode -->
-
-    <script src="winter.js"></script>
-
-
-    <!-- Live GitHub Status -->
-
-    <script src="github.js"></script>
-
-    <script src="atmosphere.js" defer></script>
 
 </body>
 

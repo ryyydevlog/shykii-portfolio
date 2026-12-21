@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
 
@@ -9,236 +9,232 @@
           content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Discover the person behind shykii 冬.">
+          content="Learn more about Shykii, a Computer Science student, aspiring developer and creative writer.">
 
-    <title>About | shykii 冬</title>
+    <title>About — Shykii</title>
 
-    <link rel="icon"
-          type="image/svg+xml"
-          href="favicon.svg">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <script src="theme.js?v=3"></script>
-
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="formal.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="formal.js"></script>
 
 </head>
 
-<body class="about-page" data-floor="02">
+<body>
 
+    <!-- NAVIGATION -->
 
-    <!-- ========================================
-         01. HEADER
-    ======================================== -->
+    <header class="site-header">
 
-    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <a class="mark" href="index.html">
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
+            </a>
 
-            shykii <span>冬</span>
+            <div class="nav-links">
 
-        </a>
+                <a href="index.html">Home</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html">Contact</a>
 
-        <nav class="navigation">
+            </div>
 
-            <a href="index.html">Home</a>
-
-            <a href="about.html"
-               class="active"
-               aria-current="page">About</a>
-
-            <a href="skills.html">Skills</a>
-
-            <a href="projects.html">Projects</a>
-
-            <a href="music.html">Music</a>
-
-            <a href="socials.html">Socials</a>
-
-            <a href="patchnotes.html">Patch Notes</a>
-
-            <a href="now.html">Now</a>
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- ========================================
-         02. MAIN CONTENT
-    ======================================== -->
+    <main class="container">
 
-    <main class="bento-main">
+        <!-- PAGE INTRODUCTION -->
 
+        <section class="page-intro">
 
-        <!-- Page Heading -->
-
-        <section class="bento-intro">
-
-            <p class="bento-eyebrow">
-
-                FLOOR 02 · PLAYER PROFILE · 自己紹介
-
-            </p>
+            <p class="section-label">ABOUT ME</p>
 
             <h1>
-
-                Beyond the <span>name.</span>
-
+                Beyond the <span>code.</span>
             </h1>
 
-            <p>
+            <p class="page-description">
 
-                The person behind the screen,
-                the code and the stories.
+                A little about who I am, what I do,
+                and the ideas that inspire me to keep creating.
 
             </p>
 
         </section>
 
 
-        <!-- ========================================
-             03. BENTO GRID
-        ======================================== -->
+        <!-- ABOUT GRID -->
 
-        <section class="about-bento">
+        <section class="professional-about-grid">
 
+            <!-- INTRODUCTION -->
 
-            <!-- Introduction Card -->
+            <article class="professional-card about-profile">
 
-            <article class="bento-card bento-profile">
+                <p class="section-label">INTRODUCTION</p>
 
-                <p class="bento-label">
-
-                    INTRODUCTION
-
-                </p>
-
-                <h2>Hello, I'm shykii.</h2>
+                <h2>Hi, I'm Shykii.</h2>
 
                 <p>
 
-                    I'm a Computer Science student with an
-                    interest in programming, technology
-                    and creativity.
+                    I'm a Computer Science student with a strong
+                    interest in software development, technology
+                    and creative problem-solving.
 
                 </p>
 
                 <p>
 
-                    Beyond coding, I enjoy exploring fictional
-                    worlds, writing stories and discovering
-                    new things. I'm always looking for
-                    opportunities to learn and improve myself.
+                    I enjoy transforming ideas into practical
+                    digital experiences while continuously
+                    expanding my understanding of programming
+                    and computer science.
 
                 </p>
 
-                <div class="bento-tags">
+                <p>
 
-                    <span>Developer</span>
+                    Beyond development, I have a passion for
+                    creative writing and storytelling. These
+                    interests allow me to approach technology
+                    from both a logical and creative perspective.
 
-                    <span>Creator</span>
-
-                    <span>Writer</span>
-
-                </div>
+                </p>
 
             </article>
 
 
-            <!-- Portrait Card -->
+            <!-- PROFILE DETAILS -->
 
-            <article class="bento-card bento-portrait">
+            <article class="professional-card profile-details">
 
-                <img src="portrait.webp"
-                     alt="Anime fantasy heroine portrait">
-
-                <div class="bento-portrait-info">
-
-                    <h2>shykii <span>冬</span></h2>
-
-                    <p>Developer · Creator · Dreamer</p>
-
+                <div class="profile-monogram"
+                     aria-hidden="true">
+                    S<span>.</span>
                 </div>
+
+                <h2>Shykii</h2>
+
+                <p class="profile-role">
+                    Developer & Creative Writer
+                </p>
+
+                <dl class="profile-information">
+
+                    <div>
+                        <dt>Based in</dt>
+                        <dd>Malaysia</dd>
+                    </div>
+
+                    <div>
+                        <dt>Education</dt>
+                        <dd>Computer Science</dd>
+                    </div>
+
+                    <div>
+                        <dt>Focus</dt>
+                        <dd>Software Development</dd>
+                    </div>
+
+                    <div>
+                        <dt>Availability</dt>
+                        <dd class="available-text">
+                            Open to collaboration
+                        </dd>
+                    </div>
+
+                </dl>
 
             </article>
 
 
-            <!-- Programming Card -->
+            <!-- EDUCATION -->
 
-            <article class="bento-card bento-development">
+            <article class="professional-card">
 
-                <i class="fa-solid fa-code bento-icon"></i>
+                <span class="card-symbol">&lt;/&gt;</span>
 
-                <h3>Development</h3>
+                <p class="section-label">EDUCATION</p>
+
+                <h3>Computer Science</h3>
 
                 <p>
 
-                    Building digital experiences and
-                    bringing ideas to life through code.
+                    Developing a strong foundation in programming,
+                    algorithms, computational thinking and
+                    software development through academic
+                    studies and personal projects.
 
                 </p>
 
-                <a href="skills.html">
-
-                    Explore my skills ↗
-
+                <a href="skills.html" class="text-link">
+                    View technical skills ↗
                 </a>
 
             </article>
 
 
-            <!-- Creative Writing Card -->
+            <!-- DEVELOPMENT -->
 
-            <article class="bento-card bento-writing">
+            <article class="professional-card">
 
-                <i class="fa-solid fa-feather-pointed bento-icon"></i>
+                <span class="card-symbol">01</span>
 
-                <h3>Storytelling</h3>
+                <p class="section-label">DEVELOPMENT</p>
+
+                <h3>Building with purpose.</h3>
 
                 <p>
 
-                    Creating fictional worlds, characters
-                    and stories beyond reality.
+                    Interested in creating clean, functional and
+                    meaningful digital products. I enjoy exploring
+                    web development, Java programming and
+                    software design.
 
                 </p>
+
+                <a href="projects.html" class="text-link">
+                    Explore my projects ↗
+                </a>
 
             </article>
 
 
-            <!-- Emberveil Project Card -->
+            <!-- CREATIVE WRITING -->
 
-            <article class="bento-card bento-emberveil">
+            <article class="professional-card">
 
-                <p class="bento-label">
+                <span class="card-symbol">Aa</span>
 
-                    CURRENT PROJECT
+                <p class="section-label">CREATIVITY</p>
 
-                </p>
-
-                <div class="bento-emberveil-title">
-
-                    <i class="fa-solid fa-fire-flame-curved"></i>
-
-                    <h2>Emberveil</h2>
-
-                </div>
+                <h3>Writing & Storytelling</h3>
 
                 <p>
 
-                    An independent literary collective
-                    by Shykii and Lurima.
-
-                    A digital home for original stories,
-                    imagination and creative expression.
+                    Writing is another way for me to express ideas,
+                    explore emotions and build fictional worlds.
+                    My creative interests extend beyond code
+                    into literature and digital storytelling.
 
                 </p>
 
                 <a href="https://ryyydevlog.github.io/emberveil/"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="noopener noreferrer"
+                   class="text-link">
 
                     Discover Emberveil ↗
 
@@ -247,202 +243,150 @@
             </article>
 
 
-            <!-- Music Card -->
+            <!-- PERSONAL INTERESTS -->
 
-            <article class="bento-card bento-music">
+            <article class="professional-card">
 
-                <i class="fa-solid fa-headphones bento-icon"></i>
+                <span class="card-symbol">+</span>
 
-                <h3>Soundtrack</h3>
+                <p class="section-label">PERSONAL INTERESTS</p>
+
+                <h3>Beyond development.</h3>
 
                 <p>
 
-                    Music for the different chapters
-                    of my world.
+                    Outside programming, I enjoy exploring
+                    different forms of creativity, discovering
+                    music and learning new things.
 
                 </p>
 
-                <a href="music.html">
+                <div class="tags">
 
-                    My collection ↗
-
-                </a>
-
-            </article>
-
-
-            <!-- Interests Card -->
-
-            <article class="bento-card bento-interests">
-
-                <p class="bento-label">
-
-                    PERSONAL INTERESTS
-
-                </p>
-
-                <div class="bento-interest-grid">
-
-                    <div>
-
-                        <i class="fa-solid fa-laptop-code"></i>
-
-                        <span>Programming</span>
-
-                    </div>
-
-                    <div>
-
-                        <i class="fa-solid fa-book-open"></i>
-
-                        <span>Creative Writing</span>
-
-                    </div>
-
-                    <div>
-
-                        <i class="fa-solid fa-film"></i>
-
-                        <span>Anime</span>
-
-                    </div>
-
-                    <div>
-
-                        <i class="fa-solid fa-gamepad"></i>
-
-                        <span>Gaming</span>
-
-                    </div>
+                    <span>Programming</span>
+                    <span>Creative Writing</span>
+                    <span>Music</span>
+                    <span>Literature</span>
+                    <span>Technology</span>
+                    <span>Digital Design</span>
 
                 </div>
 
             </article>
 
 
-            <!-- Current Chapter Card -->
+            <!-- CURRENT PROJECT -->
 
-            <article class="bento-card bento-current">
+            <article class="professional-card current-project">
 
-                <p class="bento-label">
+                <div>
 
-                    CURRENT CHAPTER
+                    <p class="section-label">CURRENT PROJECT</p>
 
-                </p>
+                    <h2>Emberveil.</h2>
 
-                <i class="fa-solid fa-compass bento-icon"></i>
+                    <p>
 
-                <h3>Still exploring.</h3>
+                        An independent literary collaboration
+                        between Shykii and Lurima, bringing
+                        together original storytelling,
+                        creative expression and web development.
 
-                <p>
+                    </p>
 
-                    Learning, creating and discovering
-                    new possibilities.
+                    <a href="https://ryyydevlog.github.io/emberveil/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="button secondary-button">
 
-                </p>
+                        Visit Emberveil ↗
 
-                <a href="now.html">
-
-                    See what I'm doing now ↗
-
-                </a>
-
-            </article>
-
-
-            <!-- Rotating Quote Card -->
-
-            <section class="bento-card quote-section bento-quote">
-
-                <span class="quote-symbol">
-
-                    ❝
-
-                </span>
-
-                <blockquote id="rotating-quote">
-
-                    Even the coldest winter cannot stop
-                    the arrival of spring.
-
-                </blockquote>
-
-                <p class="quote-author">
-
-                    shykii 冬 · 物語
-
-                </p>
-
-                <div class="quote-controls">
-
-                    <button id="quote-prev"
-                            type="button"
-                            aria-label="Previous quote">
-
-                        ‹
-
-                    </button>
-
-                    <button id="quote-pause"
-                            type="button">
-
-                        Pause
-
-                    </button>
-
-                    <button id="quote-next"
-                            type="button"
-                            aria-label="Next quote">
-
-                        ›
-
-                    </button>
+                    </a>
 
                 </div>
 
-            </section>
+                <div class="emberveil-mark" aria-hidden="true">
+                    E.
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- PROFESSIONAL PHILOSOPHY -->
+
+        <section class="philosophy-section">
+
+            <p class="section-label">PERSONAL PHILOSOPHY</p>
+
+            <blockquote>
+
+                "Growth begins with curiosity,
+                and progress comes from the willingness
+                to keep learning."
+
+            </blockquote>
+
+            <p>— Shykii</p>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section">
+
+            <p class="section-label">LET'S CONNECT</p>
+
+            <h2>Always learning. Always creating.</h2>
+
+            <p>
+
+                Open to new ideas, meaningful collaborations
+                and opportunities to grow as a developer.
+
+            </p>
+
+            <a href="socials.html"
+               class="button primary-button">
+
+                Get in touch ↗
+
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         04. FOOTER
-    ======================================== -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>
+        <div class="container footer-content">
 
-            shykii 冬 · PLAYER PROFILE
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
 
-        </span>
+            <div class="footer-links">
 
-        <span>
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-            FLOOR 02 · 自己紹介
+                    GitHub
 
-        </span>
+                </a>
+
+                <a href="music.html">Interests</a>
+                <a href="now.html">Now</a>
+                <a href="patchnotes.html">Changelog</a>
+
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- ========================================
-         05. JAVASCRIPT
-    ======================================== -->
-
-    <script src="menu.js"></script>
-
-    <script src="hud.js"></script>
-
-    <script src="transition.js"></script>
-
-    <script src="winter.js"></script>
-
-    <script src="quotes.js"></script>
-
-    <script src="atmosphere.js" defer></script>
 
 </body>
 

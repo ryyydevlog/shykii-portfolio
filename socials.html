@@ -1,192 +1,533 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>shykii 冬 — Socials</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description"
+          content="Connect with Shykii for development projects, collaboration and creative opportunities.">
+
+    <title>Contact — Shykii</title>
+
+    <link rel="stylesheet" href="formal.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <script src="theme.js?v=3"></script>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <link rel="stylesheet" href="style.css?v=7">
+    <script src="formal.js"></script>
+
 </head>
 
-<body class="socials-page" data-floor="06">
+<body>
 
-    <!-- Header -->
+    <!-- NAVIGATION -->
 
-    <header class="header">
+    <header class="site-header">
 
-        <a class="mark" href="index.html">
-            shykii <span>冬</span>
-        </a>
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <nav class="navigation">
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
+            </a>
 
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
-            <a href="music.html">Music</a>
+            <div class="nav-links">
 
-            <a href="socials.html" class="active"
-               aria-current="page">Socials</a>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html" aria-current="page">Contact</a>
 
-            <a href="patchnotes.html">Patch Notes</a>
-            <a href="now.html">Now</a>
+            </div>
+
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- Main Content -->
+    <main class="container">
 
-    <main class="socials-container">
+        <!-- PAGE INTRODUCTION -->
 
-        <section class="socials-heading">
+        <section class="page-intro">
 
-            <p class="about-japanese">交流</p>
+            <p class="section-label">GET IN TOUCH</p>
 
-            <h1>Let's <span>Connect.</span></h1>
+            <h1>Let's <span>connect.</span></h1>
 
-            <p>
+            <p class="page-description">
 
-                Different platforms, same identity.
+                Interested in collaboration, development
+                projects or creative opportunities?
+                Connect with me through the platforms below.
 
             </p>
 
         </section>
 
 
-        <!-- Social Media Cards -->
+        <!-- AVAILABILITY -->
 
-        <section class="socials-grid">
+        <section class="contact-overview">
 
+            <div class="contact-overview-content">
 
-            <!-- Discord -->
+                <div class="availability">
 
-            <a class="social-card discord"
-               data-platform="discord">
-
-                <div class="social-icon">
-
-                    <i class="fab fa-discord"></i>
+                    <span class="status-dot"></span>
+                    Open to collaboration
 
                 </div>
 
-                <div class="social-info">
+                <h2>Great ideas begin with a conversation.</h2>
 
-                    <h2>Discord</h2>
+                <p>
 
-                    <p>Communities and conversations.</p>
+                    I'm interested in learning from others,
+                    exploring new technologies and working
+                    on meaningful development and creative
+                    projects.
 
-                </div>
+                </p>
 
-                <span class="social-arrow">↗</span>
-
-            </a>
+            </div>
 
 
-            <!-- Instagram -->
+            <div class="contact-details">
 
-            <a class="social-card instagram"
-               data-platform="instagram">
+                <div class="contact-detail-item">
 
-                <div class="social-icon">
+                    <i class="fa-solid fa-earth-asia"></i>
 
-                    <i class="fab fa-instagram"></i>
-
-                </div>
-
-                <div class="social-info">
-
-                    <h2>Instagram</h2>
-
-                    <p>Little moments from my world.</p>
+                    <div>
+                        <span>Based in</span>
+                        <strong>Malaysia</strong>
+                    </div>
 
                 </div>
 
-                <span class="social-arrow">↗</span>
+                <div class="contact-detail-item">
 
-            </a>
+                    <i class="fa-regular fa-clock"></i>
 
-
-            <!-- GitHub -->
-
-            <a class="social-card github"
-               data-platform="github">
-
-                <div class="social-icon">
-
-                    <i class="fab fa-github"></i>
+                    <div>
+                        <span>Time zone</span>
+                        <strong>GMT+8</strong>
+                    </div>
 
                 </div>
 
-                <div class="social-info">
+                <div class="contact-detail-item">
 
-                    <h2>GitHub</h2>
+                    <i class="fa-solid fa-laptop-code"></i>
 
-                    <p>Code, projects and experiments.</p>
-
-                </div>
-
-                <span class="social-arrow">↗</span>
-
-            </a>
-
-
-            <!-- Spotify -->
-
-            <a class="social-card spotify"
-               data-platform="spotify">
-
-                <div class="social-icon">
-
-                    <i class="fab fa-spotify"></i>
+                    <div>
+                        <span>Focus</span>
+                        <strong>Development & Creativity</strong>
+                    </div>
 
                 </div>
 
-                <div class="social-info">
+            </div>
 
-                    <h2>Spotify</h2>
-
-                    <p>The soundtrack of my world.</p>
-
-                </div>
-
-                <span class="social-arrow">↗</span>
-
-            </a>
+        </section>
 
 
-            <!-- TikTok -->
+        <!-- PROFESSIONAL PLATFORMS -->
 
-            <a class="social-card tiktok"
-               data-platform="tiktok">
+        <section class="social-platform-section">
 
-                <div class="social-icon">
+            <div class="section-heading">
 
-                    <i class="fab fa-tiktok"></i>
+                <div>
+
+                    <p class="section-label">
+                        PROFESSIONAL & COMMUNITY
+                    </p>
+
+                    <h2>Find me online.</h2>
 
                 </div>
 
-                <div class="social-info">
+            </div>
 
-                    <h2>TikTok</h2>
+            <div class="professional-social-grid">
 
-                    <p>Creativity in motion.</p>
+
+                <!-- GITHUB -->
+
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-github">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            DEVELOPMENT
+                        </span>
+
+                        <h3>GitHub</h3>
+
+                        <p>
+
+                            Source code, repositories and
+                            software development projects.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            @ryyydevlog
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+
+                <!-- DISCORD -->
+
+                <a href="https://discord.gg/rCJmyzjG"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-discord">
+
+                        <i class="fa-brands fa-discord"></i>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            COMMUNITY
+                        </span>
+
+                        <h3>Discord</h3>
+
+                        <p>
+
+                            Community discussions, shared
+                            interests and collaboration.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            Visit community
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+
+                <!-- EMBERVEIL -->
+
+                <a href="https://ryyydevlog.github.io/emberveil/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-emberveil">
+
+                        <span>E.</span>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            CREATIVE WORK
+                        </span>
+
+                        <h3>Emberveil</h3>
+
+                        <p>
+
+                            Literary works, creative writing
+                            and original storytelling.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            Visit literary platform
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL SOCIALS -->
+
+        <section class="social-platform-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        PERSONAL PRESENCE
+                    </p>
+
+                    <h2>Beyond development.</h2>
 
                 </div>
 
-                <span class="social-arrow">↗</span>
+            </div>
 
+            <div class="professional-social-grid">
+
+
+                <!-- INSTAGRAM -->
+
+                <a href="https://www.instagram.com/rye.archieve/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            PERSONAL
+                        </span>
+
+                        <h3>Instagram</h3>
+
+                        <p>
+
+                            Personal reflections, creative
+                            interests and moments from my world.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            @rye.archieve
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+
+                <!-- SPOTIFY -->
+
+                <a href="https://open.spotify.com/user/31a6ru76vca6krbgjbxn54crdm7a"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-spotify">
+
+                        <i class="fa-brands fa-spotify"></i>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            MUSIC
+                        </span>
+
+                        <h3>Spotify</h3>
+
+                        <p>
+
+                            Curated playlists and personal
+                            music collections.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            Explore collections
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+
+                <!-- TIKTOK -->
+
+                <a href="https://www.tiktok.com/@cevv008"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="professional-social-card">
+
+                    <div class="social-platform-icon platform-tiktok">
+
+                        <i class="fa-brands fa-tiktok"></i>
+
+                    </div>
+
+                    <div class="social-platform-info">
+
+                        <span class="social-platform-category">
+                            CONTENT
+                        </span>
+
+                        <h3>TikTok</h3>
+
+                        <p>
+
+                            Personal interests and short-form
+                            creative content.
+
+                        </p>
+
+                        <span class="social-platform-handle">
+                            @cevv008
+                        </span>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square
+                              social-external-arrow"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- COLLABORATION INTERESTS -->
+
+        <section class="collaboration-section">
+
+            <div>
+
+                <p class="section-label">
+                    COLLABORATION
+                </p>
+
+                <h2>What I'm interested in.</h2>
+
+                <p>
+
+                    Opportunities that encourage learning,
+                    creativity and meaningful development.
+
+                </p>
+
+            </div>
+
+            <div class="collaboration-list">
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>Web development projects</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>Software development collaboration</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>Creative writing and storytelling</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>Learning and knowledge sharing</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>Open-source contributions</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+
+        <section class="contact-section">
+
+            <p class="section-label">THANK YOU FOR VISITING</p>
+
+            <h2>Every connection is an opportunity to learn.</h2>
+
+            <p>
+
+                Whether it's through technology, literature
+                or shared interests, there's always something
+                new to discover.
+
+            </p>
+
+            <a href="projects.html" class="button primary-button">
+                Explore my work ↗
             </a>
 
         </section>
@@ -194,25 +535,31 @@
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>shykii 冬 · PERSONAL PORTFOLIO</span>
+        <div class="container footer-content">
 
-        <span>交流</span>
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="music.html">Interests</a>
+                <a href="now.html">Now</a>
+                <a href="patchnotes.html">Changelog</a>
+
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- JavaScript -->
-
-    <script src="socials.js"></script>
-    <script src="menu.js"></script>
-    <script src="hud.js"></script>
-    <script src="transition.js"></script>
-    <script src="winter.js"></script>
-    <script src="atmosphere.js" defer></script>
 
 </body>
 

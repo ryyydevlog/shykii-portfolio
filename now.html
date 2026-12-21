@@ -1,241 +1,617 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Now | shykii 冬</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description"
+          content="Explore what Shykii is currently building, learning, writing and working towards.">
+
+    <title>Now — Shykii</title>
+
+    <link rel="stylesheet" href="formal.css">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <script src="theme.js?v=3"></script>
+          <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <link rel="stylesheet" href="style.css?v=7">
+    <script src="formal.js"></script>
+
 </head>
 
-<body data-floor="08">
+<body>
 
-    <!-- Header -->
+    <!-- NAVIGATION -->
 
-    <header class="header">
+    <header class="site-header">
 
-        <a class="mark" href="index.html">
-            shykii <span>冬</span>
-        </a>
+        <nav class="navbar container" aria-label="Main navigation">
 
-        <nav class="navigation">
+            <a href="index.html" class="brand">
+                shykii<span>.</span>
+            </a>
 
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
-            <a href="music.html">Music</a>
-            <a href="socials.html">Socials</a>
-            <a href="patchnotes.html">Patch Notes</a>
+            <div class="nav-links">
 
-            <a href="now.html" class="active"
-               aria-current="page">Now</a>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="socials.html">Contact</a>
+
+            </div>
+
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Switch colour theme">
+                ☀
+            </button>
 
         </nav>
 
     </header>
 
 
-    <!-- Main Content -->
+    <main class="container">
 
-    <main class="now-main">
+        <!-- PAGE INTRODUCTION -->
 
-        <section class="now-intro">
+        <section class="page-intro">
 
-            <p class="now-eyebrow">
+            <p class="section-label">CURRENT FOCUS</p>
 
-                FLOOR 08 · 現在
+            <h1>What I'm doing <span>now.</span></h1>
 
-            </p>
+            <p class="page-description">
 
-            <h1>What I'm doing now<span>.</span></h1>
+                A snapshot of my current projects, studies,
+                creative pursuits and personal development.
 
-            <p class="now-description">
-
-                A small glimpse into my current chapter.
-                The things I'm creating, learning and
-                discovering along the way.
+                This page evolves as my priorities change.
 
             </p>
 
         </section>
 
 
-        <!-- Now Cards -->
+        <!-- CURRENT STATUS -->
 
-        <section class="now-grid">
+        <section class="now-status">
 
+            <div class="now-status-information">
 
-            <!-- Currently Building -->
+                <span class="status-dot"></span>
 
-            <article class="now-card">
+                <div>
 
-                <div class="now-card-header">
+                    <strong>Currently building and learning</strong>
 
-                    <i class="fa-solid fa-code"></i>
-
-                    <span>CURRENTLY BUILDING</span>
-
-                </div>
-
-                <h2>shykii 冬 — Personal Portfolio</h2>
-
-                <p>
-
-                    Developing my personal website inspired by
-                    Sword Art Online, combining minimal design
-                    with interactive experiences.
-
-                </p>
-
-                <a href="projects.html">
-
-                    View my projects →
-
-                </a>
-
-            </article>
-
-
-            <!-- Currently Learning -->
-
-            <article class="now-card">
-
-                <div class="now-card-header">
-
-                    <i class="fa-solid fa-book-open"></i>
-
-                    <span>CURRENTLY LEARNING</span>
+                    <p>
+                        Exploring new ideas through technology
+                        and creative expression.
+                    </p>
 
                 </div>
 
-                <h2>Computer Science</h2>
+            </div>
 
-                <p>
+            <div class="now-last-updated">
 
-                    Exploring programming, Java, web development
-                    and problem-solving. Working towards becoming
-                    a more capable and creative developer.
+                <i class="fa-regular fa-calendar"></i>
 
-                </p>
+                <span>
+                    Updated
+                    <time datetime="2026-12-22">
+                        22 December 2026
+                    </time>
+                </span>
 
-                <a href="skills.html">
-
-                    View my skills →
-
-                </a>
-
-            </article>
-
-
-            <!-- Currently Listening -->
-
-            <article class="now-card">
-
-                <div class="now-card-header">
-
-                    <i class="fa-solid fa-headphones"></i>
-
-                    <span>CURRENTLY LISTENING</span>
-
-                </div>
-
-                <h2>Japanese Music &amp; Soundtracks</h2>
-
-                <p>
-
-                    Finding inspiration through melodies,
-                    emotional soundtracks and music that
-                    brings different worlds to life.
-
-                </p>
-
-                <a href="music.html">
-
-                    Explore my soundtrack →
-
-                </a>
-
-            </article>
-
-
-            <!-- Current Goals -->
-
-            <article class="now-card">
-
-                <div class="now-card-header">
-
-                    <i class="fa-solid fa-bullseye"></i>
-
-                    <span>CURRENT GOALS</span>
-
-                </div>
-
-                <h2>Growing as a Developer</h2>
-
-                <ul>
-
-                    <li>Improve my programming skills.</li>
-
-                    <li>Build more meaningful projects.</li>
-
-                    <li>Explore new technologies.</li>
-
-                    <li>Improve my creative process.</li>
-
-                </ul>
-
-            </article>
+            </div>
 
         </section>
 
 
-        <!-- Personal Message -->
+        <!-- CURRENT ACTIVITIES -->
 
-        <section class="now-message">
+        <section class="now-section">
 
-            <span>冬</span>
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">IN PROGRESS</p>
+
+                    <h2>Current activities.</h2>
+
+                </div>
+
+            </div>
+
+            <div class="now-grid">
+
+
+                <!-- STUDYING -->
+
+                <article class="now-card">
+
+                    <div class="now-card-header">
+
+                        <div class="now-icon">
+
+                            <i class="fa-solid fa-graduation-cap"></i>
+
+                        </div>
+
+                        <span class="now-badge">
+                            Ongoing
+                        </span>
+
+                    </div>
+
+                    <p class="section-label">STUDYING</p>
+
+                    <h3>Computer Science</h3>
+
+                    <p>
+
+                        Continuing my academic journey while
+                        strengthening my foundation in
+                        programming, algorithms and
+                        computational problem-solving.
+
+                    </p>
+
+                    <ul class="now-task-list">
+
+                        <li>Java programming fundamentals</li>
+
+                        <li>Object-oriented programming</li>
+
+                        <li>GUI application development</li>
+
+                        <li>Academic programming projects</li>
+
+                    </ul>
+
+                    <a href="skills.html" class="text-link">
+                        View technical skills ↗
+                    </a>
+
+                </article>
+
+
+                <!-- BUILDING -->
+
+                <article class="now-card">
+
+                    <div class="now-card-header">
+
+                        <div class="now-icon">
+
+                            <i class="fa-solid fa-code"></i>
+
+                        </div>
+
+                        <span class="now-badge">
+                            In development
+                        </span>
+
+                    </div>
+
+                    <p class="section-label">BUILDING</p>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+
+                        Transforming my personal website into
+                        a professional developer portfolio
+                        with a cleaner design and more
+                        structured content.
+
+                    </p>
+
+                    <ul class="now-task-list">
+
+                        <li>Professional interface redesign</li>
+
+                        <li>Reusable design system</li>
+
+                        <li>Responsive layouts</li>
+
+                        <li>Performance and accessibility</li>
+
+                    </ul>
+
+                    <a href="patchnotes.html" class="text-link">
+                        View development history ↗
+                    </a>
+
+                </article>
+
+
+                <!-- EMBERVEIL -->
+
+                <article class="now-card">
+
+                    <div class="now-card-header">
+
+                        <div class="now-icon">
+
+                            <i class="fa-solid fa-book-open"></i>
+
+                        </div>
+
+                        <span class="now-badge">
+                            In development
+                        </span>
+
+                    </div>
+
+                    <p class="section-label">CREATING</p>
+
+                    <h3>Emberveil</h3>
+
+                    <p>
+
+                        Developing an independent literary
+                        platform alongside Lurima, combining
+                        original creative works with
+                        immersive digital experiences.
+
+                    </p>
+
+                    <ul class="now-task-list">
+
+                        <li>Literary website development</li>
+
+                        <li>Original prose poetry</li>
+
+                        <li>Ninth Veils collaboration</li>
+
+                        <li>Content and interface refinement</li>
+
+                    </ul>
+
+                    <a href="https://ryyydevlog.github.io/emberveil/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+
+                        Discover Emberveil ↗
+
+                    </a>
+
+                </article>
+
+
+                <!-- DISCORD BOT -->
+
+                <article class="now-card">
+
+                    <div class="now-card-header">
+
+                        <div class="now-icon">
+
+                            <i class="fa-solid fa-robot"></i>
+
+                        </div>
+
+                        <span class="now-badge">
+                            Experimenting
+                        </span>
+
+                    </div>
+
+                    <p class="section-label">EXPERIMENTING</p>
+
+                    <h3>XWXW Discord Bot</h3>
+
+                    <p>
+
+                        Exploring bot development as a way
+                        to improve my understanding of
+                        JavaScript, asynchronous programming
+                        and application architecture.
+
+                    </p>
+
+                    <ul class="now-task-list">
+
+                        <li>Modular command structures</li>
+
+                        <li>Event handling</li>
+
+                        <li>Community management utilities</li>
+
+                        <li>Application hosting and deployment</li>
+
+                    </ul>
+
+                    <a href="projects.html" class="text-link">
+                        Explore my projects ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING FOCUS -->
+
+        <section class="now-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">CONTINUOUS LEARNING</p>
+
+                    <h2>Currently exploring.</h2>
+
+                </div>
+
+            </div>
+
+            <div class="learning-focus-grid">
+
+                <article class="learning-focus-card">
+
+                    <i class="fa-brands fa-js"></i>
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Improving interactive application
+                        development and asynchronous programming.
+                    </p>
+
+                </article>
+
+                <article class="learning-focus-card">
+
+                    <i class="fa-brands fa-java"></i>
+
+                    <h3>Java</h3>
+
+                    <p>
+                        Strengthening programming fundamentals
+                        and application development skills.
+                    </p>
+
+                </article>
+
+                <article class="learning-focus-card">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <h3>Web Design</h3>
+
+                    <p>
+                        Creating more accessible, intuitive
+                        and visually cohesive interfaces.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEVELOPMENT GOALS -->
+
+        <section class="now-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">LOOKING AHEAD</p>
+
+                    <h2>What's next.</h2>
+
+                </div>
+
+            </div>
+
+            <div class="development-goals">
+
+                <article class="goal-item">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                    </div>
+
+                    <div class="goal-content">
+
+                        <h3>Complete the professional portfolio</h3>
+
+                        <p>
+
+                            Finalize the redesign, test every
+                            page and prepare the new version
+                            for deployment.
+
+                        </p>
+
+                    </div>
+
+                    <span class="goal-status goal-active">
+                        In progress
+                    </span>
+
+                </article>
+
+
+                <article class="goal-item">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-server"></i>
+
+                    </div>
+
+                    <div class="goal-content">
+
+                        <h3>Explore backend development</h3>
+
+                        <p>
+
+                            Learn more about application
+                            servers, databases and building
+                            complete web applications.
+
+                        </p>
+
+                    </div>
+
+                    <span class="goal-status">Planned</span>
+
+                </article>
+
+
+                <article class="goal-item">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-brands fa-github"></i>
+
+                    </div>
+
+                    <div class="goal-content">
+
+                        <h3>Build a stronger GitHub portfolio</h3>
+
+                        <p>
+
+                            Create better-documented repositories
+                            and publish more meaningful
+                            development projects.
+
+                        </p>
+
+                    </div>
+
+                    <span class="goal-status">Planned</span>
+
+                </article>
+
+
+                <article class="goal-item">
+
+                    <div class="goal-icon">
+
+                        <i class="fa-solid fa-pen-nib"></i>
+
+                    </div>
+
+                    <div class="goal-content">
+
+                        <h3>Continue creative writing</h3>
+
+                        <p>
+
+                            Develop original literary works
+                            and contribute new content to
+                            Emberveil.
+
+                        </p>
+
+                    </div>
+
+                    <span class="goal-status goal-active">
+                        In progress
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL REFLECTION -->
+
+        <section class="philosophy-section now-reflection">
+
+            <p class="section-label">A PERSONAL REMINDER</p>
 
             <blockquote>
 
-                There is no need to rush the journey.
-                Even the smallest steps can lead
-                somewhere meaningful.
+                Progress isn't always about moving quickly.
+                Sometimes, it's simply about continuing
+                to move forward.
 
             </blockquote>
 
-            <p>— shykii</p>
+            <p>— A note to myself.</p>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section">
+
+            <p class="section-label">STAY CONNECTED</p>
+
+            <h2>Still learning. Still building.</h2>
+
+            <p>
+
+                Follow my development journey or reach
+                out for potential collaborations and
+                shared creative projects.
+
+            </p>
+
+            <a href="socials.html" class="button primary-button">
+                Let's connect ↗
+            </a>
 
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
 
-    <footer>
+    <footer class="site-footer">
 
-        <span>shykii 冬 · PRESENT WORLD</span>
+        <div class="container footer-content">
+
+            <p>© 2026 Shykii. Designed and developed with intention.</p>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/ryyydevlog"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="music.html">Interests</a>
+
+                <a href="now.html" aria-current="page">Now</a>
+
+                <a href="patchnotes.html">Changelog</a>
+
+            </div>
+
+        </div>
 
     </footer>
-
-
-    <!-- JavaScript -->
-
-    <script src="menu.js"></script>
-    <script src="hud.js"></script>
-    <script src="transition.js"></script>
-    <script src="winter.js"></script>
-    <script src="atmosphere.js" defer></script>
 
 </body>
 
