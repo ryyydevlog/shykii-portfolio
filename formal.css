@@ -4802,3 +4802,109 @@ html[data-theme="light"] .secret-page {
     }
 
 }
+
+/* ==================================================
+   75. SPOTIFY EMBED RESPONSIVE FIX
+   ================================================== */
+
+html body .spotify-embed {
+
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    border: 0 !important;
+    border-radius: 12px;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    background: transparent;
+
+    color-scheme: normal;
+
+}
+
+
+/* COMPACT SONG PLAYER */
+
+html body .spotify-track {
+
+    height: 152px !important;
+
+}
+
+
+/* FULL PLAYLIST PLAYER */
+
+html body .spotify-playlist {
+
+    height: 352px !important;
+
+}
+
+
+/* REMOVE GRID SIZING CONFLICTS */
+
+.playlist-player,
+.playlist-card,
+.featured-playlist,
+.secret-music {
+
+    min-width: 0;
+
+}
+
+.playlist-player {
+
+    width: 100%;
+
+}
+
+.secret-music {
+
+    width: 100%;
+    max-width: 440px;
+
+}
+
+.secret-music-caption {
+
+    margin-top: 12px;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .featured-playlist,
+    .playlist-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+    }
+
+    .secret-music,
+    .playlist-card,
+    .featured-playlist {
+
+        padding: 12px;
+
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .secret-music,
+    .playlist-card,
+    .featured-playlist {
+
+        padding: 4px;
+
+    }
+
+}
